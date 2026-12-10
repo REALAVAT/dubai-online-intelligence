@@ -1,0 +1,56 @@
+{
+ "noparam": {
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare",
+  "status": 200,
+  "n": 84,
+  "page": 1,
+  "nbPages": 78,
+  "first5": [
+   "164343630",
+   "164916773",
+   "166962176",
+   "168237287",
+   "168390794"
+  ]
+ },
+ "last_p78": {
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=78",
+  "status": 200,
+  "n": 76,
+  "page": 78,
+  "nbPages": 78,
+  "first5": [
+   "167660765",
+   "170097172",
+   "169977864",
+   "169897265",
+   "170013554"
+  ]
+ },
+ "past_end_p79": {
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=79",
+  "status": 200,
+  "n": 0,
+  "page": 79,
+  "nbPages": 78,
+  "first5": []
+ },
+ "noparam_equals_p1_order": true,
+ "terms": {
+  "status": 200,
+  "staticPageReducer_chars": 88,
+  "keyword_hits": {
+   "scrap": [],
+   "robot": [],
+   "crawl": [],
+   "spider": [],
+   "automated": [],
+   "data mining": [],
+   "commercial": [],
+   "reproduce": [],
+   "copy": [],
+   "personal use": [],
+   "non-commercial": []
+  }
+ }
+}

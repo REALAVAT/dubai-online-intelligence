@@ -1,0 +1,1414 @@
+[
+ {
+  "listing_sku": "164343630",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-lash-sensational-sky-high-mascara-7-ml/p/164343630",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:34:55+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Maybelline New York Lash Sensational Sky High Mascara - 7 ml",
+    "pdp_displayed": "Maybelline New York Lash Sensational Sky High Mascara - 7 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Maybelline New York",
+    "pdp_state": "Maybelline New York",
+    "pdp_jsonld": "Maybelline New York",
+    "match": true
+   },
+   "sku": {
+    "listing": "164343630",
+    "pdp_url_id": "164343630",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "Very Black",
+    "pdp_displayed_color": "Very Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 63.0,
+    "pdp_displayed": 63.0,
+    "pdp_state_variant_prices": [
+     63
+    ],
+    "pdp_jsonld": 63,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164343630-30166967-LS18180322_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 20,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "164916843",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-paco-rabanne-1-million-eau-de-toilette-200-ml/p/164916843",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:34:59+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Paco Rabanne 1 Million Eau De Toilette - 200 ml",
+    "pdp_displayed": "Paco Rabanne 1 Million Eau De Toilette - 200 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Paco Rabanne",
+    "pdp_state": "Paco Rabanne",
+    "pdp_jsonld": "Paco Rabanne",
+    "match": true
+   },
+   "sku": {
+    "listing": "164916843",
+    "pdp_url_id": "164916843",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 329.0,
+    "pdp_displayed": 329.0,
+    "pdp_state_variant_prices": [
+     329
+    ],
+    "pdp_jsonld": 329,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 763.0,
+    "pdp_displayed": 763.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164916843_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 5,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "164876644",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-super-stay-vinyl-ink-gloss-lipstick/p/164876644",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:04+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Maybelline New York Super Stay Vinyl Ink Gloss Lipstick",
+    "pdp_displayed": "Maybelline New York Super Stay Vinyl Ink Gloss Lipstick",
+    "match": true
+   },
+   "brand": {
+    "listing": "Maybelline New York",
+    "pdp_state": "Maybelline New York",
+    "pdp_jsonld": "Maybelline New York",
+    "match": true
+   },
+   "sku": {
+    "listing": "164876644",
+    "pdp_url_id": "164876644",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Pink",
+    "pdp_color_option": "Pink",
+    "pdp_shade": "Coy",
+    "pdp_displayed_color": "Coy",
+    "match": true
+   },
+   "current_price": {
+    "listing": 71.0,
+    "pdp_displayed": 71.0,
+    "pdp_state_variant_prices": [
+     71
+    ],
+    "pdp_jsonld": 71,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164876644-30153219-LS18050822_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 119,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "166872737",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-essence-jelly-grip-hydrating-primer-29-ml/p/166872737",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:09+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Essence Jelly Grip Hydrating Primer - 29 ml",
+    "pdp_displayed": "Essence Jelly Grip Hydrating Primer - 29 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Essence",
+    "pdp_state": "Essence",
+    "pdp_jsonld": "Essence",
+    "match": true
+   },
+   "sku": {
+    "listing": "166872737",
+    "pdp_url_id": "166872737",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Green",
+    "pdp_color_option": "Green",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Green",
+    "match": true
+   },
+   "current_price": {
+    "listing": 20.0,
+    "pdp_displayed": 20.0,
+    "pdp_state_variant_prices": [
+     20
+    ],
+    "pdp_jsonld": 20,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "166872737-4059729466242-LS18230424_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 2,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "168925868",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-essence-tubing-mascara-extreme-lengthening-volume/p/168925868",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:14+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Essence Tubing Mascara Extreme Lengthening Volume",
+    "pdp_displayed": "Essence Tubing Mascara Extreme Lengthening Volume",
+    "match": true
+   },
+   "brand": {
+    "listing": "Essence",
+    "pdp_state": "Essence",
+    "pdp_jsonld": "Essence",
+    "match": true
+   },
+   "sku": {
+    "listing": "168925868",
+    "pdp_url_id": "168925868",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "Black Tubing",
+    "pdp_displayed_color": "Black Tubing",
+    "match": true
+   },
+   "current_price": {
+    "listing": 16.0,
+    "pdp_displayed": 16.0,
+    "pdp_state_variant_prices": [
+     16
+    ],
+    "pdp_jsonld": 20,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 20.0,
+    "pdp_displayed": 20.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "168925868-168925868-LS18180226_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 6,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2027-01-01T06:00:00Z"
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "164790585",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-calvin-klein-sheer-beauty-eau-de-toilette-for-women-100-ml/p/164790585",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:19+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Calvin Klein Sheer Beauty Eau De Toilette for Women - 100 ml",
+    "pdp_displayed": "Calvin Klein Sheer Beauty Eau De Toilette for Women - 100 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Calvin Klein",
+    "pdp_state": "Calvin Klein",
+    "pdp_jsonld": "Calvin Klein",
+    "match": true
+   },
+   "sku": {
+    "listing": "164790585",
+    "pdp_url_id": "164790585",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 99.0,
+    "pdp_displayed": 99.0,
+    "pdp_state_variant_prices": [
+     99
+    ],
+    "pdp_jsonld": 99,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 256.0,
+    "pdp_displayed": 256.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164790585_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 5,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "162549225",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-elie-saab-le-parfum-edp-vaporisateur-for-women-90-ml/p/162549225",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:24+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml",
+    "pdp_displayed": "Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Elie Saab",
+    "pdp_state": "Elie Saab",
+    "pdp_jsonld": "Elie Saab",
+    "match": true
+   },
+   "sku": {
+    "listing": "162549225",
+    "pdp_url_id": "162549225",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 239.0,
+    "pdp_displayed": 239.0,
+    "pdp_state_variant_prices": [
+     239
+    ],
+    "pdp_jsonld": 239,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 566.0,
+    "pdp_displayed": 566.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "162549225_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 5,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "153141608",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-rimmel-london-professional-eyebrow-pencil-dark-brown/p/153141608",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:28+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Rimmel London Professional Eyebrow Pencil Dark Brown",
+    "pdp_displayed": "Rimmel London Professional Eyebrow Pencil Dark Brown",
+    "match": true
+   },
+   "brand": {
+    "listing": "Rimmel",
+    "pdp_state": "Rimmel",
+    "pdp_jsonld": "Rimmel",
+    "match": true
+   },
+   "sku": {
+    "listing": "153141608",
+    "pdp_url_id": "153141608",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Brown",
+    "pdp_color_option": "Brown",
+    "pdp_shade": "001 Dark Brown",
+    "pdp_displayed_color": "001 Dark Brown",
+    "match": true
+   },
+   "current_price": {
+    "listing": 32.0,
+    "pdp_displayed": 32.0,
+    "pdp_state_variant_prices": [
+     32
+    ],
+    "pdp_jsonld": 32,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "153141608-RML-34007209001-153141608-JAN16_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 22,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "169342703",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-sheglam-dualended-eyeliner-pen/p/169342703",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:34+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Sheglam Dual-Ended Eyeliner Pen",
+    "pdp_displayed": "Sheglam Dual-Ended Eyeliner Pen",
+    "match": true
+   },
+   "brand": {
+    "listing": "SHEGLAM",
+    "pdp_state": "SHEGLAM",
+    "pdp_jsonld": "SHEGLAM",
+    "match": true
+   },
+   "sku": {
+    "listing": "169342703",
+    "pdp_url_id": "169342703",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 19.0,
+    "pdp_displayed": 19.0,
+    "pdp_state_variant_prices": [
+     19
+    ],
+    "pdp_jsonld": 19,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "169342703-6973072800486-LS18220426_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 8,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "164735903",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-flormar-style-matic-lipliner/p/164735903",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:39+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Flormar Style Matic Lipliner",
+    "pdp_displayed": "Flormar Style Matic Lipliner",
+    "match": true
+   },
+   "brand": {
+    "listing": "Flormar",
+    "pdp_state": "Flormar",
+    "pdp_jsonld": "Flormar",
+    "match": true
+   },
+   "sku": {
+    "listing": "164735903",
+    "pdp_url_id": "164735903",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Brown",
+    "pdp_color_option": "Brown",
+    "pdp_shade": "SL29 SPICY",
+    "pdp_displayed_color": "SL29 SPICY",
+    "match": true
+   },
+   "current_price": {
+    "listing": 42.0,
+    "pdp_displayed": 45.0,
+    "pdp_state_variant_prices": [
+     45
+    ],
+    "pdp_jsonld": 39,
+    "match": false
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164735903-8682536039215-LS18070622_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 57,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "170335460",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-lifter-gel-66ml/p/170335460",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:44+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Maybelline New York Lifter Gel - 6.6ml",
+    "pdp_displayed": "Maybelline New York Lifter Gel - 6.6ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Maybelline New York",
+    "pdp_state": "Maybelline New York",
+    "pdp_jsonld": "Maybelline New York",
+    "match": true
+   },
+   "sku": {
+    "listing": "170335460",
+    "pdp_url_id": "170335460",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Red",
+    "pdp_color_option": "Red",
+    "pdp_shade": "005 Melon-Ade Nu",
+    "pdp_displayed_color": "005 Melon-Ade Nu",
+    "match": true
+   },
+   "current_price": {
+    "listing": 46.0,
+    "pdp_displayed": 46.0,
+    "pdp_state_variant_prices": [
+     46
+    ],
+    "pdp_jsonld": 46,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "170335460-170335456-LS18230926_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 104,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "165428261",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-swiss-arabian-layali-rouge-concentrated-perfume-oil-15-ml/p/165428261",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:49+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Swiss Arabian Layali Rouge Concentrated Perfume Oil - 15 ml",
+    "pdp_displayed": "Swiss Arabian Layali Rouge Concentrated Perfume Oil - 15 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Swiss Arabian",
+    "pdp_state": "Swiss Arabian",
+    "pdp_jsonld": "Swiss Arabian",
+    "match": true
+   },
+   "sku": {
+    "listing": "165428261",
+    "pdp_url_id": "165428261",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 80.0,
+    "pdp_displayed": 80.0,
+    "pdp_state_variant_prices": [
+     80
+    ],
+    "pdp_jsonld": 80,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "165273128_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 3,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "168462657",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-makeup-revolution-pout-lip-gloss-stick/p/168462657",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:54+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Makeup Revolution Pout Lip Gloss Stick",
+    "pdp_displayed": "Makeup Revolution Pout Lip Gloss Stick",
+    "match": true
+   },
+   "brand": {
+    "listing": "Makeup revolution",
+    "pdp_state": "Makeup revolution",
+    "pdp_jsonld": "Makeup revolution",
+    "match": true
+   },
+   "sku": {
+    "listing": "168462657",
+    "pdp_url_id": "168462657",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Pink",
+    "pdp_color_option": "Pink",
+    "pdp_shade": "Sweet Rose",
+    "pdp_displayed_color": "Sweet Rose",
+    "match": true
+   },
+   "current_price": {
+    "listing": 39.0,
+    "pdp_displayed": 39.0,
+    "pdp_state_variant_prices": [
+     39
+    ],
+    "pdp_jsonld": 55,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 55.0,
+    "pdp_displayed": 55.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "168462657-5057566840606-LS18070725_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 40,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-18T05:00:00Z"
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "158366430",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-deborah-love-my-lashes-mascara/p/158366430",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:35:59+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Deborah Love My Lashes Mascara",
+    "pdp_displayed": "Deborah Love My Lashes Mascara",
+    "match": true
+   },
+   "brand": {
+    "listing": "Deborah",
+    "pdp_state": "Deborah",
+    "pdp_jsonld": "Deborah",
+    "match": true
+   },
+   "sku": {
+    "listing": "158366430",
+    "pdp_url_id": "158366430",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "Black",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 20.0,
+    "pdp_displayed": 20.0,
+    "pdp_state_variant_prices": [
+     20
+    ],
+    "pdp_jsonld": 40,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 40.0,
+    "pdp_displayed": 40.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "158366430-158366430-Aug16_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 11,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T05:00:00Z"
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "A10206575612020-CPWHITE",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-us-polo-assn-men-logo-laceup-ankle-sneakers/p/A10206575612020-CPWHITE",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:04+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "U.S. Polo Assn Men Logo Lace-Up Ankle Sneakers",
+    "pdp_displayed": "U.S. Polo Assn Men Logo Lace-Up Ankle Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Us Polo",
+    "pdp_state": "Us Polo",
+    "pdp_jsonld": "Us Polo",
+    "match": true
+   },
+   "sku": {
+    "listing": "A10206575612020-CPWHITE",
+    "pdp_url_id": "A10206575612020-CPWHITE",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: White",
+    "pdp_color_option": "White",
+    "pdp_shade": "",
+    "pdp_displayed_color": "White",
+    "match": true
+   },
+   "current_price": {
+    "listing": 139.0,
+    "pdp_displayed": 139.0,
+    "pdp_state_variant_prices": [
+     139
+    ],
+    "pdp_jsonld": 199,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 199.0,
+    "pdp_displayed": 199.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "A10206575612020-CPWHITE-A10206575612020-CP-SMAW26080726_01-2100.JPG",
+    "in_pdp_assets": true,
+    "n_assets": 4,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "45",
+   "44",
+   "46",
+   "41",
+   "43",
+   "42"
+  ]
+ },
+ {
+  "listing_sku": "HPM-STOCK2-BLKBLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-hush-puppies-mens-stocks-laceup-sneakers-hpmstock2blk/p/HPM-STOCK2-BLKBLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:10+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Hush Puppies Men's Stocks Lace-Up Sneakers | HPM-STOCK2-BLK",
+    "pdp_displayed": "Hush Puppies Men's Stocks Lace-Up Sneakers | HPM-STOCK2-BLK",
+    "match": true
+   },
+   "brand": {
+    "listing": "Hush Puppies",
+    "pdp_state": "Hush Puppies",
+    "pdp_jsonld": "Hush Puppies",
+    "match": true
+   },
+   "sku": {
+    "listing": "HPM-STOCK2-BLKBLACK",
+    "pdp_url_id": "HPM-STOCK2-BLKBLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 129.0,
+    "pdp_displayed": 129.0,
+    "pdp_state_variant_prices": [
+     129
+    ],
+    "pdp_jsonld": 599,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 449.0,
+    "pdp_displayed": 449.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "HPM-STOCK2-BLKBLACK-HPM-STOCK2-CP03022026_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 15,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2027-07-02T21:00:00Z"
+  },
+  "pdp_sizes": [
+   "42",
+   "40",
+   "41",
+   "46",
+   "40",
+   "45",
+   "44",
+   "40",
+   "44",
+   "45",
+   "43",
+   "44",
+   "42",
+   "43",
+   "41",
+   "43",
+   "42",
+   "46",
+   "41",
+   "45"
+  ]
+ },
+ {
+  "listing_sku": "LM006B-24414-NAVY",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-oaklan-by-shoexpress-men-laceup-canvas-sneakers/p/LM006B-24414-NAVY",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:15+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Oaklan by Shoexpress Men Lace-Up Canvas Sneakers",
+    "pdp_displayed": "Oaklan by Shoexpress Men Lace-Up Canvas Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Oaklan by Shoexpress",
+    "pdp_state": "Oaklan by Shoexpress",
+    "pdp_jsonld": "Oaklan by Shoexpress",
+    "match": true
+   },
+   "sku": {
+    "listing": "LM006B-24414-NAVY",
+    "pdp_url_id": "LM006B-24414-NAVY",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Blue",
+    "pdp_color_option": "Blue",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Blue",
+    "match": true
+   },
+   "current_price": {
+    "listing": 92.0,
+    "pdp_displayed": 92.0,
+    "pdp_state_variant_prices": [
+     92
+    ],
+    "pdp_jsonld": 169,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 169.0,
+    "pdp_displayed": 169.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "LM006B-24414-NAVY-LM006B-24414-SX130526_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 15,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "45",
+   "43",
+   "45",
+   "44",
+   "40",
+   "41",
+   "42",
+   "43",
+   "40",
+   "44",
+   "41",
+   "45",
+   "40",
+   "42",
+   "41",
+   "43",
+   "42",
+   "44"
+  ]
+ },
+ {
+  "listing_sku": "233035-BBKBLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-skechers-men-bounder-20-slipon-ankle-sneakers/p/233035-BBKBLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:20+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Skechers Men Bounder 2.0 Slip-On Ankle Sneakers",
+    "pdp_displayed": "Skechers Men Bounder 2.0 Slip-On Ankle Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Skechers",
+    "pdp_state": "Skechers",
+    "pdp_jsonld": "Skechers",
+    "match": true
+   },
+   "sku": {
+    "listing": "233035-BBKBLACK",
+    "pdp_url_id": "233035-BBKBLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 209.0,
+    "pdp_displayed": 209.0,
+    "pdp_state_variant_prices": [
+     209
+    ],
+    "pdp_jsonld": 309,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 309.0,
+    "pdp_displayed": 309.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "233035-BBKBLACK-233035-BBK-SMSS26231226_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 6,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T05:00:00Z"
+  },
+  "pdp_sizes": [
+   "43",
+   "44",
+   "41",
+   "42",
+   "40",
+   "42.5",
+   "45",
+   "46"
+  ]
+ },
+ {
+  "listing_sku": "IH0304BLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-adidas-men-crazychaos-2000-laceup-ankle-sneakers/p/IH0304BLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:25+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Adidas Men Crazychaos 2000 Lace-Up Ankle Sneakers",
+    "pdp_displayed": "Adidas Men Crazychaos 2000 Lace-Up Ankle Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Adidas",
+    "pdp_state": "Adidas",
+    "pdp_jsonld": "Adidas",
+    "match": true
+   },
+   "sku": {
+    "listing": "IH0304BLACK",
+    "pdp_url_id": "IH0304BLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 399.0,
+    "pdp_displayed": 399.0,
+    "pdp_state_variant_prices": [
+     399
+    ],
+    "pdp_jsonld": 399,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "IH0304BLACK-IH0304-SMAW2602072026_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 20,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": [
+   "44",
+   "42",
+   "43.5",
+   "46",
+   "44",
+   "40.5",
+   "41.5",
+   "46",
+   "43.5",
+   "40.5",
+   "44.5",
+   "44.5",
+   "42",
+   "42.5"
+  ]
+ },
+ {
+  "listing_sku": "HPM-STOCK2-TANTAN",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-hush-puppies-mens-stocks-laceup-sneakers-hpmstock2blk/p/HPM-STOCK2-TANTAN",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-10T11:36:31+04:00",
+  "compared_at": "2026-12-10T11:44:19+04:00",
+  "checks": {
+   "title": {
+    "listing": "Hush Puppies Men's Stocks Lace-Up Sneakers | HPM-STOCK2-BLK",
+    "pdp_displayed": "Hush Puppies Men's Stocks Lace-Up Sneakers | HPM-STOCK2-BLK",
+    "match": true
+   },
+   "brand": {
+    "listing": "Hush Puppies",
+    "pdp_state": "Hush Puppies",
+    "pdp_jsonld": "Hush Puppies",
+    "match": true
+   },
+   "sku": {
+    "listing": "HPM-STOCK2-TANTAN",
+    "pdp_url_id": "HPM-STOCK2-TANTAN",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Multicolour",
+    "pdp_color_option": "Multicolour",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Multicolour",
+    "match": true
+   },
+   "current_price": {
+    "listing": 149.0,
+    "pdp_displayed": 149.0,
+    "pdp_state_variant_prices": [
+     149
+    ],
+    "pdp_jsonld": 599,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 599.0,
+    "pdp_displayed": 599.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "HPM-STOCK2-TANTAN-HPM-STOCK2-CP03022026_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 15,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2027-07-02T21:00:00Z"
+  },
+  "pdp_sizes": [
+   "42",
+   "40",
+   "41",
+   "46",
+   "40",
+   "45",
+   "44",
+   "40",
+   "44",
+   "45",
+   "43",
+   "44",
+   "42",
+   "43",
+   "41",
+   "43",
+   "42",
+   "46",
+   "41",
+   "45"
+  ]
+ }
+]
