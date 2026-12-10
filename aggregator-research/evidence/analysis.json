@@ -1,0 +1,188 @@
+{
+ "records": 130,
+ "field_fill": {
+  "title": 130,
+  "brand": 0,
+  "model": 0,
+  "variant": 0,
+  "current_price": 130,
+  "previous_price": 130,
+  "discount_pct_displayed": 130,
+  "retailer": 130,
+  "retailer_product_url": 130,
+  "category": 130,
+  "image_url": 130,
+  "availability_jsonld": 130,
+  "posted_date_displayed": 130
+ },
+ "retailers": [
+  [
+   "Ounass",
+   16
+  ],
+  [
+   "Sun & Sand Sports",
+   15
+  ],
+  [
+   "Levelshoes",
+   14
+  ],
+  [
+   "Nike",
+   12
+  ],
+  [
+   "Virgin Megastore",
+   12
+  ],
+  [
+   "Sharaf DG",
+   12
+  ],
+  [
+   "Mumzworld",
+   9
+  ],
+  [
+   "Puma",
+   8
+  ],
+  [
+   "Azadea",
+   8
+  ],
+  [
+   "Amazon",
+   7
+  ],
+  [
+   "Danubehome",
+   4
+  ],
+  [
+   "Lulu",
+   3
+  ],
+  [
+   "Gap",
+   3
+  ],
+  [
+   "Reef Perfumes",
+   2
+  ],
+  [
+   "Homes R Us",
+   1
+  ],
+  [
+   "Damas",
+   1
+  ],
+  [
+   "Centrepoint",
+   1
+  ],
+  [
+   "ACE",
+   1
+  ],
+  [
+   "Noon",
+   1
+  ]
+ ],
+ "dealoasis_category": [
+  [
+   "Fashion",
+   74
+  ],
+  [
+   "General",
+   20
+  ],
+  [
+   "Electronics",
+   17
+  ],
+  [
+   "Home & Garden",
+   14
+  ],
+  [
+   "Sports",
+   2
+  ],
+  [
+   "Food",
+   2
+  ],
+  [
+   "Supermarkets",
+   1
+  ]
+ ],
+ "priority_category": [
+  [
+   "Fashion",
+   68
+  ],
+  [
+   "Electronics & smartphones",
+   19
+  ],
+  [
+   "Home & living",
+   14
+  ],
+  [
+   "Sports & lifestyle",
+   12
+  ],
+  [
+   "Other / not priority",
+   11
+  ],
+  [
+   "Home appliances",
+   3
+  ],
+  [
+   "Laptops & accessories",
+   1
+  ],
+  [
+   "Cosmetics & personal care",
+   1
+  ],
+  [
+   "Perfumes",
+   1
+  ]
+ ],
+ "dup_url": 0,
+ "dup_title": 0,
+ "discount_display_vs_computed_mismatch": [],
+ "discount_buckets": {
+  "20-39": 80,
+  "40-59": 43,
+  "60+": 7
+ },
+ "comparison_lists": {
+  "greedy": 60,
+  "fynds": 47,
+  "pricena": 39
+ },
+ "cross_matches_ge_0.5": [],
+ "verification": {
+  "not_checked": 100,
+  "price_match": 20,
+  "blocked": 8,
+  "price_mismatch": 1,
+  "no_response": 1
+ },
+ "prev_price_on_retailer_page": {
+  "yes": 20
+ }
+}

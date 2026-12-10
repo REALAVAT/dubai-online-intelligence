@@ -1,0 +1,1 @@
+Saved raw responses (aggregator and retailer HTML/JSON) are kept in the private repository only.

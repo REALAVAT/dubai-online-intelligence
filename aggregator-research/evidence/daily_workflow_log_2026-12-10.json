@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-10T12:24:51+04:00",
+ "step1_collected": 130,
+ "step2_after_dedupe": 130,
+ "step3_after_filter": 89,
+ "step3_dropped": {
+  "not a priority category": 11,
+  "discount below 30%": 29,
+  "price outside AED 30-5000": 1
+ },
+ "step4_candidates": 15,
+ "step5_recheck": {
+  "price_confirmed": 10,
+  "blocked (domain blocked earlier today; not requested again)": 5
+ },
+ "step6_shortlist": 10,
+ "shortlist_verified": 10,
+ "finished": "2026-12-10T12:25:58+04:00",
+ "steps2to6_seconds": 67.6
+}
