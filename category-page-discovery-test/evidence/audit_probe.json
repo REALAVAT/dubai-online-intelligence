@@ -1,0 +1,202 @@
+[
+ {
+  "platform": "centrepoint",
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare-fragrance?p=1",
+  "status": 200,
+  "final": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare-fragrance?p=1",
+  "bytes": 2892215,
+  "next_data": true,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 84,
+   "Product": 84,
+   "Brand": 84,
+   "Offer": 84,
+   "WebPage": 1,
+   "ItemList": 1,
+   "Organization": 1,
+   "ContactPoint": 1
+  },
+  "aed_mentions": 84,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Buy Perfumes &amp; Fragrances Online in UAE | Centrepoint"
+ },
+ {
+  "platform": "faces",
+  "url": "https://www.faces.ae/en/beauty-sale",
+  "status": 200,
+  "final": "https://www.faces.ae/en/beauty-sale",
+  "bytes": 1512645,
+  "next_data": false,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 48,
+   "ItemList": 1
+  },
+  "aed_mentions": 410,
+  "product_tiles": 653,
+  "data_pid": 144,
+  "title": "Offers | Faces UAE"
+ },
+ {
+  "platform": "faces",
+  "url": "https://www.faces.ae/en/perfume",
+  "status": 200,
+  "final": "https://www.faces.ae/en/perfume",
+  "bytes": 1954995,
+  "next_data": false,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 48,
+   "ItemList": 1
+  },
+  "aed_mentions": 323,
+  "product_tiles": 666,
+  "data_pid": 144,
+  "title": "Perfumes | FACES UAE"
+ },
+ {
+  "platform": "lulu",
+  "url": "https://gcc.luluhypermarket.com/en-ae/deals/",
+  "status": 200,
+  "final": "https://gcc.luluhypermarket.com/en-ae/deals/",
+  "bytes": 387140,
+  "next_data": false,
+  "next_f": true,
+  "preloaded": false,
+  "jsonld_types": {
+   "WebSite": 1,
+   "SearchAction": 1,
+   "EntryPoint": 1,
+   "Organization": 1,
+   "PostalAddress": 1
+  },
+  "aed_mentions": 14,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Online Shopping Deals, Supermarket Offers &amp; Up to 50% Off | LuLu UAE"
+ },
+ {
+  "platform": "lulu",
+  "url": "https://gcc.luluhypermarket.com/en-ae/electronics/",
+  "status": 200,
+  "final": "https://gcc.luluhypermarket.com/en-ae/electronics/",
+  "bytes": 512545,
+  "next_data": false,
+  "next_f": true,
+  "preloaded": false,
+  "jsonld_types": {
+   "WebSite": 1,
+   "SearchAction": 1,
+   "EntryPoint": 1,
+   "Organization": 1,
+   "PostalAddress": 1
+  },
+  "aed_mentions": 14,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Buy Electronics Online | TV | Speakers | Mobiles | Cameras | Laptops | | LuLu UAE"
+ },
+ {
+  "platform": "ace",
+  "url": "https://www.aceuae.com/en/category/offers/home-appliances-offers/Small-Appliances",
+  "status": 200,
+  "final": "https://www.aceuae.com/en/category/offers/home-appliances-offers/Small-Appliances",
+  "bytes": 403124,
+  "next_data": false,
+  "next_f": true,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 4,
+   "BreadcrumbList": 1
+  },
+  "aed_mentions": 44,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Small Appliances"
+ },
+ {
+  "platform": "danube",
+  "url": "https://www.danubehome.com/ae/en/c/sale",
+  "status": 200,
+  "final": "https://www.danubehome.com/ae/en/c/sale",
+  "bytes": 1397110,
+  "next_data": true,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 2,
+   "Organization": 1,
+   "ContactPoint": 1,
+   "WebSite": 1,
+   "SearchAction": 1,
+   "WebPage": 1,
+   "BreadcrumbList": 1
+  },
+  "aed_mentions": 254,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Furniture Sale Upto 70% Discounts in UAE | Danube Home"
+ },
+ {
+  "platform": "sssports",
+  "url": "https://en-ae.sssports.com/sale/shoes",
+  "status": 200,
+  "final": "https://en-ae.sssports.com/sale/shoes",
+  "bytes": 1291577,
+  "next_data": false,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "ListItem": 24,
+   "Question": 4,
+   "Answer": 4,
+   "ItemList": 1,
+   "FAQPage": 1
+  },
+  "aed_mentions": 95,
+  "product_tiles": 24,
+  "data_pid": 48,
+  "title": "Shoes Sale | Get Best Branded Shoes Offer In UAE | Up to 60% Off"
+ },
+ {
+  "platform": "homesrus",
+  "url": "https://www.homesrus.ae/en/",
+  "status": 200,
+  "final": "https://www.homesrus.ae/en/",
+  "bytes": 1046907,
+  "next_data": false,
+  "next_f": false,
+  "preloaded": false,
+  "jsonld_types": {
+   "Organization": 1,
+   "ContactPoint": 1,
+   "WebSite": 1
+  },
+  "aed_mentions": 51,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Buy Home Furniture, Decor &amp; Kitchen Accessories Online in UAE"
+ },
+ {
+  "platform": "brandsforless",
+  "url": "https://www.brandsforless.com/en-ae/",
+  "status": 200,
+  "final": "https://www.brandsforless.com/en-ae/",
+  "bytes": 228931,
+  "next_data": false,
+  "next_f": false,
+  "preloaded": true,
+  "jsonld_types": {
+   "Organization": 1
+  },
+  "aed_mentions": 15,
+  "product_tiles": 0,
+  "data_pid": 0,
+  "title": "Brands For Less | Buy Best Branded Products Online in UAE"
+ }
+]

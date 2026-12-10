@@ -1,0 +1,91 @@
+sample,uid,retailer,title,source_category_verbatim,source_category_mapped,keyword_category,analyst_category,source_category_correct,keyword_correct,source_then_keyword_correct
+B: category-page records,CPD-CP-168444988,Centrepoint,Elie Saab Le Parfum Intense Eau de Parfum for Women - 90 ml,Beauty & Personal Care > Fragrance > Women,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-170353340,Centrepoint,Police Men's Grey Round 50 MM Analog Watch | PL.14544JSB/13A,Men > Watches & Jewellery > Watches,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-CP-168709804,Centrepoint,Roberto Cavalli Just Just Cavalli Eau de Toilette for Men - 90 ml,Men > Beauty & Personal Care > Fragrance,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-155314000,Centrepoint,essence I Love Extreme Volume Mascara,Mascaras > Make-Up > Beauty & Personal Care > Eyes,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-163348587,Centrepoint,L'Oréal Paris Hyaluron Expert Replumping Serum with Hyaluronic Acid - 30 ml,Treatments & Serums > Beauty & Personal Care > Skin,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-168515938,Centrepoint,Maison Margiela Replica By The Fireplace Eau de Toilette - 100 ml,Beauty & Personal Care > Fragrance > Unisex,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-168443145,Centrepoint,Dolce & Gabbana The One Gold Intense Eau de Parfum for Men - 100 ml,Men > Beauty & Personal Care > Fragrance,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-169597714,Centrepoint,Kenneth Scott Men's 44.3MM Black Automatic Silicone Watch | K25301-XSRB,Men > Watches & Jewellery > Watches,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-CP-170211829,Centrepoint,P.Calm Holy Basil Bubble Deep Mask,K Beauty > Beauty & Personal Care > Face Moisturisers > Moisturisers > Face Moisturisers > Skin > Skin > Moisturisers,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-169460665,Centrepoint,Givenchy Ange Ou Demon Eau De Parfum,Beauty & Personal Care > Fragrance > Women,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-164876646,Centrepoint,Maybelline New York Super Stay Vinyl Ink Gloss Lipstick,Lips > Make-Up > Beauty & Personal Care > Liquid Lipsticks,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-169195851,Centrepoint,Some By Mi Pdrm Spirulina Pha Betaine Soothing Sherbet Msk 1gm,Masks > Beauty & Personal Care > Masks & Peels > Skin,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-169460681,Centrepoint,GUCCI Intense Oud Eau de Parfum,Beauty & Personal Care > Fragrance > Unisex,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-168330762,Centrepoint,Lee Cooper Men's 42 MM Silver Analog Stainless Steel Watch | LC08142.370,Men > Watches & Jewellery > Watches,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-CP-168027732,Centrepoint,Face facts Overnight Renew Restoring Night Cream - 50 ml,Night Creams > Beauty & Personal Care > Skin > Moisturisers,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-169210261,Centrepoint,Paris Corner Gourmand Coffee Eau de Parfum,Beauty & Personal Care > Fragrance > Unisex,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-169028754,Centrepoint,Valentino Uomo Born In Roma Yellow Dream EDT 100 Ml For Men,Men > Beauty & Personal Care > Fragrance,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-168489550,Centrepoint,Tiziana Terenzi Kirke Extrait de Parfum - 100 ml,Beauty & Personal Care > Fragrance > Unisex,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-CP-170151991,Centrepoint,Sheglam Line & Define Waterproof Liquid Eyeliner 0.5ml,Make-Up > Beauty & Personal Care > Eyeliners > Eyes,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-CP-168243217,Centrepoint,SHEGLAM Kohl Cream Eyeliner Pencil with Sharpener,Make-Up > Beauty & Personal Care > Eyeliners > Eyes,Beauty & skincare,Beauty & skincare,Beauty & skincare,yes,yes,yes
+B: category-page records,CPD-FC-001715189149,Faces,Armani Beauty My Way Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-032815839595,Faces,Valentino Born in Roma Donna Coral Fantasy Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-001711420739,Faces,Armani Beauty Si Vapo  Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-009114317633,Faces,Dior Sauvage  Eau de Parfum,Perfume > Perfumes > Men Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-006614497609,Faces,Chanel COCO MADEMOISELLE,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Beauty & skincare,Perfume & fragrances,yes,no,yes
+B: category-page records,CPD-FC-034811759114,Faces,Yves Saint Laurent Black Opium Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-3346470143234,Faces,Guerlain Insolence Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-034812984377,Faces,Yves Saint Laurent Mon Paris  Eau de Parfum,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-6281101824380,Faces,Arabian Oud 360 Pink,Perfume > Arabic Perfumes > Unisex Arabic Perfume,Perfume & fragrances,Perfume & fragrances,Perfume & fragrances,yes,yes,yes
+B: category-page records,CPD-FC-013518048129,Faces,Guerlain L’Heure Bleue,Perfume > Perfumes > Women Perfume,Perfume & fragrances,Beauty & skincare,Perfume & fragrances,yes,no,yes
+B: category-page records,CPD-DH-810101800462,Danubehome,Monro 6 Drawer Dresser with Mirror - Natural Oak - With 2-Year Warranty,Furniture > Bedroom Storage > Dressers & Mirrors,Home & living,Home & living,Home & living,yes,yes,yes
+B: category-page records,CPD-DH-810401500184,Danubehome,V2 Benedict 1-Seater Fabric Recliner,Furniture > Sofas & Recliners > Recliners,Home & living,Home & living,Home & living,yes,yes,yes
+B: category-page records,CPD-DH-470500403633,Danubehome,"Ariete Retro Style Drip Coffee Machine, Make 4 to 12 Cups Delicious Long Coffee Maker Perfect for Powder, ART1342-V-BL (Blue)",Electronics & Appliances > Kitchen Appliances > Coffee Makers & Grinders,Home appliances,Home appliances,Home appliances,yes,yes,yes
+B: category-page records,CPD-DH-810401500187,Danubehome,Benedict 1 Seater Fabric Recliner-Chocolate,Furniture > Sofas & Recliners > Recliners,Home & living,Other (grocery / consumables),Home & living,yes,no,yes
+B: category-page records,CPD-DH-810806001366,Danubehome,Royal Pillow Top Bonnell Side Encased King Mattress-180x200x30 cm-With 15-Year Warranty,Furniture > Mattresses > King Bed Mattresses,Home & living,Home & living,Home & living,yes,yes,yes
+B: category-page records,CPD-DH-470500403622,Danubehome,"Ariete 1389/15 Retro Style Espresso Machine with Built-in Milk Frother, Barista Coffee Maker for Americanos, Lattes & Cappuccinos, Compatible with Powder & Pods Filter Holder",Electronics & Appliances > Kitchen Appliances > Coffee Makers & Grinders,Home appliances,Other (grocery / consumables),Home appliances,yes,no,yes
+B: category-page records,CPD-DH-470500403625,Danubehome,"Magic Bullet MB4-0612 High-Speed Blender 400W 4-Piece Multi-Function Blender for Smoothies, Sauces, Dips & Mixing",Electronics & Appliances > Kitchen Appliances > Hand Mixers & Blenders,Home appliances,Home appliances,Home appliances,yes,yes,yes
+B: category-page records,CPD-DH-470500403617,Danubehome,"Nutricook 4-Slice Digital Toaster with Digital Controls for Family Breakfasts, Bread and Everyday Toasting",Electronics & Appliances > Kitchen Appliances > Bread and Sandwich Makers,Home appliances,Other useful consumer products,Home appliances,yes,no,yes
+B: category-page records,CPD-DH-810300400095,Danubehome,Onix TV Unit for TVs upto 70 Inches with Storage-2 Years Warranty,Furniture > Living Room > TV & Media Units,Home & living,Home & living,Home & living,yes,yes,yes
+B: category-page records,CPD-DH-470500403621,Danubehome,"Ariete Vintage 58304 Glass Jug Blender, 1000W, 1.5 Litre Capacity Glass Jug, 4 Speeds + Pulse, Ice Crush Function, Anti Slip Feet, Stainless Steel Blades",Electronics & Appliances > Kitchen Appliances > Hand Mixers & Blenders,Home appliances,Home appliances,Home appliances,yes,yes,yes
+B: category-page records,CPD-AC-2343103,ACE,"Zero Midnight Foot Massager, ZERO MIDNIGHT",Offers > Clearance deals,(not informative),Other useful consumer products,Other useful consumer products,n/a,yes,yes
+B: category-page records,CPD-AC-2317718,ACE,"Amefa Haydn Stainless Steel Table Knives (Silver, 2 Pc.)",Offers > Clearance deals,(not informative),Home & living,Home & living,n/a,yes,yes
+B: category-page records,CPD-AC-2342453,ACE,Dyson Cyclone V10 Submarine Cordless Stick Wet & Dry Vacuum Cleaner (150 AW),Offers > Small appliances,Home appliances,Home appliances,Home appliances,yes,yes,yes
+B: category-page records,CPD-AC-2344988,ACE,"Ecovacs Cordless Robotic Pool Cleaner, Ultramarine P1 (4,800 GPH)",Offers > Small appliances,Home appliances,Other useful consumer products,Home appliances,yes,no,yes
+B: category-page records,CPD-AC-2318204,ACE,ProGarden Solar Lamp Stainless Cylinder (Dia. 6 cm),Offers > Clearance deals,(not informative),Home & living,Home & living,n/a,yes,yes
+B: category-page records,CPD-AC-2293417,ACE,"LG PuriCare Air Purifier, AS60GHWG0 (62 sq.m.)",Offers > Small appliances,Home appliances,Other useful consumer products,Home appliances,yes,no,yes
+B: category-page records,CPD-AC-2346796,ACE,Dr Scent Zen Scent Smart Diffuser (White),Offers > Small appliances,Home appliances,Other useful consumer products,Home appliances,yes,no,yes
+B: category-page records,CPD-AC-625777,ACE,"Traveller Chattaf Shattaf Travel Bidet Sprayer (120 cm, Silver/Blue)",Offers > Clearance deals,(not informative),Other useful consumer products,Home & living,n/a,no,no
+B: category-page records,CPD-AC-2132279,ACE,Suki Steel Wire Cable (Sold Per Meter),Offers > Clearance deals,(not informative),Other useful consumer products,Other useful consumer products,n/a,yes,yes
+B: category-page records,CPD-AC-2318206,ACE,ProGarden Solar Light (Dia 55 mm),Offers > Clearance deals,(not informative),Other useful consumer products,Home & living,n/a,no,no
+B: category-page records,CPD-SS-NBMR530KAD,Sun & Sand Sports,New Balance men's 530 shoe,Shoes > Men > Sneakers > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-PM39884602,Sun & Sand Sports,PUMA women's speedcat og shoes,Shoes > Unisex > Laced Shoes > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-AS1203A275-110,Sun & Sand Sports,Asics gt-2160 shoes,Shoes > Men > Laced Shoes > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-NKHM9862-001,Sun & Sand Sports,Nike men's court vision low shoes,Shoes > Men > Laced Shoes > Lifestyle,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-NBM10804EF-2E,Sun & Sand Sports,New Balance men's 1080v15 running shoes,Shoes > Men > Laced Shoes > Running,Sportswear & lifestyle,Sportswear & lifestyle,Sportswear & lifestyle,yes,yes,yes
+B: category-page records,CPD-SS-VACRQBYS,Sun & Sand Sports,Vans authentic unisex shoes,Shoes > Unisex > Laced Shoes > Skateboarding,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-NBWS327KA,Sun & Sand Sports,New Balance women's 327 shoes,Shoes > Women > Sneakers > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-NBM6036PY-D,Sun & Sand Sports,New Balance men's 603 shoes,Shoes > Men > Laced Shoes > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-NBG740543-M,Sun & Sand Sports,New Balance kids' 740 lace shoes,Shoes > Kids > Laced Shoes > Sports Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+B: category-page records,CPD-SS-TMA2FK2W,Sun & Sand Sports,Timberland women's field chelsea boots,Shoes > Women > Boots > Outdoor,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-80b1e3dc,Homes R Us,"Andora 3 Drawer Nightstand, White",DealOasis: Home & Garden,Home & living,Home & living,Home & living,yes,yes,yes
+A: current DealOasis records,DO-e3f8c9eb,Nike,Nike Air Max Big Bubble Men's shoes,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-6e4a8f81,Faces,Reef Perfumes Reef 41,DealOasis: Fashion,Fashion,Perfume & fragrances,Perfume & fragrances,no,yes,no
+A: current DealOasis records,DO-3e948d6a,Levelshoes,Mengloria Penny loafers,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-925f61d5,Levelshoes,Aquazzura Soft Sky 85 pumps,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-fc465e48,Nike,Nike Alphafly 3 Men's Road Racing Shoes,DealOasis: Fashion,Fashion,Fashion,Sportswear & lifestyle,no,no,no
+A: current DealOasis records,DO-dd1a97d2,Azadea,Anthropologie Ric Rac Cotton Table Runner,DealOasis: Home & Garden,Home & living,Home & living,Home & living,yes,yes,yes
+A: current DealOasis records,DO-07befb3a,Farfetch,AMI Paris black wool scarf with Ami de Coeur patch,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-efa084f3,Virgin Megastore,Bose Soundlink Flex Portable Speaker (2nd Gen) - Rosewood Mauve,DealOasis: Electronics,Electronics,Electronics,Electronics,yes,yes,yes
+A: current DealOasis records,DO-88d34a13,Levelshoes,Balenciaga Pocket sneakers,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-73770248,Centrepoint,Levi's 555 Relaxed Straight Fit Blue 5-Pockets Men's Jeans Inseam 32,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-e29721d0,Sharaf DG,Uni General Dual Stack Air Fryer - UG-0924AFBK,DealOasis: Home & Garden,Home & living,Home appliances,Home appliances,no,yes,no
+A: current DealOasis records,DO-c985e58f,Mumzworld,Philips Avent Premium Fast Bottle Warmer,DealOasis: General,(not informative),Home appliances,Home appliances,n/a,yes,yes
+A: current DealOasis records,DO-2add9e17,Danubehome,Mira Bar Stool-Black,DealOasis: Home & Garden,Home & living,Home & living,Home & living,yes,yes,yes
+A: current DealOasis records,DO-d9760a3d,Damas,Barcelona Mother Of Pearl Ring in 18K Yellow Gold,DealOasis: General,(not informative),Fashion,Fashion,n/a,yes,yes
+A: current DealOasis records,DO-cc5e0c18,Danubehome,Paloz 1+2-Seater High Table Set - Sonoma Oak/White - With 2-Year Warranty,DealOasis: Home & Garden,Home & living,Home & living,Home & living,yes,yes,yes
+A: current DealOasis records,DO-c88b0411,Levelshoes,Vanina Eclat de Marguerites bag,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-d17dba94,Mumzworld,Mustela Gentle Cleansing Gel 500ml - Pack Of 2,DealOasis: General,(not informative),Beauty & skincare,Beauty & skincare,n/a,yes,yes
+A: current DealOasis records,DO-21810cb4,Damas,Dubai Mother Of Pearl Reversible Bracelet in 18K Yellow Gold,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-600eff11,Namshi,Khizana Shimmer A-line Dress,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-1af593b0,Damas,Joy Mother Of Pearl Earring in 18K Yellow Gold,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-687100ee,Levelshoes,Amina Muaddi Begum Glass sling pumps,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-79625c32,Namshi,Seventy Five Rectangular Thick Frame Sunglasses,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-10c886e9,Sun & Sand Sports,PUMA Women's Speedcat OG Shoes Red,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-009aebf5,Sharaf DG,AFRA 30W Bluetooth Speaker - AF-0030BSBK,DealOasis: Electronics,Electronics,Electronics,Electronics,yes,yes,yes
+A: current DealOasis records,DO-f1341f35,Carrefour,LG XBoom Go XG2- Portable Bluetooth Speaker with Rugged Design,DealOasis: Electronics,Electronics,Electronics,Electronics,yes,yes,yes
+A: current DealOasis records,DO-b79bdceb,Carrefour,"AZTECH Fixed TV Wall Mount with Swivel and tilt for Most 50-120 Inch Flat Screen LED, LCD TV Wall Mount TV Bracket up to VESA 900 * 600 MM 150KG (330lbs) Elite Series",DealOasis: Electronics,Electronics,Electronics,Electronics,yes,yes,yes
+A: current DealOasis records,DO-9f9cd189,Levelshoes,Cult Gaia Mercier mini shoulder bag,DealOasis: Fashion,Fashion,Fashion,Fashion,yes,yes,yes
+A: current DealOasis records,DO-bc5d485c,ACE,"Levin COB Striplight IP20 (3000 K, 10 m)",DealOasis: General,(not informative),Other useful consumer products,Other useful consumer products,n/a,yes,yes
+A: current DealOasis records,DO-892c615a,Amazon,"soundcore by Anker P31i ANC Earbuds, Hi-Res, 50H, Translation | Real-Time Adaptive Noise Cancelling, Hi-Res Sound, Translation Earbuds, 50H Playtime, Spatial Audio, Fast Charging, IP55",DealOasis: Electronics,Electronics,Smartphones & accessories,Smartphones & accessories,no,yes,no

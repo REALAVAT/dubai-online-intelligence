@@ -1,0 +1,19 @@
+{"ts": "2026-12-10T17:48:36+04:00", "platform": "www.centrepointstores.com", "purpose": "robots", "url": "https://www.centrepointstores.com/robots.txt", "status": 200, "bytes": 1508}
+{"ts": "2026-12-10T17:48:38+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://www.centrepointstores.com/ae/en/static/termsandconditions", "final_url": "https://www.centrepointstores.com/ae/en/static/term
+{"retailer": "Centrepoint", "status": 200, "text_chars": 16836} 1
+{"ts": "2026-12-10T17:48:44+04:00", "platform": "www.faces.ae", "purpose": "robots", "url": "https://www.faces.ae/robots.txt", "status": 200, "bytes": 2283}
+{"ts": "2026-12-10T17:48:46+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://www.faces.ae/en/Terms-and-Conditions.html", "final_url": "https://www.faces.ae/en/Terms-and-Conditions.html", "status": 200, 
+{"retailer": "Faces", "status": 200, "text_chars": 52001} 9
+{"ts": "2026-12-10T17:48:52+04:00", "platform": "www.aceuae.com", "purpose": "robots", "url": "https://www.aceuae.com/robots.txt", "status": 200, "bytes": 426}
+{"ts": "2026-12-10T17:48:54+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://www.aceuae.com/en/pages/terms-conditions", "final_url": "https://www.aceuae.com/en/pages/terms-conditions", "status": 200, "b
+{"retailer": "ACE", "status": 200, "text_chars": 55873} 5
+{"ts": "2026-12-10T17:49:00+04:00", "platform": "www.danubehome.com", "purpose": "robots", "url": "https://www.danubehome.com/robots.txt", "status": 200, "bytes": 3555}
+{"ts": "2026-12-10T17:49:02+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://www.danubehome.com/ae/en/terms-and-conditions", "final_url": "https://www.danubehome.com/ae/en/terms-and-conditions", "status
+{"retailer": "Danubehome", "status": 200, "text_chars": 8596} 1
+{"ts": "2026-12-10T17:49:08+04:00", "platform": "en-ae.sssports.com", "purpose": "robots", "url": "https://en-ae.sssports.com/robots.txt", "status": 200, "bytes": 612}
+{"ts": "2026-12-10T17:49:10+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://en-ae.sssports.com/policy-terms-and-conditions.html", "final_url": "https://en-ae.sssports.com/policy-terms-and-conditions.ht
+{"retailer": "Sun & Sand Sports", "status": 200, "text_chars": 28989} 8
+{"ts": "2026-12-10T17:49:16+04:00", "platform": "gcc.luluhypermarket.com", "purpose": "robots", "url": "https://gcc.luluhypermarket.com/robots.txt", "status": 200, "bytes": 1808}
+{"ts": "2026-12-10T17:49:18+04:00", "platform": "terms", "purpose": "terms_scan", "method": "GET", "url": "https://gcc.luluhypermarket.com/en-ae/termsAndConditions", "final_url": "https://gcc.luluhypermarket.com/en-ae/termsAndConditions/", 
+{"retailer": "Lulu", "status": 200, "text_chars": 54407} 5
+DONE

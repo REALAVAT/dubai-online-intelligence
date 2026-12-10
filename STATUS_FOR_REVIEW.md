@@ -1,10 +1,20 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, 5:18 PM Dubai time (UTC+4)
+Last updated: Thursday, Dec 10, 2026, about 6:10 PM Dubai time (UTC+4)
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
-## Latest result: category-priority refinement of the shortlist
+## Latest result: category-page discovery test (Dec 10, about 6:10 PM Dubai time)
+
+- Report: [category-page-discovery-test/CATEGORY_PAGE_DISCOVERY_TEST.md](category-page-discovery-test/CATEGORY_PAGE_DISCOVERY_TEST.md). Audit: [CATEGORY_SOURCE_AUDIT.csv](category-page-discovery-test/CATEGORY_SOURCE_AUDIT.csv). Comparison: [DISCOVERY_COMPARISON.csv](category-page-discovery-test/DISCOVERY_COMPARISON.csv). Products: [CATEGORY_PAGE_PRODUCTS.csv](category-page-discovery-test/CATEGORY_PAGE_PRODUCTS.csv). New good deals: [CATEGORY_PAGE_GOOD_DEALS.csv](category-page-discovery-test/CATEGORY_PAGE_GOOD_DEALS.csv). Combined list: [COMBINED_SHORTLIST.csv](category-page-discovery-test/COMBINED_SHORTLIST.csv).
+- 16 retailer category/sale pages (Centrepoint, Faces, ACE, Danube Home, Sun & Sand Sports; Lulu is browser-only). The same unchanged pipeline and thresholds were used, with product-page verification.
+- 435 deals from 16 requests (current method: 416 from 333). Highest-priority share is 47.8% (current 21.6%). Retailers dropped to 5 (current 24), and Centrepoint supplies 62% of deals. Electronics and phones: 0.
+- 23 new GOOD deals, all price-verified: 16 perfumes, 7 watches. Beauty, skincare, haircare and appliance pages gave 0 GOOD. Sale sections gave 1 GOOD; plain category pages gave 22.
+- Retailer categories were never wrong in a 60-item sample (54 right, 6 uninformative). The keyword classifier got 50 of 60 right.
+- Faces listing prices failed 4 of 4 product-page checks ("from" price). Two false TOP deals appeared from "probable" comparables (Pegasus 42 vs EasyOn / SE). Scoring was not changed.
+- Verdict: hybrid. Add Centrepoint fragrance and watch pages, keep DealOasis, use the retailer category first, and keep verification mandatory. The current ranking is untouched.
+
+## Earlier: category-priority refinement of the shortlist
 
 - **Category-priority refinement (Dec 10, 5:18 PM Dubai time):** the same 32 qualified deals re-ranked with a bounded priority bonus (tier A +2.0, B +1.0, C 0 on Deal Score, sort only). Scores, confidence and eligibility are unchanged. Priority-category products in the top 10 went from 4 to 7. Report: [deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md](deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md). Revised list: [deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv](deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv). Comparison: [deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv](deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv). Script: [deal-optimization/category-priority/category_priority.py](deal-optimization/category-priority/category_priority.py).
 - Same 32 qualified deals; only the order changed. Top 10: priority-category (perfume, headphones, power bank) 4 to 7, fashion/footwear/sportswear 6 to 3. Top-10 mean Deal Score 76.68 to 76.32.
