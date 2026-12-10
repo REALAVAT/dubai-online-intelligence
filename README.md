@@ -15,6 +15,9 @@ Finds real UAE retail deals for Ahmad's Instagram page **Dubai Online**. Ahmad b
 
 ## Latest result: deal intelligence optimization (Dec 10, 2026)
 
+Chat report of the deal optimization result: [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md)
+
+
 Start at [deal-optimization/README.md](deal-optimization/README.md). For answers, see [FINAL_RECOMMENDATION.md](deal-optimization/FINAL_RECOMMENDATION.md).
 
 - 582 real records (416 deals) from DealOasis and the permitted Centrepoint listing were tested through 6 rounds: baseline, filters, weights, verification, error analysis, thresholds and sensitivity.
