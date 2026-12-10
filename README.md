@@ -3,8 +3,9 @@
 Finds real UAE retail deals for Ahmad's Instagram page **Dubai Online**. Ahmad buys products locally and delivers them to customers, so this is **not** affiliate marketing. Accuracy beats volume: no mock data, no simulated prices, nothing marked verified without a real test.
 
 ## Status
-Updated Dec 10, 2026, 5:10 PM Dubai time. The full status and an index of all results are in [STATUS_FOR_REVIEW.md](STATUS_FOR_REVIEW.md).
-- Latest: deal intelligence optimization, with 32 verified good deals. See [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md) and [deal-optimization/](deal-optimization/).
+Updated Dec 10, 2026, 5:18 PM Dubai time. The full status and an index of all results are in [STATUS_FOR_REVIEW.md](STATUS_FOR_REVIEW.md).
+- Latest: category-priority refinement of the shortlist (ranking only; scoring unchanged). See [deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md](deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md), [deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv](deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv) and [deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv](deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv).
+- Before that: deal intelligence optimization, with 32 verified good deals. See [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md) and [deal-optimization/](deal-optimization/).
 - Aggregator-first research: see [aggregator-research/](aggregator-research/).
 - Day-1 retailer extraction feasibility test: see [feasibility/extraction-test/](feasibility/extraction-test/). The day-2 rerun is on Dec 11 at 11:30 AM Dubai time.
 - Phase 2 engine: built, but stored 0 real prices. See [PHASE2_REVIEW.md](PHASE2_REVIEW.md). Main application work is stopped.

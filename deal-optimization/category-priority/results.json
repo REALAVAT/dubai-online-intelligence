@@ -1,0 +1,457 @@
+{
+ "variants": {
+  "V0 current (Deal Score order)": {
+   "top10_A": 4,
+   "top10_C": 6,
+   "top20_A": 9,
+   "top20_C": 11,
+   "top10_mean_deal": 76.68,
+   "top20_mean_deal": 75.71,
+   "top10_min_deal": 75.8,
+   "top20_min_deal": 74.2,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 0,
+   "worst_inversion_pts": 0.0,
+   "worst_inversion_pair": null
+  },
+  "V1 tie-break only (tier, then score)": {
+   "top10_A": 4,
+   "top10_C": 6,
+   "top20_A": 9,
+   "top20_C": 11,
+   "top10_mean_deal": 76.68,
+   "top20_mean_deal": 75.71,
+   "top10_min_deal": 75.8,
+   "top20_min_deal": 74.2,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 14,
+   "worst_inversion_pts": 0.7,
+   "worst_inversion_pair": [
+    "Versace Eros Pour Femme EDP Natural Spray for Women - 100 ml",
+    "Guess Men's 42MM Black Chronograph Silicone Watch | GW0422G2"
+   ]
+  },
+  "V2 bonus A+1 / B+0.5": {
+   "top10_A": 5,
+   "top10_C": 5,
+   "top20_A": 9,
+   "top20_C": 11,
+   "top10_mean_deal": 76.62,
+   "top20_mean_deal": 75.71,
+   "top10_min_deal": 75.4,
+   "top20_min_deal": 74.2,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 19,
+   "worst_inversion_pts": 1.0,
+   "worst_inversion_pair": [
+    "Paco Rabanne 1 Million Eau De Toilette - 200 ml",
+    "Guess LUA SMALL Studded Hobo Shoulder Bag"
+   ]
+  },
+  "V3 bonus A+2 / B+1 (CHOSEN)": {
+   "top10_A": 7,
+   "top10_C": 3,
+   "top20_A": 10,
+   "top20_C": 10,
+   "top10_mean_deal": 76.32,
+   "top20_mean_deal": 75.61,
+   "top10_min_deal": 74.8,
+   "top20_min_deal": 72.3,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 45,
+   "worst_inversion_pts": 2.0,
+   "worst_inversion_pair": [
+    "Versace Eros Pour Femme EDP Natural Spray for Women - 100 ml",
+    "Lacoste Mens 2011218 Multi Dial Watch 44 mm, Green"
+   ]
+  },
+  "V4 bonus A+4 / B+2": {
+   "top10_A": 9,
+   "top10_C": 1,
+   "top20_A": 10,
+   "top20_C": 10,
+   "top10_mean_deal": 75.76,
+   "top20_mean_deal": 75.61,
+   "top10_min_deal": 74.6,
+   "top20_min_deal": 72.3,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 65,
+   "worst_inversion_pts": 3.9,
+   "worst_inversion_pair": [
+    "Guess Men's 1981 Los Angeles EDT Spray - 100 ml",
+    "Nike Shox TL Women's Shoes"
+   ]
+  },
+  "V5 strict tier first": {
+   "top10_A": 10,
+   "top10_C": 0,
+   "top20_A": 10,
+   "top20_C": 10,
+   "top10_mean_deal": 75.21,
+   "top20_mean_deal": 75.61,
+   "top10_min_deal": 72.3,
+   "top20_min_deal": 72.3,
+   "top20_min_conf": 82.5,
+   "top20_weak_labels": 0,
+   "inversion_pairs": 69,
+   "worst_inversion_pts": 5.5,
+   "worst_inversion_pair": [
+    "Guess Men's 1981 Los Angeles EDT Spray - 100 ml",
+    "Lacoste Mens 2011218 Multi Dial Watch 44 mm, Green"
+   ]
+  }
+ },
+ "near": [
+  {
+   "title": "Reef Perfumes Reef 41",
+   "retailer": "Faces",
+   "price": "199.5",
+   "category": "Perfume & fragrances",
+   "sub": "Perfume",
+   "tier": "A",
+   "deal": 71.1,
+   "conf": 85.5,
+   "was": "399",
+   "disc": "50.0"
+  },
+  {
+   "title": "Reef Perfumes Reef 42",
+   "retailer": "Faces",
+   "price": "199.5",
+   "category": "Perfume & fragrances",
+   "sub": "Perfume",
+   "tier": "A",
+   "deal": 71.1,
+   "conf": 85.5,
+   "was": "399",
+   "disc": "50.0"
+  },
+  {
+   "title": "Burberry My Burberry Black Eau de Parfum for Women - 90 ml",
+   "retailer": "Centrepoint",
+   "price": "400",
+   "category": "Perfume & fragrances",
+   "sub": "Perfume",
+   "tier": "A",
+   "deal": 68.5,
+   "conf": 91.5,
+   "was": "626",
+   "disc": "36.1"
+  },
+  {
+   "title": "Deborah Extraordinary 5-in-1 Mascara",
+   "retailer": "Centrepoint",
+   "price": "30",
+   "category": "Beauty & skincare",
+   "sub": "Beauty & personal care",
+   "tier": "A",
+   "deal": 63.1,
+   "conf": 90.5,
+   "was": "60",
+   "disc": "50.0"
+  },
+  {
+   "title": "Trands Magnetic Wireless Power Bank, 10000mAh, PB1562",
+   "retailer": "Lulu",
+   "price": "89",
+   "category": "Smartphones & accessories",
+   "sub": "Power bank",
+   "tier": "A",
+   "deal": 62.4,
+   "conf": 84.5,
+   "was": "159",
+   "disc": "44.0"
+  },
+  {
+   "title": "Mustela Gentle Cleansing Gel 500ml - Pack Of 2",
+   "retailer": "Mumzworld",
+   "price": "98",
+   "category": "Beauty & skincare",
+   "sub": "Beauty & personal care",
+   "tier": "A",
+   "deal": 62.0,
+   "conf": 88.5,
+   "was": "151",
+   "disc": "35.1"
+  },
+  {
+   "title": "Alonzo Fabric Sofabed - Light Grey",
+   "retailer": "Danubehome",
+   "price": "425",
+   "category": "Home & living",
+   "sub": "Home & living",
+   "tier": "B",
+   "deal": 61.9,
+   "conf": 78.5,
+   "was": "1299",
+   "disc": "67.3"
+  },
+  {
+   "title": "Lyon Glass Top Coffee Table, Cream",
+   "retailer": "Homes R Us",
+   "price": "1299",
+   "category": "Home & living",
+   "sub": "Home & living",
+   "tier": "B",
+   "deal": 61.0,
+   "conf": 79.5,
+   "was": "2495",
+   "disc": "47.9"
+  },
+  {
+   "title": "Corta Dresser with Mirror, Grey",
+   "retailer": "Homes R Us",
+   "price": "1339",
+   "category": "Home & living",
+   "sub": "Home & living",
+   "tier": "B",
+   "deal": 60.5,
+   "conf": 78.5,
+   "was": "2532",
+   "disc": "47.1"
+  },
+  {
+   "title": "Porodo Lifestyle Chillo Glacia 3600 mAh Portable Handheld Fan, Grey, PDLFSTM57GY",
+   "retailer": "Lulu",
+   "price": "49",
+   "category": "Home appliances",
+   "sub": "Home appliance",
+   "tier": "B",
+   "deal": 60.3,
+   "conf": 84.5,
+   "was": "99",
+   "disc": "50.5"
+  },
+  {
+   "title": "Philips Avent Premium Fast Bottle Warmer",
+   "retailer": "Mumzworld",
+   "price": "252",
+   "category": "Home appliances",
+   "sub": "Home appliance",
+   "tier": "B",
+   "deal": 60.0,
+   "conf": 91.5,
+   "was": "343",
+   "disc": "26.5"
+  }
+ ],
+ "blocked": [
+  {
+   "title": "soundcore by Anker P30i ANC Earbuds, 45H Playtime, Powerful Bass | Strong and smart adaptive ANC, powerful bass, 45H playtime, 2-in-1 case and phone stand, IP54, Bluetooth 5.4, app control",
+   "retailer": "Amazon",
+   "deal": 68.9,
+   "conf": 47.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "Anker 5000 mAh Anker Nano Power Bank, Ultra-Slim 5,000mAh Magnetic Battery Pack, Qi2 Certified 7.5W / 15W Wireless Charging, 20W USB-C Fast Charging, MagSafe-Compatible Portable Charger, for iPhone",
+   "retailer": "Noon",
+   "deal": 68.8,
+   "conf": 41.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "OMAKSS 65W USB C Charger for Lenovo ThinkPad Yoga HP Chromebook Power Supply for Dell Latitude XPS Huawei Laptop PC Type C Charger Adapter for MacBook Pro Air Asus Acer Samsung Google",
+   "retailer": "Noon",
+   "deal": 66.0,
+   "conf": 47.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "soundcore by Anker Soundcore 2 Speaker, 12W Stereo, IPX7, 24H | Bluetooth 5, BassUp, wireless stereo pairing, 12W stereo sound, for home outdoors travel",
+   "retailer": "Amazon",
+   "deal": 65.2,
+   "conf": 49.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "GoPro Lit Hero Action Camera",
+   "retailer": "Virgin Megastore",
+   "deal": 64.9,
+   "conf": 44.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "Ugreen Vertical Ergonomic Mouse, Dual-Mode, Wireless Mouse 2.4G With USB Receiver, Bluetooth Mouse 4 adjustable DPI up to 4000 DPI 5 Buttons, Silent, Smooth For Laptop, Desktop, PC, Macbook, Office",
+   "retailer": "Noon",
+   "deal": 64.0,
+   "conf": 35.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "Soundcore by Anker Q20i Hybrid Active Noise Cancelling Headphones, Black | Over-Ear, Bluetooth, 40H ANC Playtime, Hi-Res Audio, Big Bass, Transparency Mode, Customize via App, Travel, Home, Office",
+   "retailer": "Amazon",
+   "deal": 63.7,
+   "conf": 47.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "soundcore by Anker P31i ANC Earbuds, Hi-Res, 50H, Translation | Real-Time Adaptive Noise Cancelling, Hi-Res Sound, Translation Earbuds, 50H Playtime, Spatial Audio, Fast Charging, IP55",
+   "retailer": "Amazon",
+   "deal": 61.9,
+   "conf": 47.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "Anker 633 Magsafe Power Bank, 10,000mAh Magnetic Portable Charger, PD 20W | Foldable Stand Wireless Charger with 20W USB-C Power Delivery, MagSafe-Compatible for iPhone 16/15/14/13/12 Series, Black",
+   "retailer": "Amazon",
+   "deal": 61.2,
+   "conf": 47.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "Philips 2000 Series Steam Iron DST2020/36",
+   "retailer": "Sharaf DG",
+   "deal": 61.0,
+   "conf": 49.0,
+   "tier": "B",
+   "vr": "not_requested_domain_blocked_today"
+  },
+  {
+   "title": "GoPro Max2",
+   "retailer": "Virgin Megastore",
+   "deal": 60.2,
+   "conf": 44.0,
+   "tier": "A",
+   "vr": "not_requested_domain_blocked_today"
+  }
+ ],
+ "dist": {
+  "10": {
+   "old_cat": {
+    "Fashion": 6,
+    "Electronics": 1,
+    "Perfume & fragrances": 3
+   },
+   "new_cat": {
+    "Electronics": 1,
+    "Perfume & fragrances": 5,
+    "Fashion": 3,
+    "Smartphones & accessories": 1
+   },
+   "old_tier": {
+    "C": 6,
+    "A": 4
+   },
+   "new_tier": {
+    "A": 7,
+    "C": 3
+   },
+   "old_sub": {
+    "Fashion accessory: watch (non-smart)": 3,
+    "Earbuds / headphones": 1,
+    "Fashion accessory: bag": 1,
+    "Perfume": 3,
+    "Footwear": 2
+   },
+   "new_sub": {
+    "Earbuds / headphones": 1,
+    "Perfume": 5,
+    "Fashion accessory: watch (non-smart)": 2,
+    "Power bank": 1,
+    "Fashion accessory: bag": 1
+   }
+  },
+  "20": {
+   "old_cat": {
+    "Fashion": 8,
+    "Electronics": 1,
+    "Perfume & fragrances": 7,
+    "Smartphones & accessories": 1,
+    "Sportswear & lifestyle": 3
+   },
+   "new_cat": {
+    "Electronics": 1,
+    "Perfume & fragrances": 8,
+    "Fashion": 7,
+    "Smartphones & accessories": 1,
+    "Sportswear & lifestyle": 3
+   },
+   "old_tier": {
+    "C": 11,
+    "A": 9
+   },
+   "new_tier": {
+    "A": 10,
+    "C": 10
+   },
+   "old_sub": {
+    "Fashion accessory: watch (non-smart)": 3,
+    "Earbuds / headphones": 1,
+    "Fashion accessory: bag": 1,
+    "Perfume": 7,
+    "Footwear": 6,
+    "Power bank": 1,
+    "Fashion accessory: sunglasses": 1
+   },
+   "new_sub": {
+    "Earbuds / headphones": 1,
+    "Perfume": 8,
+    "Fashion accessory: watch (non-smart)": 3,
+    "Power bank": 1,
+    "Fashion accessory: bag": 1,
+    "Footwear": 6
+   }
+  },
+  "32": {
+   "old_cat": {
+    "Fashion": 17,
+    "Electronics": 1,
+    "Perfume & fragrances": 8,
+    "Smartphones & accessories": 1,
+    "Sportswear & lifestyle": 5
+   },
+   "new_cat": {
+    "Electronics": 1,
+    "Perfume & fragrances": 8,
+    "Fashion": 17,
+    "Smartphones & accessories": 1,
+    "Sportswear & lifestyle": 5
+   },
+   "old_tier": {
+    "C": 22,
+    "A": 10
+   },
+   "new_tier": {
+    "A": 10,
+    "C": 22
+   },
+   "old_sub": {
+    "Fashion accessory: watch (non-smart)": 4,
+    "Earbuds / headphones": 1,
+    "Fashion accessory: bag": 2,
+    "Perfume": 8,
+    "Footwear": 11,
+    "Power bank": 1,
+    "Fashion accessory: sunglasses": 1,
+    "Clothing": 3,
+    "Sports equipment": 1
+   },
+   "new_sub": {
+    "Earbuds / headphones": 1,
+    "Perfume": 8,
+    "Fashion accessory: watch (non-smart)": 4,
+    "Power bank": 1,
+    "Fashion accessory: bag": 2,
+    "Footwear": 11,
+    "Fashion accessory: sunglasses": 1,
+    "Clothing": 3,
+    "Sports equipment": 1
+   }
+  }
+ }
+}

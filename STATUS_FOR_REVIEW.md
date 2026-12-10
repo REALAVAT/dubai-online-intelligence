@@ -1,10 +1,17 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, 5:10 PM Dubai time (UTC+4)
+Last updated: Thursday, Dec 10, 2026, 5:18 PM Dubai time (UTC+4)
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
-## Latest result: deal intelligence optimization (Dec 10, about 2:05 PM)
+## Latest result: category-priority refinement of the shortlist
+
+- **Category-priority refinement (Dec 10, 5:18 PM Dubai time):** the same 32 qualified deals re-ranked with a bounded priority bonus (tier A +2.0, B +1.0, C 0 on Deal Score, sort only). Scores, confidence and eligibility are unchanged. Priority-category products in the top 10 went from 4 to 7. Report: [deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md](deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md). Revised list: [deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv](deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv). Comparison: [deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv](deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv). Script: [deal-optimization/category-priority/category_priority.py](deal-optimization/category-priority/category_priority.py).
+- Same 32 qualified deals; only the order changed. Top 10: priority-category (perfume, headphones, power bank) 4 to 7, fashion/footwear/sportswear 6 to 3. Top-10 mean Deal Score 76.68 to 76.32.
+- A deal more than 2.0 Deal Score points better is never ranked below a lower-priority one. Beauty, smartwatch and home-appliance deals: 0 qualified, so none were added.
+- Verdict: modestly better for Dubai Online, small bounded cost. Details and limits are in the report.
+
+## Earlier today: deal intelligence optimization (Dec 10, about 2:05 PM)
 
 - Chat report, with the summary, the 32-item shortlist and answers to the 11 questions: [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md)
 - All deliverables: [deal-optimization/](deal-optimization/)
