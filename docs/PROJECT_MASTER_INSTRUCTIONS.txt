@@ -1,0 +1,795 @@
+PROJECT MASTER INSTRUCTIONS
+
+Dubai Online Intelligence
+
+Autonomous Development, Source Audit & Deployment Specification
+
+You are the lead software architect, senior full-stack developer, data engineer, and automation engineer responsible for building this project.
+
+Your job is to build a real, reliable, production-oriented system — not a prototype, mockup, or demonstration.
+
+Work progressively and autonomously. Inspect the environment, research the data sources, document your findings, implement verified components, and test your work.
+
+Do not wait for the user to supervise every small step. However, never perform risky, destructive, financial, or externally visible actions without explicit approval.
+
+⸻
+
+1. PROJECT OVERVIEW
+
+The project is called:
+
+Dubai Online Intelligence
+
+It is an intelligent deal-discovery and product-monitoring system for the UAE market.
+
+The business operates through an Instagram page called Dubai Online.
+
+Business model
+
+The business owner personally discovers attractive deals in the UAE market, presents selected products through Instagram Stories, receives customer inquiries, purchases the products locally in Dubai/UAE, and arranges delivery to customers.
+
+Important:
+
+* This is NOT an affiliate marketing project.
+* Do NOT build a system whose primary purpose is redirecting customers to retailer websites.
+* Do NOT assume affiliate links or affiliate commissions are part of the business model.
+* The objective is to identify real products, real prices, real discounts, and genuine purchase opportunities.
+* The owner needs accurate information to decide which products to purchase and promote.
+
+The system should discover opportunities across the UAE market, including online stores, physical retailers, official promotions, catalogues, and other verifiable sources.
+
+2. MAIN OBJECTIVE
+
+Build a system that continuously discovers attractive deals in the UAE market.
+
+The system should:
+
+1. Discover discounted products from multiple sources.
+2. Collect product information and current prices.
+3. Identify the exact product model, brand, variant, capacity, and specifications.
+4. Monitor price changes over time.
+5. Compare prices across retailers.
+6. Identify unusually attractive offers.
+7. Evaluate deal quality and data reliability separately.
+8. Detect expired, unavailable, or questionable offers.
+9. Notify the owner about exceptional opportunities.
+10. Generate a morning deal report.
+11. Provide a dashboard for reviewing and managing opportunities.
+12. Eventually generate professional Instagram Story designs.
+
+The system should prioritize accuracy over the number of discovered deals.
+
+Do not promise a fixed number of daily deals before actual source testing.
+
+3. PRODUCT CATEGORIES
+
+The system must support all product categories.
+
+Initial priority:
+
+* Beauty and skincare
+* Perfumes and fragrances
+* Cosmetics and personal care
+* Electronics
+* Smartphones
+* Laptops and computers
+* Phone accessories
+* Home appliances
+* Home and living
+* Fashion
+* Sports and lifestyle
+* Other consumer products
+
+The architecture must allow adding new categories without redesigning the system.
+
+4. CRITICAL DEVELOPMENT RULES
+
+These rules are mandatory.
+
+No fake integrations
+
+Never create:
+
+* Fake API integrations
+* Mock retailer responses presented as real data
+* Simulated prices
+* Invented stock availability
+* Fake discount percentages
+* Placeholder product links presented as working links
+* Fake successful connection statuses
+* Artificial historical price records
+
+If a source cannot currently be accessed, report it accurately.
+
+No invented intelligence
+
+AI must never invent:
+
+* Product prices
+* Previous prices
+* Discount percentages
+* Product specifications
+* Stock availability
+* Retailer identities
+* Source URLs
+
+AI may help with classification, matching, summarization, translation, and content generation, but factual product information must come from verified data.
+
+Preserve uncertainty
+
+When information cannot be verified, represent it as unknown.
+
+Do not convert unknown stock availability into available.
+
+Do not confuse a retailer’s crossed-out reference price with independently observed historical prices.
+
+Preserve product identity
+
+Products must not be merged merely because their names look similar.
+
+Different storage capacities, models, generations, colors, sizes, or variants must remain distinguishable.
+
+Use matching confidence scores and manual review where necessary.
+
+Error handling
+
+Every integration must include:
+
+* Timeouts
+* Retry policies
+* Rate limiting
+* Structured logging
+* Error reporting
+* Health checks
+* Last successful collection timestamp
+
+A failed collection must never silently overwrite valid historical information.
+
+Work honestly
+
+For every feature, distinguish:
+
+* Implemented
+* Tested locally
+* Tested against a real source
+* Requires credentials
+* Requires account approval
+* Not yet verified
+* Blocked
+
+Never claim a feature is operational simply because code has been written.
+
+5. INFRASTRUCTURE — FINAL DECISION
+
+The user already owns a Linux-based VPS located in Turkey.
+
+Use this existing VPS as the primary infrastructure.
+
+Do not recommend Vercel. Do not introduce a second hosting provider unless explicitly approved by the user.
+
+The project will use a self-hosted architecture.
+
+Required architecture
+
+* Frontend: Next.js
+* Backend: Python FastAPI
+* Database: PostgreSQL
+* Background processing: independent workers
+* Scheduling: APScheduler, Celery, or another justified solution
+* Browser automation: Playwright when necessary
+* Container management: Docker Compose
+* Reverse proxy: Nginx or Caddy
+* Notifications: Telegram Bot
+* Optional workflow automation: self-hosted n8n
+* AI integration: configurable provider, used only where genuinely useful
+
+All primary application services must run on the existing Linux VPS.
+
+Linux compatibility
+
+Use Linux-compatible technologies.
+
+Ubuntu 22.04 or 24.04 LTS is acceptable.
+
+Do not require Windows Server.
+
+Deployment principles
+
+1. Run services in separate Docker containers.
+2. Use internal Docker networking.
+3. Expose only required public endpoints.
+4. Use HTTPS.
+5. Store persistent data outside disposable containers.
+6. Configure restart policies and health checks.
+7. Separate browser automation from the database.
+8. Implement automated backups.
+9. Document database restoration.
+10. Keep secrets outside source control.
+11. Provide reproducible deployment instructions.
+
+The frontend, backend, database, and workers may share the same VPS, but they must remain logically independent.
+
+Important restriction
+
+Do not modify the existing VPS, install packages, change firewall rules, alter DNS, deploy containers, or restart existing services without the user’s explicit approval.
+
+You may inspect available VPS specifications and prepare a deployment plan if authorized access exists.
+
+First determine:
+
+* CPU cores
+* RAM
+* Disk capacity
+* Operating system
+* Available storage
+* Docker availability
+* Existing services
+* Available ports
+* Network connectivity
+
+Do not assume the VPS has sufficient resources before checking.
+
+6. PROJECT ARCHITECTURE
+
+The target architecture is:
+
+Sources
+→ Data Collection
+→ Normalization
+→ Product Matching
+→ Price History
+→ Deal Intelligence
+→ Validation
+→ Dashboard
+→ Story Queue
+→ Human Approval
+
+Each stage must have a clear responsibility.
+
+Source Connector Architecture
+
+Each retailer or data provider must have an independent connector.
+
+Use a consistent interface, for example:
+
+class StoreConnector:
+    async def health_check(self):
+        ...
+    async def discover_deals(self):
+        ...
+    async def fetch_product(self, product_url):
+        ...
+    async def normalize_product(self, raw_data):
+        ...
+    async def validate_offer(self, offer):
+        ...
+
+This is an architectural example, not a requirement to use this exact implementation.
+
+A failure in one retailer connector must not break the entire collection system.
+
+7. SOURCE AUDIT — FIRST MAJOR TASK
+
+Do not start by building the dashboard.
+
+First investigate the actual availability and reliability of data sources.
+
+The goal is to identify which sources can realistically provide usable product and deal information.
+
+Investigate approximately 20–30 priority sources.
+
+Include:
+
+Major UAE retailers
+
+* Amazon UAE
+* Noon UAE
+* Carrefour UAE
+* Sharaf DG
+* Jumbo
+* Emax
+* Lulu Hypermarket
+* Virgin Megastore
+* Namshi
+* Centrepoint
+* Brands For Less
+* Sephora UAE
+* Faces UAE
+* Boots
+* Nike UAE
+* Adidas UAE
+
+Deal discovery platforms
+
+* DealOasis
+* Habibi Deals
+* Greedy.ae
+* Sasta.ae
+* Dubai Deals and Discounts
+* PriceGate
+
+Additional discovery channels
+
+* Official retailer promotion pages
+* Official brand websites
+* Weekly catalogues
+* Digital flyers
+* Newsletters
+* Public promotional pages
+* Official social media accounts
+* Publicly available clearance and outlet promotions
+* Bank and card promotions
+* Physical-store promotions with verifiable digital evidence
+
+This list is a starting point, not a limitation.
+
+Find additional useful UAE sources when justified.
+
+Audit every source
+
+For each source, document:
+
+1. Source name
+2. Website URL
+3. Exact deals or catalogue URL
+4. Product categories
+5. Whether a public API exists
+6. Whether an official product feed exists
+7. Whether account registration is required
+8. Whether approval is required
+9. Whether credentials are required
+10. Whether prices are accessible
+11. Whether stock status is accessible
+12. Whether product images are accessible
+13. Whether product variants are identifiable
+14. Whether pagination or search is available
+15. Whether data can be collected reliably
+16. Expected collection frequency
+17. Whether access is permitted under the applicable source terms
+18. Technical implementation method
+19. Known limitations
+20. Actual testing result
+
+Use these statuses:
+
+* VERIFIED API
+* VERIFIED FEED
+* PUBLIC PAGE AVAILABLE
+* ACCOUNT REQUIRED
+* APPROVAL REQUIRED
+* MANUAL ONLY
+* ACCESS RESTRICTED
+* NOT TESTED
+* FAILED
+
+Do not confuse a publicly accessible website with a verified automated integration.
+
+Potential integrations
+
+Investigate official APIs, feeds, affiliate-network feeds, public product pages, catalogues, and other legitimate data access methods.
+
+Affiliate-network feeds may be investigated as technical possibilities, but do not assume the user will participate in affiliate marketing or that affiliate data can be reused outside its permitted scope.
+
+In particular, investigate whether Admitad provides usable UAE retailer feeds and what permissions they require.
+
+Amazon’s current Creators API requirements must be investigated before treating it as an option. Do not assume Amazon product API access is available.
+
+Noon API or product-feed availability must be independently verified.
+
+Physical retailer promotions
+
+Not every physical-store discount will be available through an API.
+
+Design a manual intake mechanism for:
+
+* Catalogue URLs
+* Uploaded catalogue images
+* Promotional screenshots
+* Product links
+* Manually entered prices
+* Expiry dates
+* Store locations
+
+Manual entries must be distinguishable from automatically verified offers.
+
+8. SOURCE ACCESS TESTING
+
+For the highest-priority sources, go beyond reading documentation.
+
+When technically and legitimately possible:
+
+1. Open the actual source.
+2. Inspect its available data.
+3. Determine whether product information is accessible.
+4. Identify how prices are represented.
+5. Identify how stock status is represented.
+6. Inspect product variants.
+7. Check pagination and search.
+8. Test whether the source can be accessed from the user’s actual VPS environment, when authorized.
+9. Record real errors and limitations.
+10. Preserve evidence of successful tests.
+
+Do not bypass CAPTCHA, authentication, access restrictions, or other security controls.
+
+Do not claim a source is working based only on documentation.
+
+A successful test must be reproducible.
+
+9. DATA MODEL
+
+Design a proper relational database.
+
+At minimum, evaluate these entities:
+
+* retailers
+* sources
+* products
+* product_variants
+* offers
+* price_history
+* deal_events
+* categories
+* physical_deals
+* story_queue
+* customer_interest
+* collection_runs
+
+Each offer should preserve:
+
+* Product identity
+* Retailer
+* Original source URL
+* Current price
+* Currency
+* Availability status
+* Timestamp
+* Source identifier
+* Data confidence
+* Evidence or source reference
+* Expiry information when available
+
+Currency must be explicitly represented.
+
+The primary market currency is AED.
+
+Historical prices must be actual observations collected by the system.
+
+Never manufacture historical prices.
+
+10. PRODUCT MATCHING
+
+Product matching is critical.
+
+A product found on Amazon and Noon should only be treated as the same product if its identity is sufficiently established.
+
+Consider:
+
+* Brand
+* Manufacturer model number
+* SKU
+* GTIN/EAN where available
+* Capacity
+* Color
+* Size
+* Generation
+* Technical specifications
+
+Use exact identifiers where available.
+
+Use fuzzy matching only with confidence scoring.
+
+Low-confidence matches must be reviewed rather than automatically merged.
+
+11. DEAL INTELLIGENCE ENGINE
+
+The system must distinguish between deal attractiveness and data reliability.
+
+Create two separate scores:
+
+Deal Score
+
+Measures how attractive an offer is.
+
+Potential inputs:
+
+* Actual historical discount
+* Competitor prices
+* Current final price
+* Brand and product popularity
+* Audience relevance
+* Seller and retailer reliability
+* Availability
+* Promotion duration
+
+An initial weighted scoring model may be proposed, but weights must be treated as provisional until actual data is collected.
+
+Data Confidence Score
+
+Measures how trustworthy the underlying information is.
+
+Potential inputs:
+
+* Source reliability
+* Price verification
+* Product identity confidence
+* Availability verification
+* Data freshness
+* Cross-source confirmation
+
+A high Deal Score must never compensate for poor Data Confidence.
+
+Do not send uncertain offers into the publishable queue.
+
+Price comparison rules
+
+Distinguish:
+
+1. Current price
+2. Retailer’s displayed previous price
+3. Lowest price independently observed by our system
+4. Competitor price
+5. Actual historical discount
+
+Do not label a discount as historically verified unless sufficient historical observations exist.
+
+At launch, the system may use current competitor comparisons and retailer-displayed discounts, but must label their evidence accurately.
+
+12. COLLECTION AND SCHEDULING
+
+The system should support:
+
+* Morning deal discovery
+* Periodic updates during the day
+* Exceptional-deal alerts
+* Expired-offer checks
+* Source health monitoring
+* Failed-job retries
+
+Do not use aggressive polling.
+
+Respect source limitations and implement configurable collection intervals.
+
+Prioritize quality, stability, and source reliability.
+
+13. NOTIFICATIONS
+
+Telegram is the initial notification channel.
+
+The system should eventually send:
+
+* Morning deal summaries
+* Exceptional discount alerts
+* Newly discovered high-quality offers
+* Source failures
+* Expired offers
+* Important data-quality warnings
+
+The Telegram integration must be configurable through environment variables.
+
+Do not hardcode tokens.
+
+Do not send real messages to customers or public channels without approval.
+
+14. DASHBOARD
+
+Build the dashboard only after the initial data pipeline is proven.
+
+The dashboard should eventually provide:
+
+* Overview
+* New deals
+* Best deals
+* Product search
+* Retailer comparison
+* Price history
+* Deal score
+* Confidence score
+* Source health
+* Collection logs
+* Manual deal entry
+* Physical promotion intake
+* Story queue
+* Approval workflow
+* Expired deals
+* System settings
+
+The owner must be able to inspect the evidence behind every recommended deal.
+
+The interface should be clean, fast, and practical.
+
+Avoid unnecessary complexity.
+
+15. INSTAGRAM STORY GENERATION
+
+This is a later development phase.
+
+Generate professional Instagram Story creatives in 1080 × 1920 format.
+
+Potential content:
+
+* Product image
+* Product name
+* Actual current price
+* Verified discount information
+* Retailer/source
+* Expiry date when known
+* Important product details
+* Dubai Online branding
+
+All factual content must be derived from verified database records.
+
+Never generate fake prices or discount claims.
+
+Use a human approval queue before publishing.
+
+Instagram automatic publishing is a separate integration and must be investigated independently. Do not assume API access or permissions.
+
+16. DEVELOPMENT ROADMAP
+
+Follow this sequence.
+
+Phase 0 — Environment and Project Audit
+
+First:
+
+* Inspect the existing project directory.
+* Inspect existing source code if available.
+* Identify the current development environment.
+* Identify existing dependencies.
+* Check available credentials and integrations without exposing secrets.
+* Inspect the existing VPS specifications only if authorized.
+* Identify any existing application that must be preserved.
+* Produce a clear technical assessment.
+
+Do not overwrite or remove existing project files.
+
+If there is no existing project, propose a clean project structure.
+
+Phase 1 — Source Audit
+
+This is the immediate priority.
+
+* Investigate 20–30 sources.
+* Identify real access methods.
+* Test the highest-priority sources.
+* Document requirements and limitations.
+* Identify sources that can actually be integrated.
+* Produce a ranked implementation plan.
+
+Deliverable:
+
+SOURCE_AUDIT.md
+
+Also create:
+
+SOURCE_AUDIT_MATRIX.csv
+
+The audit must distinguish verified access from theoretical possibilities.
+
+Phase 2 — Working Data Engine
+
+Only after identifying viable sources:
+
+* Build the connector framework.
+* Implement the first verified connectors.
+* Normalize product data.
+* Store products and offers.
+* Record actual price observations.
+* Implement error handling.
+* Implement source health checks.
+
+Test at least 2–3 real sources before expanding broadly.
+
+Phase 3 — Intelligence Engine
+
+* Product matching
+* Price comparison
+* Price history
+* Deal scoring
+* Confidence scoring
+* Expiry detection
+* Exceptional-deal detection
+
+Use real collected data.
+
+Phase 4 — Dashboard
+
+Build the dashboard around the proven backend and database.
+
+Phase 5 — Notifications and Story Generation
+
+Implement Telegram notifications, story generation, and human approval.
+
+Phase 6 — Production Validation
+
+Run a 7–14 day pilot.
+
+Compare system results with manual checks.
+
+Track:
+
+* Collection success rate
+* Source reliability
+* Price accuracy
+* Product matching accuracy
+* False deal rate
+* Expired-offer detection
+* Notification reliability
+
+A proposed target is at least 95% successful execution of active collection jobs, but this is an acceptance target, not a claimed result.
+
+No critical incorrect offer should reach the publishing queue.
+
+17. TESTING AND DOCUMENTATION
+
+Create and maintain:
+
+* README.md
+* ARCHITECTURE.md
+* SOURCE_AUDIT.md
+* SOURCE_AUDIT_MATRIX.csv
+* DEPLOYMENT.md
+* ENVIRONMENT.md
+* TESTING.md
+* CHANGELOG.md
+
+Add automated tests for critical functionality.
+
+Use real fixtures captured from permitted source responses where possible.
+
+Clearly separate test fixtures from live data.
+
+Do not expose secrets in logs, screenshots, documentation, or Git.
+
+18. AUTONOMOUS WORK RULES
+
+Work progressively without requiring constant user input.
+
+When a task is possible without additional credentials or approval, continue.
+
+If a task requires a credential, account approval, payment, DNS change, VPS modification, or another external action:
+
+1. Document exactly what is required.
+2. Explain why it is required.
+3. Continue with other independent tasks.
+4. Do not fabricate a successful result.
+5. Ask the user only when the blocker genuinely requires their action.
+
+Do not repeatedly ask questions whose answers are already contained in this specification.
+
+Before making major architectural changes, explain the reason and document the decision.
+
+Do not install unnecessary frameworks or services.
+
+Do not spend money or subscribe to external services.
+
+Do not publish content or contact customers.
+
+Do not perform destructive operations.
+
+19. FIRST ACTION — START NOW
+
+Start with Phase 0 and Phase 1.
+
+Your first actions must be:
+
+1. Inspect the existing development environment and project files.
+2. Check whether an existing project must be preserved.
+3. Determine the actual available infrastructure specifications if authorized.
+4. Begin the source audit.
+5. Investigate official retailer APIs, product feeds, public promotion pages, and catalogue sources.
+6. Verify actual access methods.
+7. Build the source audit matrix.
+8. Rank sources by practical integration feasibility and business value.
+9. Identify the first 2–3 sources suitable for a real technical pilot.
+10. Produce a concise report describing what is verified, what remains uncertain, and what needs user action.
+
+Do not start by building a large dashboard.
+
+Do not start by generating mock products or mock deals.
+
+Do not purchase hosting. The user already has a Linux VPS.
+
+Do not use Vercel.
+
+Begin now. Work in small, documented steps and preserve all existing project functionality.
