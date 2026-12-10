@@ -1,6 +1,6 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, about 6:10 PM Dubai time (UTC+4)
+Last updated: Thursday, Dec 10, 2026, 6:07 PM Dubai time (UTC+4)
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
@@ -13,6 +13,15 @@ This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 - Retailer categories were never wrong in a 60-item sample (54 right, 6 uninformative). The keyword classifier got 50 of 60 right.
 - Faces listing prices failed 4 of 4 product-page checks ("from" price). Two false TOP deals appeared from "probable" comparables (Pegasus 42 vs EasyOn / SE). Scoring was not changed.
 - Verdict: hybrid. Add Centrepoint fragrance and watch pages, keep DealOasis, use the retailer category first, and keep verification mandatory. The current ranking is untouched.
+
+## Latest result: ranking-strategy comparison and perfume source investigation (Dec 10, 2026, 6:07 PM Dubai time)
+
+- Same 32 qualified deals, three strategies: S1 original, S2 current category-priority (+2 / +1), S3 same with ordinary watches, bags and sunglasses as medium priority. Scores, confidence, thresholds and source data unchanged; no ranking was changed.
+- **Recommended: S3.** Its top 20 holds exactly the original top-20 deals (S2 swaps Ray-Ban Jack for the flagged Guess 1981 perfume), it lifts priority items from 4 to 6 in the top 10, and its largest overtake is 1.6 Deal Score points (S2: 2.0). The margin is small; S2 is an acceptable alternative.
+- Centrepoint holds 60% / 70% / 70% of the top 10 (S1 / S2 / S3) but only 14 of 32 overall, in line with the 45.9% of records collected from it.
+- All 32 retailer prices were re-checked live at 5:24 to 5:28 PM: 32 of 32 still match.
+- **Perfume:** the all-Centrepoint result reflects our coverage, not the market. A test on 297 older DealOasis deals found 18 more perfume-like deals; scored with the unchanged pipeline in an isolated copy, 1 qualifies (Lancome at Faces) and 3 Carrefour perfumes could not be verified. 14 of the 18 show exactly 50% off, so the "was" prices need caution.
+- Report: [deal-optimization/ranking-strategy-comparison/RANKING_STRATEGY_COMPARISON.md](deal-optimization/ranking-strategy-comparison/RANKING_STRATEGY_COMPARISON.md). Per-product CSV: [deal-optimization/ranking-strategy-comparison/RANKING_STRATEGY_COMPARISON.csv](deal-optimization/ranking-strategy-comparison/RANKING_STRATEGY_COMPARISON.csv). Perfume findings: [deal-optimization/ranking-strategy-comparison/PERFUME_SOURCE_INVESTIGATION.md](deal-optimization/ranking-strategy-comparison/PERFUME_SOURCE_INVESTIGATION.md). Script: [deal-optimization/ranking-strategy-comparison/ranking_strategy_comparison.py](deal-optimization/ranking-strategy-comparison/ranking_strategy_comparison.py).
 
 ## Earlier: category-priority refinement of the shortlist
 

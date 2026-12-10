@@ -1,0 +1,32 @@
+User-Agent: *
+Allow: /
+Allow: /deal/
+Allow: /new
+Disallow: /admin
+Disallow: /account
+Disallow: /api/
+Disallow: /auth/
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Bingbot
+User-Agent: CCBot
+User-Agent: Meta-ExternalAgent
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api/
+Disallow: /auth/
+
+Host: https://dealoasis.me
+Sitemap: https://dealoasis.me/sitemap.xml

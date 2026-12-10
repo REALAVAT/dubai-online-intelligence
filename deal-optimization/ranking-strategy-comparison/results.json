@@ -1,0 +1,842 @@
+{
+ "generated": "Thursday, Dec 10, 2026, 6:07 PM Dubai time (UTC+4)",
+ "checks": [
+  {
+   "check": "same 32 deals in all three strategies",
+   "result": "PASS",
+   "detail": "32 titles"
+  },
+  {
+   "check": "Deal Score and Data Confidence are read once from FINAL_DEAL_SHORTLIST.csv and are identical in every strategy (the bonus is only in the sort key)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "S1 order equals the published original rank 1..32",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "S2 order equals the published REVISED_DAILY_SHORTLIST.csv order",
+   "result": "PASS",
+   "detail": "32/32 ranks identical"
+  },
+  {
+   "check": "S2 tiers equal the published priority_tier column",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "S2 Deal Score and confidence equal the published revised file",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "pairwise recomputation of every rank (different algorithm from sorting) is identical for all 3 strategies",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "every strategy gives 32 distinct ranks",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "S3 differs from S2 only for watches, bags and sunglasses",
+   "result": "PASS",
+   "detail": ""
+  }
+ ],
+ "stats": {
+  "S1": {
+   "10": {
+    "n": 10,
+    "avg_deal": 76.68,
+    "avg_conf": 87.6,
+    "min_deal": 75.8,
+    "min_conf": 82.5,
+    "category": {
+     "Fashion": 6,
+     "Electronics": 1,
+     "Perfume & fragrances": 3
+    },
+    "tier_this": {
+     "-": 10
+    },
+    "sub": {
+     "Fashion accessory: watch (non-smart)": 3,
+     "Earbuds / headphones": 1,
+     "Fashion accessory: bag": 1,
+     "Perfume": 3,
+     "Footwear": 2
+    },
+    "retailers": {
+     "Centrepoint": [
+      6,
+      60.0
+     ],
+     "Nike": [
+      2,
+      20.0
+     ],
+     "Brands For Less": [
+      1,
+      10.0
+     ],
+     "Lulu": [
+      1,
+      10.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     6,
+     60.0
+    ],
+    "n_retailers": 4,
+    "hhi": 0.42,
+    "identity_exact": 7,
+    "analyst_G": 10,
+    "perfume": 3
+   },
+   "20": {
+    "n": 20,
+    "avg_deal": 75.71,
+    "avg_conf": 87.95,
+    "min_deal": 74.2,
+    "min_conf": 82.5,
+    "category": {
+     "Fashion": 8,
+     "Electronics": 1,
+     "Perfume & fragrances": 7,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 3
+    },
+    "tier_this": {
+     "-": 20
+    },
+    "sub": {
+     "Fashion accessory: watch (non-smart)": 3,
+     "Earbuds / headphones": 1,
+     "Fashion accessory: bag": 1,
+     "Perfume": 7,
+     "Footwear": 6,
+     "Power bank": 1,
+     "Fashion accessory: sunglasses": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      11,
+      55.0
+     ],
+     "Nike": [
+      5,
+      25.0
+     ],
+     "Lulu": [
+      2,
+      10.0
+     ],
+     "Brands For Less": [
+      1,
+      5.0
+     ],
+     "Sun & Sand Sports": [
+      1,
+      5.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     11,
+     55.0
+    ],
+    "n_retailers": 5,
+    "hhi": 0.38,
+    "identity_exact": 13,
+    "analyst_G": 20,
+    "perfume": 7
+   },
+   "32": {
+    "n": 32,
+    "avg_deal": 74.55,
+    "avg_conf": 88.0,
+    "min_deal": 72.1,
+    "min_conf": 82.5,
+    "category": {
+     "Fashion": 17,
+     "Electronics": 1,
+     "Perfume & fragrances": 8,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 5
+    },
+    "tier_this": {
+     "-": 32
+    },
+    "sub": {
+     "Fashion accessory: watch (non-smart)": 4,
+     "Earbuds / headphones": 1,
+     "Fashion accessory: bag": 2,
+     "Perfume": 8,
+     "Footwear": 11,
+     "Power bank": 1,
+     "Fashion accessory: sunglasses": 1,
+     "Clothing": 3,
+     "Sports equipment": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      14,
+      43.8
+     ],
+     "Nike": [
+      8,
+      25.0
+     ],
+     "Sun & Sand Sports": [
+      5,
+      15.6
+     ],
+     "Brands For Less": [
+      3,
+      9.4
+     ],
+     "Lulu": [
+      2,
+      6.2
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     14,
+     43.8
+    ],
+    "n_retailers": 5,
+    "hhi": 0.291,
+    "identity_exact": 17,
+    "analyst_G": 28,
+    "perfume": 8
+   }
+  },
+  "S2": {
+   "10": {
+    "n": 10,
+    "avg_deal": 76.32,
+    "avg_conf": 88.6,
+    "min_deal": 74.8,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Perfume & fragrances": 5,
+     "Fashion": 3,
+     "Smartphones & accessories": 1
+    },
+    "tier_this": {
+     "A": 7,
+     "C": 3
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Perfume": 5,
+     "Fashion accessory: watch (non-smart)": 2,
+     "Power bank": 1,
+     "Fashion accessory: bag": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      7,
+      70.0
+     ],
+     "Lulu": [
+      2,
+      20.0
+     ],
+     "Brands For Less": [
+      1,
+      10.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     7,
+     70.0
+    ],
+    "n_retailers": 3,
+    "hhi": 0.54,
+    "identity_exact": 9,
+    "analyst_G": 10,
+    "perfume": 5
+   },
+   "20": {
+    "n": 20,
+    "avg_deal": 75.61,
+    "avg_conf": 88.1,
+    "min_deal": 72.3,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Perfume & fragrances": 8,
+     "Fashion": 7,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 3
+    },
+    "tier_this": {
+     "A": 10,
+     "C": 10
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Perfume": 8,
+     "Fashion accessory: watch (non-smart)": 3,
+     "Power bank": 1,
+     "Fashion accessory: bag": 1,
+     "Footwear": 6
+    },
+    "retailers": {
+     "Centrepoint": [
+      11,
+      55.0
+     ],
+     "Nike": [
+      5,
+      25.0
+     ],
+     "Lulu": [
+      2,
+      10.0
+     ],
+     "Brands For Less": [
+      1,
+      5.0
+     ],
+     "Sun & Sand Sports": [
+      1,
+      5.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     11,
+     55.0
+    ],
+    "n_retailers": 5,
+    "hhi": 0.38,
+    "identity_exact": 13,
+    "analyst_G": 20,
+    "perfume": 8
+   },
+   "32": {
+    "n": 32,
+    "avg_deal": 74.55,
+    "avg_conf": 88.0,
+    "min_deal": 72.1,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Perfume & fragrances": 8,
+     "Fashion": 17,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 5
+    },
+    "tier_this": {
+     "A": 10,
+     "C": 22
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Perfume": 8,
+     "Fashion accessory: watch (non-smart)": 4,
+     "Power bank": 1,
+     "Fashion accessory: bag": 2,
+     "Footwear": 11,
+     "Fashion accessory: sunglasses": 1,
+     "Clothing": 3,
+     "Sports equipment": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      14,
+      43.8
+     ],
+     "Nike": [
+      8,
+      25.0
+     ],
+     "Sun & Sand Sports": [
+      5,
+      15.6
+     ],
+     "Brands For Less": [
+      3,
+      9.4
+     ],
+     "Lulu": [
+      2,
+      6.2
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     14,
+     43.8
+    ],
+    "n_retailers": 5,
+    "hhi": 0.291,
+    "identity_exact": 17,
+    "analyst_G": 28,
+    "perfume": 8
+   }
+  },
+  "S3": {
+   "10": {
+    "n": 10,
+    "avg_deal": 76.49,
+    "avg_conf": 88.3,
+    "min_deal": 74.9,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Fashion": 4,
+     "Perfume & fragrances": 4,
+     "Smartphones & accessories": 1
+    },
+    "tier_this": {
+     "A": 6,
+     "B": 4
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Fashion accessory: watch (non-smart)": 3,
+     "Perfume": 4,
+     "Fashion accessory: bag": 1,
+     "Power bank": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      7,
+      70.0
+     ],
+     "Lulu": [
+      2,
+      20.0
+     ],
+     "Brands For Less": [
+      1,
+      10.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     7,
+     70.0
+    ],
+    "n_retailers": 3,
+    "hhi": 0.54,
+    "identity_exact": 9,
+    "analyst_G": 10,
+    "perfume": 4
+   },
+   "20": {
+    "n": 20,
+    "avg_deal": 75.71,
+    "avg_conf": 87.95,
+    "min_deal": 74.2,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Fashion": 8,
+     "Perfume & fragrances": 7,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 3
+    },
+    "tier_this": {
+     "A": 9,
+     "B": 5,
+     "C": 6
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Fashion accessory: watch (non-smart)": 3,
+     "Perfume": 7,
+     "Fashion accessory: bag": 1,
+     "Power bank": 1,
+     "Footwear": 6,
+     "Fashion accessory: sunglasses": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      11,
+      55.0
+     ],
+     "Nike": [
+      5,
+      25.0
+     ],
+     "Lulu": [
+      2,
+      10.0
+     ],
+     "Brands For Less": [
+      1,
+      5.0
+     ],
+     "Sun & Sand Sports": [
+      1,
+      5.0
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     11,
+     55.0
+    ],
+    "n_retailers": 5,
+    "hhi": 0.38,
+    "identity_exact": 13,
+    "analyst_G": 20,
+    "perfume": 7
+   },
+   "32": {
+    "n": 32,
+    "avg_deal": 74.55,
+    "avg_conf": 88.0,
+    "min_deal": 72.1,
+    "min_conf": 82.5,
+    "category": {
+     "Electronics": 1,
+     "Fashion": 17,
+     "Perfume & fragrances": 8,
+     "Smartphones & accessories": 1,
+     "Sportswear & lifestyle": 5
+    },
+    "tier_this": {
+     "A": 10,
+     "B": 7,
+     "C": 15
+    },
+    "sub": {
+     "Earbuds / headphones": 1,
+     "Fashion accessory: watch (non-smart)": 4,
+     "Perfume": 8,
+     "Fashion accessory: bag": 2,
+     "Power bank": 1,
+     "Footwear": 11,
+     "Fashion accessory: sunglasses": 1,
+     "Clothing": 3,
+     "Sports equipment": 1
+    },
+    "retailers": {
+     "Centrepoint": [
+      14,
+      43.8
+     ],
+     "Nike": [
+      8,
+      25.0
+     ],
+     "Sun & Sand Sports": [
+      5,
+      15.6
+     ],
+     "Brands For Less": [
+      3,
+      9.4
+     ],
+     "Lulu": [
+      2,
+      6.2
+     ]
+    },
+    "largest": [
+     "Centrepoint",
+     14,
+     43.8
+    ],
+    "n_retailers": 5,
+    "hhi": 0.291,
+    "identity_exact": 17,
+    "analyst_G": 28,
+    "perfume": 8
+   }
+  }
+ },
+ "sweep": [
+  [
+   "S1 +0/+0",
+   76.68,
+   4,
+   2,
+   60,
+   0,
+   0,
+   0
+  ],
+  [
+   "+1 / +0.5",
+   76.62,
+   5,
+   1,
+   60,
+   1.0,
+   0,
+   0
+  ],
+  [
+   "S2 +2 / +1",
+   76.32,
+   7,
+   0,
+   70,
+   2.0,
+   1,
+   1
+  ],
+  [
+   "S3 +2 / +1, accessories B",
+   76.49,
+   6,
+   0,
+   70,
+   1.6,
+   0,
+   0
+  ],
+  [
+   "+3 / +1.5",
+   75.76,
+   9,
+   0,
+   70,
+   3.0,
+   1,
+   1
+  ],
+  [
+   "+3 / +1.5, accessories B",
+   76.49,
+   6,
+   0,
+   70,
+   2.8,
+   1,
+   1
+  ],
+  [
+   "+4 / +2",
+   75.76,
+   9,
+   0,
+   70,
+   3.9,
+   1,
+   1
+  ]
+ ],
+ "pushed": {
+  "S2": [
+   {
+    "product": "Guess Women's 40 MM Gold Chronograph Stainless Steel Watch | GW0558L2",
+    "from": 2,
+    "to": 6,
+    "out10": false,
+    "out20": false,
+    "passed_by": 3,
+    "max_gap": 1.7
+   },
+   {
+    "product": "Guess LUA SMALL Studded Hobo Shoulder Bag",
+    "from": 4,
+    "to": 8,
+    "out10": false,
+    "out20": false,
+    "passed_by": 4,
+    "max_gap": 1.9
+   },
+   {
+    "product": "Guess Men's 42MM Black Chronograph Silicone Watch | GW0422G2",
+    "from": 5,
+    "to": 13,
+    "out10": true,
+    "out20": false,
+    "passed_by": 8,
+    "max_gap": 1.9
+   },
+   {
+    "product": "Nike Shox TL Women's Shoes",
+    "from": 7,
+    "to": 14,
+    "out10": true,
+    "out20": false,
+    "passed_by": 7,
+    "max_gap": 1.6
+   },
+   {
+    "product": "Nike Zoom Vomero 5 Men's Shoes",
+    "from": 8,
+    "to": 15,
+    "out10": true,
+    "out20": false,
+    "passed_by": 7,
+    "max_gap": 1.4
+   },
+   {
+    "product": "ASICS Men's VERSABLAST 4 Running Shoes Black",
+    "from": 12,
+    "to": 16,
+    "out10": false,
+    "out20": false,
+    "passed_by": 4,
+    "max_gap": 0.5
+   },
+   {
+    "product": "Nike Shox Ride 2 Men's Shoes",
+    "from": 15,
+    "to": 17,
+    "out10": false,
+    "out20": false,
+    "passed_by": 2,
+    "max_gap": 0.1
+   },
+   {
+    "product": "Ray-Ban Jack Geometric Sunglasses - 0RB3565",
+    "from": 20,
+    "to": 21,
+    "out10": false,
+    "out20": true,
+    "passed_by": 1,
+    "max_gap": 1.9
+   }
+  ],
+  "S3": [
+   {
+    "product": "Guess Women's 40 MM Gold Chronograph Stainless Steel Watch | GW0558L2",
+    "from": 2,
+    "to": 3,
+    "out10": false,
+    "out20": false,
+    "passed_by": 0,
+    "max_gap": 0.0
+   },
+   {
+    "product": "Guess LUA SMALL Studded Hobo Shoulder Bag",
+    "from": 4,
+    "to": 5,
+    "out10": false,
+    "out20": false,
+    "passed_by": 1,
+    "max_gap": 1.0
+   },
+   {
+    "product": "Guess Men's 42MM Black Chronograph Silicone Watch | GW0422G2",
+    "from": 5,
+    "to": 8,
+    "out10": false,
+    "out20": false,
+    "passed_by": 3,
+    "max_gap": 0.7
+   },
+   {
+    "product": "Nike Shox TL Women's Shoes",
+    "from": 7,
+    "to": 14,
+    "out10": true,
+    "out20": false,
+    "passed_by": 7,
+    "max_gap": 1.6
+   },
+   {
+    "product": "Nike Zoom Vomero 5 Men's Shoes",
+    "from": 8,
+    "to": 15,
+    "out10": true,
+    "out20": false,
+    "passed_by": 7,
+    "max_gap": 1.4
+   },
+   {
+    "product": "ASICS Men's VERSABLAST 4 Running Shoes Black",
+    "from": 12,
+    "to": 17,
+    "out10": false,
+    "out20": false,
+    "passed_by": 5,
+    "max_gap": 0.9
+   },
+   {
+    "product": "Nike Shox Ride 2 Men's Shoes",
+    "from": 15,
+    "to": 18,
+    "out10": false,
+    "out20": false,
+    "passed_by": 3,
+    "max_gap": 0.5
+   },
+   {
+    "product": "Nike Pegasus 42 Men's Road Running Shoes",
+    "from": 18,
+    "to": 19,
+    "out10": false,
+    "out20": false,
+    "passed_by": 1,
+    "max_gap": 0.4
+   },
+   {
+    "product": "Nike Pegasus Premium Women's Road Running Shoes",
+    "from": 19,
+    "to": 20,
+    "out10": false,
+    "out20": false,
+    "passed_by": 1,
+    "max_gap": 0.3
+   }
+  ]
+ },
+ "promoted_weak": {
+  "S2": [
+   {
+    "product": "Guess Men's 1981 Los Angeles EDT Spray - 100 ml",
+    "from": 27,
+    "to": 20,
+    "reasons": [
+     "Deal Score 72.3 < 73",
+     "pipeline flag: claimed discount 78.1% above 75% - treat as unreliable"
+    ]
+   }
+  ],
+  "S3": [
+   {
+    "product": "Guess Women's Gold Analog Leather Strap Watch | GW0608L2",
+    "from": 25,
+    "to": 22,
+    "reasons": [
+     "Deal Score 72.6 < 73"
+    ]
+   },
+   {
+    "product": "Guess Men's 1981 Los Angeles EDT Spray - 100 ml",
+    "from": 27,
+    "to": 21,
+    "reasons": [
+     "Deal Score 72.3 < 73",
+     "pipeline flag: claimed discount 78.1% above 75% - treat as unreliable"
+    ]
+   },
+   {
+    "product": "Under Armour UA Undeniable 5.0 Duffel Bag (Small) Black",
+    "from": 30,
+    "to": 26,
+    "reasons": [
+     "Deal Score 72.1 < 73"
+    ]
+   }
+  ]
+ },
+ "overtake_pairs": {
+  "S2": 45,
+  "S3": 42
+ },
+ "overtake_ge_1pt": {
+  "S2": 27,
+  "S3": 13
+ }
+}
