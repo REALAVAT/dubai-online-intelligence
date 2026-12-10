@@ -1,0 +1,11 @@
+rank,uid,baseline_score,baseline_category,title,retailer,current_price,previous_price_retailer_claimed,verification,product_url
+1,DO-e4f59c36,75.3,Fashion,Urban Outfitters Green Bdg Trail Star Utility Skirt,Azadea,59,239,price_match,https://www.azadea.com/en/buy-urban-outfitters-green-bdg-trail-star-utility-skirt/A3_104403753_0030.html
+2,DO-9d4950c4,51.6,Sports & lifestyle,ASICS Men's VERSABLAST 4 Running Shoes Black,Sun & Sand Sports,179,370,price_match,https://en-ae.sssports.com/asics-mens-versablast-4-running-shoes/AS1011B984-005.html
+3,DO-53f6cef1,50.5,Sports & lifestyle,PUMA Phase Small 13L Backpack Youth,Puma,49,99,price_match,https://ae.puma.com/ae/en/pd/puma-phase-small-13l-backpack-youth/091323.html
+4,DO-fd7e96ee,50.3,Sports & lifestyle,Nike Kylian Mbapp Academy Football White,Sun & Sand Sports,89,179,price_match,https://en-ae.sssports.com/nike-kylian-mbapp-academy-football/NKIO9392-100.html
+5,DO-c414c3d3,50.3,Fashion,F1® Abu Dhabi Graphic Tee Men,Puma,99,199,price_match,https://ae.puma.com/ae/en/pd/f1-abu-dhabi-graphic-tee-men/634548.html
+6,DO-3cf0ff33,50.1,Fashion,Nike Shox TL Women's Shoes,Nike,449,899,price_match,https://www.nike.ae/en/shox-tl-womens-shoes/NKIU7553-054.html
+7,DO-e9c07a9f,50.0,Fashion,Self-Portrait Chainmail clutch bag,Levelshoes,1380,2760,price_match,https://www.levelshoes.com/self-portrait-chainmail-clutch-bag-brown-satin-women-clutches-alpjhx.html
+8,DO-f372ccf8,47.5,Fashion,Kevin Durant Nike Men's Long-Sleeve Base Layer Top,Nike,199,379,price_match,https://www.nike.ae/en/kevin-durant-nike-mens-long-sleeve-base-layer-top/NKII0715-010.html
+9,DO-7b21be8b,47.4,Fashion,Nike Shox Ride 2 Men's Shoes,Nike,499,949,price_match,https://www.nike.ae/en/shox-ride-2-mens-shoes/NKIR0047-001.html
+10,DO-0fed5583,46.8,Home & living,Dario Office Table-Natural Oak/White,Danubehome,239,449,price_match,https://www.danubehome.com/ae/en/p/dario-office-table-natural-oak-white-812800600101

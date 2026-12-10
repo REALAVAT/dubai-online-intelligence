@@ -1,0 +1,41 @@
+{"config": "R5b-C-W4-desirability-cap50+rules", "records_in": 582, "deal_records": 416, "classification": {"REVIEW": 233, "GOOD DEAL": 67, "REJECT": 116}, "shortlist_size": 66, "shortlist_verified_price": 66, "shortlist_exact_identity": 32, "shortlist_by_category": {"Electronics": 1, "Fashion": 40, "Smartphones & accessories": 1, "Sportswear & lifestyle": 13, "Perfume & fragrances": 11}, "shortlist_by_retailer": {"Lulu": 2, "Brands For Less": 8, "Centrepoint": 17, "Nike": 19, "Sun & Sand Sports": 13, "Levelshoes": 1, "Puma": 4, "Faces": 2}, "top_good_by_category": {"Sportswear & lifestyle": 13, "Fashion": 40, "Electronics": 2, "Smartphones & accessories": 1, "Perfume & fragrances": 11}, "review_by_category": {"Sportswear & lifestyle": 30, "Fashion": 146, "Home appliances": 8, "Home & living": 13, "Electronics": 19, "Smartphones & accessories": 12, "Beauty & skincare": 4, "Laptops": 1}, "reject_reasons": {"deal score N below N": 59, "price outside AED N-N": 29, "AED saving below N": 33, "expired / unavailable at retailer": 1, "category not relevant": 5, "price rose at retailer": 1, "image URL broken or not an image": 15, "claimed discount below N%": 6, "duplicate listing": 7}, "with_comparable": 2}
+ 1 GOOD D 83.2 C 84.5 | Electronics    | Lulu         | Marshall Major V Wireless Headphone, Black              | 379 was 699 | price_match
+ 2 GOOD D 82.9 C 82.5 | Fashion        | Brands For L | Lacoste Mens 2011218 Multi Dial Watch 44 mm, Green      | 545 was 1259 | price_match
+ 3 GOOD D 82.7 C 88.5 | Fashion        | Centrepoint  | Guess Women's 40 MM Gold Chronograph Stainless Steel Wa | 520 was 1040 | price_match
+ 4 GOOD D 82.4 C 88.5 | Fashion        | Centrepoint  | Guess LUA SMALL Studded Hobo Shoulder Bag               | 339 was 850 | price_match
+ 5 GOOD D 81.6 C 88.5 | Fashion        | Centrepoint  | Guess Men's 42MM Black Chronograph Silicone Watch | GW0 | 637 was 1230 | price_match
+ 6 GOOD D 81.1 C 85.5 | Fashion        | Nike         | Nike Shox TL Women's Shoes                              | 449 was 899 | price_match
+ 7 GOOD D 81.1 C 84.5 | Smartphones &  | Lulu         | Anker MagGo Power Bank, 10000mAh, Black, A1654H11       | 189 was 349 | price_match
+ 8 GOOD D 80.9 C 83.5 | Fashion        | Nike         | Nike Zoom Vomero 5 Men's Shoes                          | 399 was 800 | price_match
+ 9 GOOD D 79.9 C 91.5 | Sportswear & l | Sun & Sand S | ASICS Men's VERSABLAST 4 Running Shoes Black            | 179 was 370 | price_match
+10 GOOD D 79.6 C 85.5 | Fashion        | Nike         | Nike Shox Ride 2 Men's Shoes                            | 499 was 949 | price_match
+11 GOOD D 79.6 C 83.5 | Sportswear & l | Nike         | Nike Pegasus 42 Men's Road Running Shoes                | 399 was 749 | price_match
+12 GOOD D 79.4 C 83.5 | Sportswear & l | Nike         | Nike Pegasus Premium Women's Road Running Shoes         | 599 was 1099 | price_match
+13 GOOD D 79.1 C 91.5 | Perfume & frag | Centrepoint  | Paco Rabanne 1 Million Eau De Toilette - 200 ml         | 329 was 763 | price_match
+14 GOOD D 78.8 C 91.5 | Perfume & frag | Centrepoint  | Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml  | 239 was 566 | price_match
+15 GOOD D 78.8 C 91.5 | Perfume & frag | Centrepoint  | Versace Eros Pour Femme EDP Natural Spray for Women - 1 | 259 was 577 | price_match
+16 GOOD D 78.3 C 90.5 | Fashion        | Centrepoint  | Guess Women's Gold Analog Leather Strap Watch | GW0608L | 344 was 599 | price_match
+17 GOOD D 78.1 C 88.5 | Fashion        | Centrepoint  | Ray-Ban Jack Geometric Sunglasses - 0RB3565             | 464 was 1009 | price_match
+18 GOOD D 78.1 C 83.5 | Fashion        | Nike         | Nike Alphafly 3 Men's Road Racing Shoes                 | 899 was 1599 | price_match
+19 GOOD D 78.0 C 91.5 | Perfume & frag | Centrepoint  | Calvin Klein Sheer Beauty Eau De Toilette for Women - 1 | 99 was 256 | price_match
+20 GOOD D 78.0 C 91.5 | Perfume & frag | Centrepoint  | Hugo Boss No.1 Eau de Toilette for Men - 100 ml         | 129 was 290 | price_match
+21 GOOD D 78.0 C 89.5 | Fashion        | Nike         | Air Jordan 5 Retro "White Metallic" Men's Shoes         | 599 was 1099 | price_match
+22 GOOD D 78.0 C 89.5 | Fashion        | Nike         | Air Jordan 4 Retro 'Pearl Pink and Iced Carmine' Women' | 599 was 1099 | price_match
+23 GOOD D 77.8 C 91.5 | Perfume & frag | Centrepoint  | Guess Seductive EDT Spray - 75 ml                       | 69 was 204 | price_match
+24 GOOD D 77.8 C 91.5 | Perfume & frag | Centrepoint  | Burberry Women's Brit EDP Spray - 100 ml                | 189 was 372 | price_match
+25 GOOD D 77.8 C 90.5 | Sportswear & l | Sun & Sand S | Under Armour UA Undeniable 5.0 Duffel Bag (Small) Black | 99 was 179 | price_match
+26 GOOD D 77.1 C 89.5 | Fashion        | Sun & Sand S | New Balance Women's 327 Shoes White                     | 305 was 549 | price_match
+27 GOOD D 76.9 C 91.5 | Fashion        | Sun & Sand S | Timberland Women's Classic Boat Mules Beige             | 269 was 499 | price_match
+28 GOOD D 76.9 C 90.5 | Sportswear & l | Sun & Sand S | Nike Kylian Mbapp Academy Football White                | 89 was 179 | price_match
+29 GOOD D 76.7 C 89.5 | Fashion        | Sun & Sand S | New Balance Women's 327 Shoe White                      | 309 was 549 | price_match
+30 GOOD D 76.7 C 83.5 | Fashion        | Brands For L | Michael Kors Men Brand Logo Hooded Jacket, Olive        | 249 was 717 | price_match
+31 GOOD D 76.5 C 73.0 | Fashion        | Brands For L | DKNY Men Solid Sherpa Jacket, Black                     | 207 was 717 | price_changed_or_misma
+32 GOOD D 76.4 C 85.5 | Fashion        | Levelshoes   | Balenciaga Pocket sneakers                              | 1335 was 2225 | price_match
+33 GOOD D 76.1 C 91.5 | Perfume & frag | Centrepoint  | Guess Men's 1981 Los Angeles EDT Spray - 100 ml         | 75 was 342 | price_match
+34 GOOD D 76.1 C 83.5 | Fashion        | Brands For L | Michael Kors Women Plain Trench Coat, Brown             | 299 was 1194 | price_match
+35 GOOD D 76.1 C 83.5 | Fashion        | Centrepoint  | Levi's 555 Relaxed Straight Fit Blue 5-Pockets Men's Je | 214 was 499 | price_match
+36 GOOD D 76.1 C 73.0 | Fashion        | Brands For L | Michael Kors Women Textured Trench Coat, Brown          | 269 was 1047 | price_changed_or_misma
+37 GOOD D 75.8 C 83.5 | Sportswear & l | Nike         | Nike Pegasus 42 SE Women's Road Running Shoes           | 449 was 749 | price_match
+38 GOOD D 75.7 C 89.5 | Fashion        | Sun & Sand S | New Balance 530 Shoes White                             | 349 was 599 | price_match
+39 GOOD D 75.7 C 83.5 | Fashion        | Nike         | Nike P-6000 Men's Shoes                                 | 379 was 649 | price_match
+40 GOOD D 75.6 C 85.5 | Sportswear & l | Nike         | Kevin Durant Nike Men's Long-Sleeve Base Layer Top      | 199 was 379 | price_match

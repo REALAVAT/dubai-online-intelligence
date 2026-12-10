@@ -1,0 +1,129 @@
+{
+ "morning130": {
+  "label": "morning130",
+  "collected": 130,
+  "unique_after_dedupe": 130,
+  "duplicate_rate_pct": 0.0,
+  "passed_filter": 86,
+  "dropped": {
+   "not a priority category": 11,
+   "discount below 30%": 32,
+   "price outside AED 30-5000": 1
+  },
+  "candidates": 15,
+  "shortlist": 10,
+  "shortlist_verified": 10,
+  "candidate_verification": {
+   "price_match": 10,
+   "not_requested_domain_blocked_today": 5
+  },
+  "verification_failure_rate_pct": 33.3,
+  "category_distribution_all": {
+   "Sports & lifestyle": 12,
+   "Fashion": 68,
+   "Other / not priority": 11,
+   "Home & living": 14,
+   "Electronics & smartphones": 19,
+   "Laptops & accessories": 1,
+   "Cosmetics & personal care": 1,
+   "Home appliances": 3,
+   "Perfumes": 1
+  },
+  "shortlist_categories": {
+   "Fashion": 6,
+   "Sports & lifestyle": 3,
+   "Home & living": 1
+  },
+  "shortlist_uids": [
+   "DO-e4f59c36",
+   "DO-9d4950c4",
+   "DO-53f6cef1",
+   "DO-fd7e96ee",
+   "DO-c414c3d3",
+   "DO-3cf0ff33",
+   "DO-e9c07a9f",
+   "DO-f372ccf8",
+   "DO-7b21be8b",
+   "DO-0fed5583"
+  ],
+  "shortlist_labels": [
+   "M",
+   "G",
+   "M",
+   "M",
+   "G",
+   "G",
+   "M",
+   "M",
+   "G",
+   "M"
+  ],
+  "shortlist_precision_pct": 40.0,
+  "shortlist_fp_pct": 60.0
+ },
+ "full_deal_set": {
+  "label": "full_deal_set",
+  "collected": 416,
+  "unique_after_dedupe": 404,
+  "duplicate_rate_pct": 2.9,
+  "passed_filter": 265,
+  "dropped": {
+   "not a priority category": 26,
+   "discount below 30%": 91,
+   "price outside AED 30-5000": 22
+  },
+  "candidates": 15,
+  "shortlist": 10,
+  "shortlist_verified": 5,
+  "candidate_verification": {
+   "price_changed_or_mismatch": 2,
+   "price_match": 5,
+   "not_requested_domain_blocked_today": 7,
+   "no_response": 1
+  },
+  "verification_failure_rate_pct": 53.3,
+  "category_distribution_all": {
+   "Sports & lifestyle": 26,
+   "Fashion": 220,
+   "Other / not priority": 26,
+   "Home & living": 47,
+   "Electronics & smartphones": 32,
+   "Laptops & accessories": 6,
+   "Cosmetics & personal care": 23,
+   "Home appliances": 8,
+   "Perfumes": 11,
+   "Beauty & skincare": 5
+  },
+  "shortlist_categories": {
+   "Perfumes": 2,
+   "Fashion": 7,
+   "Laptops & accessories": 1
+  },
+  "shortlist_uids": [
+   "CP-162935800",
+   "CP-162673683",
+   "DO-a7ee331e",
+   "DO-ac80788e",
+   "DO-e4f59c36",
+   "DO-d5eee6cc",
+   "DO-57d1dc5a",
+   "DO-4de597ad",
+   "DO-5579f4dc",
+   "DO-600eff11"
+  ],
+  "shortlist_labels": [
+   "G",
+   "G",
+   "M",
+   "M",
+   "M",
+   "G",
+   "M",
+   "M",
+   "M",
+   "M"
+  ],
+  "shortlist_precision_pct": 30.0,
+  "shortlist_fp_pct": 70.0
+ }
+}

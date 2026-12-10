@@ -1,0 +1,602 @@
+[
+ {
+  "run": "R6-W0-good70-70",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 45,
+  "top_good_labels": {
+   "G": 35,
+   "M": 8,
+   "I": 2,
+   "unlabelled": 0
+  },
+  "top_good_precision": 77.8,
+  "top_good_false_positive_pct": 17.8,
+  "shortlist_size": 44,
+  "shortlist_precision": 77.3,
+  "shortlist_false_positive_pct": 18.2,
+  "shortlist_verified_price": 44,
+  "shortlist_exact_identity": 24,
+  "G_recall_shortlist_pct": 39.5,
+  "top10_uids": [
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-475bf068",
+   "DO-5d624172",
+   "CP-164916843",
+   "DO-3cf0ff33",
+   "DO-07fe7cda",
+   "CP-162549225"
+  ],
+  "config_file": "configs/R6_W0_good70_70.json",
+  "classification": {
+   "REVIEW": 260,
+   "REJECT": 111,
+   "GOOD DEAL": 45
+  },
+  "top_good_by_category": {
+   "Fashion": 25,
+   "Sportswear & lifestyle": 7,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 10
+  },
+  "shortlist_by_category": {
+   "Fashion": 25,
+   "Electronics": 1,
+   "Perfume & fragrances": 10,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 7
+  },
+  "reject_reasons": {
+   "deal score N below N": 54,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W0-good72-75",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 33,
+  "top_good_labels": {
+   "G": 29,
+   "M": 4,
+   "I": 0,
+   "unlabelled": 0
+  },
+  "top_good_precision": 87.9,
+  "top_good_false_positive_pct": 12.1,
+  "shortlist_size": 32,
+  "shortlist_precision": 87.5,
+  "shortlist_false_positive_pct": 12.5,
+  "shortlist_verified_price": 32,
+  "shortlist_exact_identity": 22,
+  "G_recall_shortlist_pct": 32.6,
+  "top10_uids": [
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-475bf068",
+   "DO-5d624172",
+   "CP-164916843",
+   "DO-3cf0ff33",
+   "DO-07fe7cda",
+   "CP-162549225"
+  ],
+  "config_file": "configs/R6_W0_good72_75.json",
+  "classification": {
+   "REVIEW": 272,
+   "REJECT": 111,
+   "GOOD DEAL": 33
+  },
+  "top_good_by_category": {
+   "Sportswear & lifestyle": 5,
+   "Fashion": 17,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 8
+  },
+  "shortlist_by_category": {
+   "Fashion": 17,
+   "Electronics": 1,
+   "Perfume & fragrances": 8,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 5
+  },
+  "reject_reasons": {
+   "deal score N below N": 54,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W0-good75-75",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 13,
+  "top_good_labels": {
+   "G": 13,
+   "M": 0,
+   "I": 0,
+   "unlabelled": 0
+  },
+  "top_good_precision": 100.0,
+  "top_good_false_positive_pct": 0.0,
+  "shortlist_size": 12,
+  "shortlist_precision": 100.0,
+  "shortlist_false_positive_pct": 0.0,
+  "shortlist_verified_price": 12,
+  "shortlist_exact_identity": 9,
+  "G_recall_shortlist_pct": 14.0,
+  "top10_uids": [
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-475bf068",
+   "DO-5d624172",
+   "CP-164916843",
+   "DO-3cf0ff33",
+   "DO-07fe7cda",
+   "CP-162549225"
+  ],
+  "config_file": "configs/R6_W0_good75_75.json",
+  "classification": {
+   "REVIEW": 292,
+   "REJECT": 111,
+   "GOOD DEAL": 13
+  },
+  "top_good_by_category": {
+   "Sportswear & lifestyle": 1,
+   "Fashion": 6,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 3
+  },
+  "shortlist_by_category": {
+   "Fashion": 6,
+   "Electronics": 1,
+   "Perfume & fragrances": 3,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 1
+  },
+  "reject_reasons": {
+   "deal score N below N": 54,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W0-good75-80",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 13,
+  "top_good_labels": {
+   "G": 13,
+   "M": 0,
+   "I": 0,
+   "unlabelled": 0
+  },
+  "top_good_precision": 100.0,
+  "top_good_false_positive_pct": 0.0,
+  "shortlist_size": 12,
+  "shortlist_precision": 100.0,
+  "shortlist_false_positive_pct": 0.0,
+  "shortlist_verified_price": 12,
+  "shortlist_exact_identity": 9,
+  "G_recall_shortlist_pct": 14.0,
+  "top10_uids": [
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-475bf068",
+   "DO-5d624172",
+   "CP-164916843",
+   "DO-3cf0ff33",
+   "DO-07fe7cda",
+   "CP-162549225"
+  ],
+  "config_file": "configs/R6_W0_good75_80.json",
+  "classification": {
+   "REVIEW": 292,
+   "REJECT": 111,
+   "GOOD DEAL": 13
+  },
+  "top_good_by_category": {
+   "Sportswear & lifestyle": 1,
+   "Fashion": 6,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 3
+  },
+  "shortlist_by_category": {
+   "Fashion": 6,
+   "Electronics": 1,
+   "Perfume & fragrances": 3,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 1
+  },
+  "reject_reasons": {
+   "deal score N below N": 54,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W4-good70-70",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 67,
+  "top_good_labels": {
+   "G": 45,
+   "M": 20,
+   "I": 2,
+   "unlabelled": 0
+  },
+  "top_good_precision": 67.2,
+  "top_good_false_positive_pct": 31.3,
+  "shortlist_size": 66,
+  "shortlist_precision": 66.7,
+  "shortlist_false_positive_pct": 31.8,
+  "shortlist_verified_price": 66,
+  "shortlist_exact_identity": 32,
+  "G_recall_shortlist_pct": 51.2,
+  "top10_uids": [
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-475bf068",
+   "DO-5d624172",
+   "DO-3cf0ff33",
+   "DO-8fece42b",
+   "DO-07fe7cda",
+   "DO-9d4950c4"
+  ],
+  "config_file": "configs/R6_W4_good70_70.json",
+  "classification": {
+   "REVIEW": 233,
+   "GOOD DEAL": 67,
+   "REJECT": 116
+  },
+  "top_good_by_category": {
+   "Sportswear & lifestyle": 13,
+   "Fashion": 40,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 11
+  },
+  "shortlist_by_category": {
+   "Electronics": 1,
+   "Fashion": 40,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 13,
+   "Perfume & fragrances": 11
+  },
+  "reject_reasons": {
+   "deal score N below N": 59,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W4-good72-75",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 55,
+  "top_good_labels": {
+   "G": 42,
+   "M": 11,
+   "I": 2,
+   "unlabelled": 0
+  },
+  "top_good_precision": 76.4,
+  "top_good_false_positive_pct": 20.0,
+  "shortlist_size": 54,
+  "shortlist_precision": 75.9,
+  "shortlist_false_positive_pct": 20.4,
+  "shortlist_verified_price": 54,
+  "shortlist_exact_identity": 31,
+  "G_recall_shortlist_pct": 47.7,
+  "top10_uids": [
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-475bf068",
+   "DO-5d624172",
+   "DO-3cf0ff33",
+   "DO-8fece42b",
+   "DO-07fe7cda",
+   "DO-9d4950c4"
+  ],
+  "config_file": "configs/R6_W4_good72_75.json",
+  "classification": {
+   "REVIEW": 245,
+   "GOOD DEAL": 55,
+   "REJECT": 116
+  },
+  "top_good_by_category": {
+   "Sportswear & lifestyle": 11,
+   "Fashion": 30,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 11
+  },
+  "shortlist_by_category": {
+   "Electronics": 1,
+   "Fashion": 30,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 11,
+   "Perfume & fragrances": 11
+  },
+  "reject_reasons": {
+   "deal score N below N": 59,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W4-good75-75",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 40,
+  "top_good_labels": {
+   "G": 34,
+   "M": 6,
+   "I": 0,
+   "unlabelled": 0
+  },
+  "top_good_precision": 85.0,
+  "top_good_false_positive_pct": 15.0,
+  "shortlist_size": 39,
+  "shortlist_precision": 84.6,
+  "shortlist_false_positive_pct": 15.4,
+  "shortlist_verified_price": 39,
+  "shortlist_exact_identity": 24,
+  "G_recall_shortlist_pct": 38.4,
+  "top10_uids": [
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-475bf068",
+   "DO-5d624172",
+   "DO-3cf0ff33",
+   "DO-8fece42b",
+   "DO-07fe7cda",
+   "DO-9d4950c4"
+  ],
+  "config_file": "configs/R6_W4_good75_75.json",
+  "classification": {
+   "REVIEW": 260,
+   "REJECT": 116,
+   "GOOD DEAL": 40
+  },
+  "top_good_by_category": {
+   "Fashion": 22,
+   "Sportswear & lifestyle": 7,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 8
+  },
+  "shortlist_by_category": {
+   "Electronics": 1,
+   "Fashion": 22,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 7,
+   "Perfume & fragrances": 8
+  },
+  "reject_reasons": {
+   "deal score N below N": 59,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ },
+ {
+  "run": "R6-W4-good75-80",
+  "deal_records": 416,
+  "stageA_passed": 359,
+  "stageA_passed_labels": {
+   "G": 85,
+   "M": 263,
+   "I": 11,
+   "unlabelled": 0
+  },
+  "G_recall_stageA_pct": 98.8,
+  "precision_at_10": 100.0,
+  "precision_at_20": 100.0,
+  "top10_misleading": 0,
+  "top10_price_verified": 10,
+  "top10_unverifiable_domain": 0,
+  "top_good_count": 40,
+  "top_good_labels": {
+   "G": 34,
+   "M": 6,
+   "I": 0,
+   "unlabelled": 0
+  },
+  "top_good_precision": 85.0,
+  "top_good_false_positive_pct": 15.0,
+  "shortlist_size": 39,
+  "shortlist_precision": 84.6,
+  "shortlist_false_positive_pct": 15.4,
+  "shortlist_verified_price": 39,
+  "shortlist_exact_identity": 24,
+  "G_recall_shortlist_pct": 38.4,
+  "top10_uids": [
+   "DO-84273bd9",
+   "DO-40ffb0c6",
+   "DO-c3e748a0",
+   "DO-9b95dea1",
+   "DO-475bf068",
+   "DO-5d624172",
+   "DO-3cf0ff33",
+   "DO-8fece42b",
+   "DO-07fe7cda",
+   "DO-9d4950c4"
+  ],
+  "config_file": "configs/R6_W4_good75_80.json",
+  "classification": {
+   "REVIEW": 260,
+   "REJECT": 116,
+   "GOOD DEAL": 40
+  },
+  "top_good_by_category": {
+   "Fashion": 22,
+   "Sportswear & lifestyle": 7,
+   "Electronics": 2,
+   "Smartphones & accessories": 1,
+   "Perfume & fragrances": 8
+  },
+  "shortlist_by_category": {
+   "Electronics": 1,
+   "Fashion": 22,
+   "Smartphones & accessories": 1,
+   "Sportswear & lifestyle": 7,
+   "Perfume & fragrances": 8
+  },
+  "reject_reasons": {
+   "deal score N below N": 59,
+   "price outside AED N-N": 29,
+   "AED saving below N": 33,
+   "expired / unavailable at retailer": 1,
+   "category not relevant": 5,
+   "price rose at retailer": 1,
+   "image URL broken or not an image": 15,
+   "claimed discount below N%": 6,
+   "duplicate listing": 7
+  }
+ }
+]

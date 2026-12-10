@@ -1,0 +1,34 @@
+| # | Product | Retailer | Price AED | Was (retailer-claimed) | Deal | Confidence | Class | Stable in N/15 variants | Analyst judgement |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | [Lacoste Mens 2011218 Multi Dial Watch 44 mm, Green](https://www.brandsforless.com/en-ae/mens-2011218-multi-dial-watch-44-mm-green/1482234/p/) | Brands For Less | 545 | 1259 | 77.8 | 82.5 | GOOD DEAL | 15 | G |
+| 2 | [Guess Women's 40 MM Gold Chronograph Stainless Steel Watch | GW0558L2](https://www.centrepointstores.com/ae/en/buy-guess-womens-40-mm-gold-chronograph-stainless-steel-watch-gw0558l2/p/170266595) | Centrepoint | 520 | 1040 | 77.5 | 88.5 | GOOD DEAL | 15 | G |
+| 3 | [Marshall Major V Wireless Headphone, Black](https://gcc.luluhypermarket.com/en-ae/marshall-wireless-head-phone-major-v-black/p/2441340/) | Lulu | 379 | 699 | 77.5 | 84.5 | GOOD DEAL | 15 | G |
+| 4 | [Guess LUA SMALL Studded Hobo Shoulder Bag](https://www.centrepointstores.com/ae/en/buy-guess-lua-small-studded-hobo-shoulder-bag/p/168935035) | Centrepoint | 339 | 850 | 77.3 | 88.5 | GOOD DEAL | 15 | G |
+| 5 | [Guess Men's 42MM Black Chronograph Silicone Watch | GW0422G2](https://www.centrepointstores.com/ae/en/buy-guess-mens-42mm-black-chronograph-silicone-watch-gw0422g2/p/170673402) | Centrepoint | 637 | 1230 | 76.5 | 88.5 | GOOD DEAL | 15 | G |
+| 6 | [Paco Rabanne 1 Million Eau De Toilette - 200 ml](https://www.centrepointstores.com/ae/en/buy-paco-rabanne-1-million-eau-de-toilette-200-ml/p/164916843) | Centrepoint | 329 | 763 | 76.3 | 91.5 | GOOD DEAL | 15 | G |
+| 7 | [Nike Shox TL Women's Shoes](https://www.nike.ae/en/shox-tl-womens-shoes/NKIU7553-054.html) | Nike | 449 | 899 | 76.2 | 85.5 | GOOD DEAL | 15 | G |
+| 8 | [Nike Zoom Vomero 5 Men's Shoes](https://www.nike.ae/en/zoom-vomero-5-mens-shoes/NKFJ4151-003.html) | Nike | 399 | 800 | 76.0 | 83.5 | GOOD DEAL | 15 | G |
+| 9 | [Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml](https://www.centrepointstores.com/ae/en/buy-elie-saab-le-parfum-edp-vaporisateur-for-women-90-ml/p/162549225) | Centrepoint | 239 | 566 | 75.9 | 91.5 | GOOD DEAL | 15 | G |
+| 10 | [Versace Eros Pour Femme EDP Natural Spray for Women - 100 ml](https://www.centrepointstores.com/ae/en/buy-versace-eros-pour-femme-edp-natural-spray-for-women-100-ml/p/162549348) | Centrepoint | 259 | 577 | 75.8 | 91.5 | GOOD DEAL | 15 | G |
+| 11 | [Anker MagGo Power Bank, 10000mAh, Black, A1654H11](https://gcc.luluhypermarket.com/en-ae/anker-maggo-power-bank-10000mah-black-a1654h11/p/2287417/) | Lulu | 189 | 349 | 75.4 | 84.5 | GOOD DEAL | 15 | G |
+| 12 | [ASICS Men's VERSABLAST 4 Running Shoes Black](https://en-ae.sssports.com/asics-mens-versablast-4-running-shoes/AS1011B984-005.html) | Sun & Sand Sports | 179 | 370 | 75.1 | 91.5 | GOOD DEAL | 15 | G |
+| 13 | [Hugo Boss No.1 Eau de Toilette for Men - 100 ml](https://www.centrepointstores.com/ae/en/buy-hugo-boss-no1-eau-de-toilette-for-men-100-ml/p/164390938) | Centrepoint | 129 | 290 | 74.9 | 91.5 | GOOD DEAL | 15 | G |
+| 14 | [Calvin Klein Sheer Beauty Eau De Toilette for Women - 100 ml](https://www.centrepointstores.com/ae/en/buy-calvin-klein-sheer-beauty-eau-de-toilette-for-women-100-ml/p/164790585) | Centrepoint | 99 | 256 | 74.8 | 91.5 | GOOD DEAL | 15 | G |
+| 15 | [Nike Shox Ride 2 Men's Shoes](https://www.nike.ae/en/shox-ride-2-mens-shoes/NKIR0047-001.html) | Nike | 499 | 949 | 74.7 | 85.5 | GOOD DEAL | 15 | G |
+| 16 | [Guess Seductive EDT Spray - 75 ml](https://www.centrepointstores.com/ae/en/buy-guess-seductive-edt-spray-75-ml/p/162673683) | Centrepoint | 69 | 204 | 74.6 | 91.5 | GOOD DEAL | 15 | G |
+| 17 | [Burberry Women's Brit EDP Spray - 100 ml](https://www.centrepointstores.com/ae/en/buy-burberry-womens-brit-edp-spray-100-ml/p/162664108) | Centrepoint | 189 | 372 | 74.6 | 91.5 | GOOD DEAL | 15 | G |
+| 18 | [Nike Pegasus 42 Men's Road Running Shoes](https://www.nike.ae/en/pegasus-42-mens-road-running-shoes/NKIB1873-500.html) | Nike | 399 | 749 | 74.6 | 83.5 | GOOD DEAL | 15 | G |
+| 19 | [Nike Pegasus Premium Women's Road Running Shoes](https://www.nike.ae/en/pegasus-premium-womens-road-running-shoes/NKIR1811-664.html) | Nike | 599 | 1099 | 74.5 | 83.5 | GOOD DEAL | 15 | G |
+| 20 | [Ray-Ban Jack Geometric Sunglasses - 0RB3565](https://www.centrepointstores.com/ae/en/buy-rayban-jack-geometric-sunglasses-0rb3565/p/0RB3565919631) | Centrepoint | 464 | 1009 | 74.2 | 88.5 | GOOD DEAL | 15 | G |
+| 21 | [Air Jordan 5 Retro "White Metallic" Men's Shoes](https://www.nike.ae/en/air-jordan-5-retro-mens-shoes/NKHQ7978-103.html) | Nike | 599 | 1099 | 73.4 | 89.5 | GOOD DEAL | 13 | G |
+| 22 | [Air Jordan 4 Retro 'Pearl Pink and Iced Carmine' Women's Shoe](https://www.nike.ae/en/air-jordan-4-retro-womens-shoe/NKIB6716-600.html) | Nike | 599 | 1099 | 73.4 | 89.5 | GOOD DEAL | 13 | G |
+| 23 | [Nike Alphafly 3 Men's Road Racing Shoes](https://www.nike.ae/en/alphafly-3-mens-road-racing-shoes/NKIM8066-999.html) | Nike | 899 | 1599 | 73.4 | 83.5 | GOOD DEAL | 13 | G |
+| 24 | [Michael Kors Men Brand Logo Hooded Jacket, Olive](https://www.brandsforless.com/en-ae/men-brand-logo-hooded-jacket-olive/2066929/p/) | Brands For Less | 249 | 717 | 73.1 | 83.5 | GOOD DEAL | 10 | M |
+| 25 | [Guess Women's Gold Analog Leather Strap Watch | GW0608L2](https://www.centrepointstores.com/ae/en/buy-guess-womens-gold-analog-leather-strap-watch-gw0608l2/p/168922595) | Centrepoint | 344 | 599 | 72.6 | 90.5 | GOOD DEAL | 10 | G |
+| 26 | [Timberland Women's Classic Boat Mules Beige](https://en-ae.sssports.com/timberland-womens-classic-boat-mules/TM0A5MT9ER3W.html) | Sun & Sand Sports | 269 | 499 | 72.3 | 91.5 | GOOD DEAL | 8 | G |
+| 27 | [Guess Men's 1981 Los Angeles EDT Spray - 100 ml](https://www.centrepointstores.com/ae/en/buy-guess-mens-1981-los-angeles-edt-spray-100-ml/p/162935800) | Centrepoint | 75 | 342 | 72.3 | 91.5 | GOOD DEAL | 10 | G |
+| 28 | [Nike Kylian Mbapp Academy Football White](https://en-ae.sssports.com/nike-kylian-mbapp-academy-football/NKIO9392-100.html) | Sun & Sand Sports | 89 | 179 | 72.3 | 90.5 | GOOD DEAL | 9 | M |
+| 29 | [Levi's 555 Relaxed Straight Fit Blue 5-Pockets Men's Jeans Inseam 32](https://www.centrepointstores.com/ae/en/buy-levis-555-relaxed-straight-fit-blue-5pockets-mens-jeans-inseam-32/p/A7223001532Blue) | Centrepoint | 214 | 499 | 72.3 | 83.5 | GOOD DEAL | 10 | M |
+| 30 | [Under Armour UA Undeniable 5.0 Duffel Bag (Small) Black](https://en-ae.sssports.com/under-armour-ua-undeniable-5.0-duffel-bag-small/UA1369222-001.html) | Sun & Sand Sports | 99 | 179 | 72.1 | 90.5 | GOOD DEAL | 8 | G |
+| 31 | [New Balance Women's 327 Shoes White](https://en-ae.sssports.com/new-balance-womens-327-shoes/NBWS327KA.html) | Sun & Sand Sports | 305 | 549 | 72.1 | 89.5 | GOOD DEAL | 8 | G |
+| 32 | [Michael Kors Women Plain Trench Coat, Brown](https://www.brandsforless.com/en-ae/women-plain-trench-coat-brown/2070511/p/) | Brands For Less | 299 | 1194 | 72.1 | 83.5 | GOOD DEAL | 8 | M |

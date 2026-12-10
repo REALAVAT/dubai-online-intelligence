@@ -1,0 +1,107 @@
+[
+ {
+  "variant": "base",
+  "size": 32,
+  "jaccard_vs_base": 1.0,
+  "precision": 87.5,
+  "fp_pct": 12.5
+ },
+ {
+  "variant": "price_adv-5",
+  "size": 42,
+  "jaccard_vs_base": 0.76,
+  "precision": 81.0,
+  "fp_pct": 14.3
+ },
+ {
+  "variant": "price_adv+5",
+  "size": 20,
+  "jaccard_vs_base": 0.62,
+  "precision": 100.0,
+  "fp_pct": 0.0
+ },
+ {
+  "variant": "discount_saving-5",
+  "size": 25,
+  "jaccard_vs_base": 0.78,
+  "precision": 100.0,
+  "fp_pct": 0.0
+ },
+ {
+  "variant": "discount_saving+5",
+  "size": 37,
+  "jaccard_vs_base": 0.86,
+  "precision": 78.4,
+  "fp_pct": 16.2
+ },
+ {
+  "variant": "desirability-5",
+  "size": 24,
+  "jaccard_vs_base": 0.75,
+  "precision": 100.0,
+  "fp_pct": 0.0
+ },
+ {
+  "variant": "desirability+5",
+  "size": 35,
+  "jaccard_vs_base": 0.91,
+  "precision": 82.9,
+  "fp_pct": 17.1
+ },
+ {
+  "variant": "commercial-5",
+  "size": 27,
+  "jaccard_vs_base": 0.84,
+  "precision": 85.2,
+  "fp_pct": 14.8
+ },
+ {
+  "variant": "commercial+5",
+  "size": 33,
+  "jaccard_vs_base": 0.91,
+  "precision": 87.9,
+  "fp_pct": 12.1
+ },
+ {
+  "variant": "relevance-5",
+  "size": 26,
+  "jaccard_vs_base": 0.81,
+  "precision": 92.3,
+  "fp_pct": 7.7
+ },
+ {
+  "variant": "relevance+5",
+  "size": 37,
+  "jaccard_vs_base": 0.86,
+  "precision": 78.4,
+  "fp_pct": 16.2
+ },
+ {
+  "variant": "availability-5",
+  "size": 23,
+  "jaccard_vs_base": 0.72,
+  "precision": 100.0,
+  "fp_pct": 0.0
+ },
+ {
+  "variant": "availability+5",
+  "size": 41,
+  "jaccard_vs_base": 0.78,
+  "precision": 80.5,
+  "fp_pct": 14.6
+ },
+ {
+  "variant": "good_deal_threshold-2",
+  "size": 42,
+  "jaccard_vs_base": 0.76,
+  "precision": 81.0,
+  "fp_pct": 14.3
+ },
+ {
+  "variant": "good_deal_threshold+2",
+  "size": 20,
+  "jaccard_vs_base": 0.62,
+  "precision": 100.0,
+  "fp_pct": 0.0
+ }
+]

@@ -1,0 +1,59 @@
+{
+ "name": "R2-permissive",
+ "blocked_domains": [
+  "ounass.ae",
+  "virginmegastore.ae",
+  "uae.sharafdg.com",
+  "amazon.ae",
+  "noon.com"
+ ],
+ "comparable_min_jaccard": 0.75,
+ "stage_a": {
+  "require_previous_price": true,
+  "min_price": 1,
+  "max_price": 20000,
+  "min_discount": 10,
+  "suspicious_discount": 75,
+  "reject_suspicious": false,
+  "exclude_categories": [],
+  "min_saving_aed": 0,
+  "reject_unverifiable_domains": false,
+  "reject_broken_image": false
+ },
+ "scoring": {
+  "claimed_discount_cap": 40,
+  "credible_max_discount": 70,
+  "votes_weight": 0.3,
+  "missing_votes_value": 0,
+  "use_probable_comparables": true,
+  "deal_weights": {
+   "price_adv": 30,
+   "discount_saving": 20,
+   "desirability": 15,
+   "commercial": 15,
+   "relevance": 10,
+   "availability": 10
+  },
+  "confidence_weights": {
+   "price_verified": 25,
+   "identity": 20,
+   "url_identity": 15,
+   "image": 10,
+   "availability": 10,
+   "freshness": 10,
+   "comparison": 10
+  }
+ },
+ "thresholds": {
+  "top": [
+   80,
+   80
+  ],
+  "good": [
+   70,
+   70
+  ],
+  "review_min_deal": 55
+ },
+ "per_retailer_cap": 99
+}

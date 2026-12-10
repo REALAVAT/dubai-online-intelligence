@@ -13,7 +13,29 @@ Finds real UAE retail deals for Ahmad's Instagram page **Dubai Online**. Ahmad b
 - `evidence/`: response snippets, headers, robots.txt, extracted JSON from the 2026-12-10 tests
 - `tools/probe.py`: polite one-shot probe script (no bypassing)
 
-## Latest result: data extraction feasibility test, day 1 (Dec 10, 2026)
+## Latest result: deal intelligence optimization (Dec 10, 2026)
+
+Start at [deal-optimization/README.md](deal-optimization/README.md). For answers, see [FINAL_RECOMMENDATION.md](deal-optimization/FINAL_RECOMMENDATION.md).
+
+- 582 real records (416 deals) from DealOasis and the permitted Centrepoint listing were tested through 6 rounds: baseline, filters, weights, verification, error analysis, thresholds and sensitivity.
+- Final shortlist: **32 GOOD DEALS, 0 TOP DEALS**. All 32 prices were re-verified at the retailer.
+  - By category: Fashion 17 (watches, bags, sunglasses, shoes), Perfume 8, Sportswear 5, Electronics 1, Smartphone accessories 1.
+- Precision is **87.5%, judged by an analyst** (baseline 30–40%). Price false positives were 0 of 32.
+- There are no TOP deals because no legitimate comparable-price or price-history source exists. Price advantage against other retailers is unknown, and "was" prices are retailer-claimed.
+- Next step: store each day's verified prices to build our own price history.
+
+Files:
+- [FINAL_DEAL_SHORTLIST.csv](deal-optimization/FINAL_DEAL_SHORTLIST.csv)
+- [FINAL_CATEGORY_SHORTLISTS.csv](deal-optimization/FINAL_CATEGORY_SHORTLISTS.csv)
+- [SCORING_MODEL.md](deal-optimization/SCORING_MODEL.md)
+- [DEAL_FILTERING_METHODOLOGY.md](deal-optimization/DEAL_FILTERING_METHODOLOGY.md)
+- [FILTER_OPTIMIZATION_RESULTS.md](deal-optimization/FILTER_OPTIMIZATION_RESULTS.md)
+- [OPTIMIZATION_TEST_LOG.md](deal-optimization/OPTIMIZATION_TEST_LOG.md)
+- [SOURCE_QUALITY_REPORT.md](deal-optimization/SOURCE_QUALITY_REPORT.md)
+- [VERIFICATION_RESULTS.csv](deal-optimization/VERIFICATION_RESULTS.csv)
+- [REJECTED_DEALS_ANALYSIS.csv](deal-optimization/REJECTED_DEALS_ANALYSIS.csv)
+
+## Earlier result: data extraction feasibility test, day 1 (Dec 10, 2026)
 
 Ahmad's other agents can read everything here without signing in. Start at [feasibility/extraction-test/README.md](feasibility/extraction-test/README.md).
 
@@ -35,7 +57,7 @@ Files:
 
 The saved raw retailer pages are only in the private repository.
 
-## Latest result: aggregator-first research (Dec 10, 2026)
+## Earlier result: aggregator-first research (Dec 10, 2026)
 
 Start at [aggregator-research/README.md](aggregator-research/README.md).
 

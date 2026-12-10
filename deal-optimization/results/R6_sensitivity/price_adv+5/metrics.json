@@ -1,0 +1,80 @@
+{
+ "config": "price_adv+5",
+ "records_in": 582,
+ "deal_records": 416,
+ "classification": {
+  "REVIEW": 269,
+  "REJECT": 126,
+  "GOOD DEAL": 21
+ },
+ "shortlist_size": 20,
+ "shortlist_verified_price": 20,
+ "shortlist_exact_identity": 14,
+ "shortlist_by_category": {
+  "Fashion": 8,
+  "Electronics": 1,
+  "Perfume & fragrances": 7,
+  "Smartphones & accessories": 1,
+  "Sportswear & lifestyle": 3
+ },
+ "shortlist_by_retailer": {
+  "Brands For Less": 1,
+  "Centrepoint": 11,
+  "Lulu": 2,
+  "Nike": 5,
+  "Sun & Sand Sports": 1
+ },
+ "top_good_by_category": {
+  "Sportswear & lifestyle": 3,
+  "Fashion": 8,
+  "Electronics": 2,
+  "Smartphones & accessories": 1,
+  "Perfume & fragrances": 7
+ },
+ "review_by_category": {
+  "Sportswear & lifestyle": 39,
+  "Fashion": 173,
+  "Home appliances": 8,
+  "Home & living": 17,
+  "Electronics": 10,
+  "Smartphones & accessories": 12,
+  "Beauty & skincare": 4,
+  "Other useful consumer products": 1,
+  "Perfume & fragrances": 4,
+  "Laptops": 1
+ },
+ "reject_reasons": {
+  "deal score N below N": 69,
+  "price outside AED N-N": 29,
+  "AED saving below N": 33,
+  "expired / unavailable at retailer": 1,
+  "category not relevant": 5,
+  "price rose at retailer": 1,
+  "image URL broken or not an image": 15,
+  "claimed discount below N%": 6,
+  "duplicate listing": 7
+ },
+ "with_comparable": 2,
+ "shortlist": [
+  "DO-c3e748a0",
+  "DO-9b95dea1",
+  "DO-475bf068",
+  "DO-84273bd9",
+  "DO-5d624172",
+  "CP-164916843",
+  "DO-3cf0ff33",
+  "DO-07fe7cda",
+  "CP-162549225",
+  "CP-162549348",
+  "DO-8fece42b",
+  "DO-9d4950c4",
+  "CP-164790585",
+  "CP-164390938",
+  "CP-162673683",
+  "CP-162664108",
+  "DO-7b21be8b",
+  "DO-a27d4b81",
+  "DO-43c5b2ae",
+  "DO-eac0c93a"
+ ]
+}

@@ -1,0 +1,1 @@
+Saved raw responses (DealOasis and retailer HTML from Dec 10, 2026) are kept in the private repository only, as raw_deal_optimization_2026-12-10.tar.gz.

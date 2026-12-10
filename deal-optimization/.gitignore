@@ -1,0 +1,6 @@
+evidence/raw/
+data/centrepoint/runs/*/raw/
+results/_prelim/
+results/_debug/
+results/R*/**/scored.csv
+__pycache__/
