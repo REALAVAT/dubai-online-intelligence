@@ -1,0 +1,45 @@
+# https://www.nike.ae/robots.txt
+# status=200 final=https://www.nike.ae/robots.txt bytes=289
+# truncated snippet; full body not stored
+# *.Nike robots.txt -- ✔Just Crawl It!
+User-agent: *
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Disallow: /account
+Disallow: /orders
+Disallow: /addressbook
+Disallow: /wallet
+Disallow: /profile
+Disallow: /checkout
+Disallow: /invoice
+Disallow: /invoices
+Disallow: /Login-Show
+Disallow: /Product-Show
+Disallow: /Search-Show
+Disallow: /SAP-GetInvoice
+Disallow: /Order-Confirm
+Disallow: /s/*
+
+
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+
+Sitemap: https://www.nike.ae/sitemap_index.xml

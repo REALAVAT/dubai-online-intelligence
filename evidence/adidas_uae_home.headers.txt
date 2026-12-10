@@ -1,0 +1,27 @@
+HTTP/2 403 
+mime-version: 1.0
+content-length: 1293
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: 0
+content-encoding: gzip
+content-type: text/html
+expires: Thu, 10 Dec 2026 05:44:04 GMT
+cache-control: max-age=0, no-cache, no-store
+pragma: no-cache
+date: Thu, 10 Dec 2026 05:44:04 GMT
+vary: Accept-Encoding
+set-cookie: geo_ip=<redacted>; path=/
+set-cookie: geo_country=<redacted>; path=/
+set-cookie: onesite_country=<redacted>; path=/
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:44:04 GMT; path=/; domain=adidas.ae; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=138
+link: <https://www.google.com>;rel="preconnect",<https://eum.instana.io>;rel="preconnect",<https://cdn.cquotient.com>;rel="preconnect"
+set-cookie: akacd_Generic_Prod_PR_CommLean=<redacted>; path=/; Secure; SameSite=None
+x-akamai-trace-id: 0.47dfda17.1796881444.a3c44eb4
+remaining_edge_ttl: -1796881445
+set-cookie: bm_s=<redacted>; Domain=.adidas.ae; Path=/; Expires=Sun, 10 Jan 2027 05:44:04 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.adidas.ae; Path=/; Expires=Fri, 11 Dec 2026 05:44:04 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881444197_400219975_2747551412_13863_83017_1_10_15";dur=1
+

@@ -1,0 +1,20 @@
+HTTP/2 200 
+content-type: text/html
+last-modified: Tue, 08 Dec 2026 08:41:52 GMT
+etag: "11541e-6b17c2d0-23b3be13f9a32ac8;br"
+accept-ranges: bytes
+content-encoding: br
+vary: Accept-Encoding
+content-length: 85433
+date: Thu, 10 Dec 2026 05:44:34 GMT
+server: LiteSpeed
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+strict-transport-security: max-age=31536000; includeSubDomains
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: SAMEORIGIN
+cache-control: no-cache
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

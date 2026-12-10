@@ -1,0 +1,176 @@
+# https://www.noon.com/robots.txt
+# status=200 final=https://www.noon.com/robots.txt bytes=508
+# truncated snippet; full body not stored
+User-agent: *
+
+# Internal transport
+Disallow: /_svc/
+Disallow: /_vs/
+Disallow: /_serverFn/
+Disallow: /*/_serverFn/
+
+# Search
+Disallow: /*/search$
+Disallow: /*/search?
+Disallow: /*/search/
+
+# Cart
+Disallow: /*/cart$
+Disallow: /*/cart?
+Disallow: /*/cart/
+
+# Checkout
+Disallow: /*/checkout$
+Disallow: /*/checkout?
+Disallow: /*/checkout/
+
+# Wishlist
+Disallow: /*/wishlist$
+Disallow: /*/wishlist?
+Disallow: /*/wishlist/
+
+# Personalized application pages
+Disallow: /*/account_mobile$
+Disallow: /*/account_mobile?
+Disallow: /*/account_mobile/
+Disallow: /*/buynow$
+Disallow: /*/buynow?
+Disallow: /*/buynow/
+Disallow: /*/oauth/authorize$
+Disallow: /*/oauth/authorize?
+Disallow: /*/oauth/authorize/
+
+# Digital-card transactions and order history
+Disallow: /*/digital-cards/payment
+Disallow: /*/digital-cards/past-orders
+
+# Gift-card transactions and order history
+Disallow: /*/gift-cards/buy/confirm
+Disallow: /*/gift-cards/payment
+Disallow: /*/gift-cards/past-orders
+
+# AI assistants: allowed to read catalog content, kept out of internals and transactional flows
+User-agent: GPTBot
+Disallow: /_svc/
+Disallow: /_vs/
+Disallow: /_serverFn/
+Disallow: /*/_serverFn/
+Disallow: /*/cart$
+Disallow: /*/cart?
+Disallow: /*/cart/
+Disallow: /*/checkout$
+Disallow: /*/checkout?
+Disallow: /*/checkout/
+Disallow: /*/wishlist$
+Disallow: /*/wishlist?
+Disallow: /*/wishlist/
+Disallow: /*/account_mobile$
+Disallow: /*/account_mobile?
+Disallow: /*/account_mobile/
+Disallow: /*/buynow$
+Disallow: /*/buynow?
+Disallow: /*/buynow/
+Disallow: /*/oauth/authorize$
+Disallow: /*/oauth/authorize?
+Disallow: /*/oauth/authorize/
+Allow: /
+
+User-agent: ChatGPT-User
+Disallow: /_svc/
+Disallow: /_vs/
+Disallow: /_serverFn/
+Disallow: /*/_serverFn/
+Disallow: /*/cart$
+Disallow: /*/cart?
+Disallow: /*/cart/
+Disallow: /*/checkout$
+Disallow: /*/checkout?
+Disallow: /*/checkout/
+Disallow: /*/wishlist$
+Disallow: /*/wishlist?
+Disallow: /*/wishlist/
+Disallow: /*/account_mobile$
+Disallow: /*/account_mobile?
+Disallow: /*/account_mobile/
+Disallow: /*/buynow$
+Disallow: /*/buynow?
+Disallow: /*/buynow/
+Disallow: /*/oauth/authorize$
+Disallow: /*/oauth/authorize?
+Disallow: /*/oauth/authorize/
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /_svc/
+Disallow: /_vs/
+Disallow: /_serverFn/
+Disallow: /*/_serverFn/
+Disallow: /*/cart$
+Disallow: /*/cart?
+Disallow: /*/cart/
+Disallow: /*/checkout$
+Disallow: /*/checkout?
+Disallow: /*/checkout/
+Disallow: /*/wishlist$
+Disallow: /*/wishlist?
+Disallow: /*/wishlist/
+Disallow: /*/account_mobile$
+Disallow: /*/account_mobile?
+Disallow: /*/account_mobile/
+Disallow: /*/buynow$
+Disallow: /*/buynow?
+Disallow: /*/buynow/
+Disallow: /*/oauth/authorize$
+Disallow: /*/oauth/authorize?
+Disallow: /*/oauth/authorize/
+Allow: /
+
+User-agent: PerplexityBot
+Disallow: /_svc/
+Disallow: /_vs/
+Disallow: /_serverFn/
+Disallow: /*/_serverFn/
+Disallow: /*/cart$
+Disallow: /*/cart?
+Disallow: /*/cart/
+Disallow: /*/checkout$
+Disallow: /*/checkout?
+Disallow: /*/checkout/
+Disallow: /*/wishlist$
+Disallow: /*/wishlist?
+Disallow: /*/wishlist/
+Disallow: /*/account_mobile$
+Disallow: /*/account_mobile?
+Disallow: /*/account_mobile/
+Disallow: /*/buynow$
+Disallow: /*/buynow?
+Disallow: /*/buynow/
+Disallow: /*/oauth/authorize$
+Disallow: /*/oauth/authorize?
+Disallow: /*/oauth/authorize/
+Allow: /
+
+# Explicitly blocked crawlers
+User-agent: BadBot
+Disallow: /
+
+User-agent: YandexBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: GoogleOther
+Disallow: /
+
+Sitemap: https://noon-sitemap.storage.googleapis.com/sitemap-index.xml
+Sitemap: https://www.noon.com/blog-sitemap.xml

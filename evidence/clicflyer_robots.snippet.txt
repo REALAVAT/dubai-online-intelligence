@@ -1,0 +1,26 @@
+# https://www.clicflyer.com/robots.txt
+# status=200 final=https://www.clicflyer.com/robots.txt bytes=950
+# truncated snippet; full body not stored
+User-agent: *
+Disallow: /*?*
+# -----------------------------
+# 1. Block Private/System Areas
+# -----------------------------
+Disallow: /corporate/wp-admin/
+Disallow: /corporate/wp-content/uploads/
+Disallow: /corporate/wp-content/themes/twentytwenty-child/
+Disallow: /corporate/wp-admin/admin-ajax.php
+Disallow: /shoppers/en/saudi-arabia/riyadh/retailer/lulu-hypermarkets-1001
+Disallow: /shoppers/en/saudi-arabia/riyadh/retailer/hyper-panda-1002
+Disallow: /shoppers/en/saudi-arabia/riyadh/retailer/carrefour-hyper-1003
+Disallow: /shoppers/en/saudi-arabia/riyadh/retailer/tamimi-markets-1004
+Disallow: releasenotes.html
+ 
+# 5. Sitemap Location
+# -----------------------------
+ 
+Sitemap: https://clicflyer.com/corporate-sitemap.xml
+Sitemap: https://clicflyer.com/sitemapen.xml
+Sitemap: https://clicflyer.com/sitemapar.xml
+Sitemap: https://clicflyer.com/couponsv1-sitemapen.xml
+Sitemap: https://clicflyer.com/couponsv1-sitemapar.xml

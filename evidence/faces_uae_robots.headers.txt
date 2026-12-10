@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:37 GMT
+content-type: text/plain;charset=UTF-8
+server: cloudflare
+strict-transport-security: max-age=300; preload
+set-cookie: dwanonymous_ee9d92e59a891591b32858b80565d238=<redacted>; Max-Age=15552000; Expires=Tue, 08 Jun 2027 05:43:37 GMT; Path=/; Secure; SameSite=None
+set-cookie: sid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dwsid=<redacted>; path=/; HttpOnly; Secure; SameSite=None
+x-dw-request-base-id: GFh2EQk8GmsBAAB_
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: Thu, 01 Dec 1994 16:00:00 GMT
+vary: accept-encoding
+cf-cache-status: BYPASS
+server-timing: cfCacheStatus;desc="BYPASS"
+server-timing: cfEdge;dur=111,cfOrigin;dur=9
+content-encoding: br
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5tdpjynEJmKfjEJgksKPXfYYkgV8CysRFiCikQ0RVYUW7tQ48sYrm1PdTvaqsyGvdm87vSlDk%2FIDE48Qy1iS62RLNzz32%2FJ8lGLIvgZRXi79d6eSBQN52NzkLhyd4DJvSJrjG3xnyjZ6uS0%3D"}]}
+cf-ray: a679eed84b064836-IAD
+alt-svc: h3=":443"; ma=86400
+

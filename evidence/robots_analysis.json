@@ -1,0 +1,371 @@
+{
+ "Amazon UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.amazon.ae/deals": true,
+   "https://www.amazon.ae/s?k=x": true,
+   "https://www.amazon.ae/dp/B0D1XD1ZV3": true
+  },
+  "named_agents": 100,
+  "ai_agent_rules": [
+   "AI2Bot",
+   "AI2Bot-DeepResearchEval",
+   "Ai2Bot-Dolma",
+   "Bytespider",
+   "CCBot",
+   "ChatGPT-User",
+   "Claude-SearchBot",
+   "Claude-User",
+   "Claude-Web",
+   "ClaudeBot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "Noon UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.noon.com/uae-en/": true,
+   "https://www.noon.com/uae-en/search/?q=x": true,
+   "https://www.noon.com/uae-en/top-deals-of-the-week-ae/": true,
+   "https://www.noon.com/uae-en/x/N123/p/": true
+  },
+  "named_agents": 12,
+  "ai_agent_rules": [
+   "Baiduspider",
+   "Bytespider",
+   "ChatGPT-User",
+   "ClaudeBot",
+   "GPTBot",
+   "PerplexityBot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://noon-sitemap.storage.googleapis.com/sitemap-index.xml",
+   "https://www.noon.com/blog-sitemap.xml"
+  ]
+ },
+ "Carrefour UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.carrefouruae.com/mafuae/en/": true,
+   "https://www.carrefouruae.com/mafuae/en/search?keyword=x": true
+  },
+  "named_agents": 7,
+  "ai_agent_rules": [
+   "GPTBot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.carrefouruae.com/sitemap.xml"
+  ]
+ },
+ "Sharaf DG": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://uae.sharafdg.com/": true,
+   "https://uae.sharafdg.com/?q=x": true,
+   "https://uae.sharafdg.com/product/x/": true
+  },
+  "named_agents": 9,
+  "ai_agent_rules": [
+   "CCBot",
+   "ClaudeBot",
+   "GPTBot",
+   "OAI-SearchBot",
+   "PerplexityBot",
+   "anthropic-ai"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://uae.sharafdg.com/uae-sitemap.xml"
+  ]
+ },
+ "Jumbo": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.jumbo.ae/": true,
+   "https://www.jumbo.ae/search?q=x": true
+  },
+  "named_agents": 19,
+  "ai_agent_rules": [
+   "Bytespider",
+   "ChatGPT-User",
+   "GPTBot",
+   "Mail.RU_Bot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "Emax": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://uae.emaxme.com/": true,
+   "https://uae.emaxme.com/search?q=x": true
+  },
+  "named_agents": 6,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://uae.emaxme.com/sitemapindex.xml"
+  ]
+ },
+ "Lulu Hypermarket": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://gcc.luluhypermarket.com/en-ae/": true
+  },
+  "named_agents": 13,
+  "ai_agent_rules": [
+   "Bytespider",
+   "CCBot"
+  ],
+  "crawl_delay": [
+   "1"
+  ],
+  "sitemaps": [
+   "https://gcc.luluhypermarket.com/en-ae/sitemap.xml",
+   "https://gcc.luluhypermarket.com/ar-ae/sitemap.xml",
+   "https://gcc.luluhypermarket.com/en-qa/sitemap.xml"
+  ]
+ },
+ "Virgin Megastore": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.virginmegastore.ae/en": true,
+   "https://www.virginmegastore.ae/en/search?text=x": true
+  },
+  "named_agents": 8,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.virginmegastore.ae/sitemap.xml"
+  ]
+ },
+ "Namshi": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.namshi.com/uae-en/": true
+  },
+  "named_agents": 7,
+  "ai_agent_rules": [
+   "Bytespider",
+   "GPTBot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.namshi.com/sitemap-index.xml"
+  ]
+ },
+ "Centrepoint": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.centrepointstores.com/ae/en/": true
+  },
+  "named_agents": 6,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.centrepointstores.com/ae/ar/sitemapindex.xml",
+   "https://www.centrepointstores.com/ae/en/sitemapindex.xml",
+   "https://www.centrepointstores.com/bh/ar/sitemapindex.xml"
+  ]
+ },
+ "Brands For Less": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.brandsforless.com/en-ae/": true
+  },
+  "named_agents": 38,
+  "ai_agent_rules": [
+   "EmailCollector",
+   "EmailSiphon"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.brandsforless.com/sitemap-index.xml",
+   "https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/ae/sitemap-homepage.xml",
+   "https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/sa/sitemap-homepage.xml"
+  ]
+ },
+ "Sephora UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.sephora.ae/en/": true
+  },
+  "named_agents": 0,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "Faces UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.faces.ae/en/": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.faces.ae/en/sitemap_index.xml",
+   "https://www.faces.ae/ar/sitemap_index.xml"
+  ]
+ },
+ "Boots UAE": {
+  "status": 200,
+  "allowed_for_*": {},
+  "named_agents": 0,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "Nike UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.nike.ae/en/home/": true
+  },
+  "named_agents": 8,
+  "ai_agent_rules": [
+   "ChatGPT-User",
+   "ClaudeBot",
+   "GPTBot",
+   "Google-Extended",
+   "OAI-AdsBot",
+   "OAI-SearchBot",
+   "PerplexityBot"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.nike.ae/sitemap_index.xml"
+  ]
+ },
+ "Adidas UAE": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.adidas.ae/en": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.adidas.ae/en/sitemap_index.xml",
+   "https://www.adidas.ae/en/sitemap_0.xml"
+  ]
+ },
+ "DealOasis": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://dealoasis.me/": true
+  },
+  "named_agents": 16,
+  "ai_agent_rules": [
+   "CCBot",
+   "ChatGPT-User",
+   "Claude-SearchBot",
+   "Claude-User",
+   "ClaudeBot",
+   "GPTBot",
+   "Google-Extended",
+   "MistralAI-User",
+   "OAI-SearchBot",
+   "Perplexity-User"
+  ],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://dealoasis.me/sitemap.xml"
+  ]
+ },
+ "DealHabibi": {
+  "status": 0,
+  "allowed_for_*": {},
+  "named_agents": 0,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "Greedy.ae": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://greedy.ae/": true
+  },
+  "named_agents": 58,
+  "ai_agent_rules": [
+   "AI2Bot",
+   "Baiduspider",
+   "Bytespider",
+   "CCBot",
+   "ChatGPT-User",
+   "Claude-SearchBot",
+   "Claude-User",
+   "ClaudeBot",
+   "GPTBot",
+   "Google-Extended"
+  ],
+  "crawl_delay": [
+   "6",
+   "3"
+  ],
+  "sitemaps": [
+   "https://greedy.ae/sitemap.xml",
+   "https://greedy.ae/sitemap/ar.xml"
+  ]
+ },
+ "Sasta.ae": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://sasta.ae/": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://sasta.ae/sitemap-index.xml"
+  ]
+ },
+ "PriceGate": {
+  "status": 0,
+  "allowed_for_*": {},
+  "named_agents": 0,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": []
+ },
+ "D4D Online": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://d4donline.com/en/united-arab-emirates/dubai/offers": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://www.d4donline.com/sitemap.xml"
+  ]
+ },
+ "ClicFlyer": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://www.clicflyer.com/": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://clicflyer.com/corporate-sitemap.xml",
+   "https://clicflyer.com/sitemapen.xml",
+   "https://clicflyer.com/sitemapar.xml"
+  ]
+ },
+ "DubaiPoints": {
+  "status": 200,
+  "allowed_for_*": {
+   "https://dubaipoints.ae/deals/": true
+  },
+  "named_agents": 1,
+  "ai_agent_rules": [],
+  "crawl_delay": [],
+  "sitemaps": [
+   "https://dubaipoints.ae/sitemap-index.xml"
+  ]
+ }
+}

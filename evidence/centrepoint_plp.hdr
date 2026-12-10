@@ -1,0 +1,42 @@
+HTTP/2 301 
+date: Thu, 10 Dec 2026 05:47:48 GMT
+content-type: text/html
+location: https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare
+server: cloudflare
+cf-cache-status: DYNAMIC
+strict-transport-security: max-age=0; includeSubDomains
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centrepointstores.com; Expires=Thu, 10 Dec 2026 06:17:48 GMT
+cf-ray: a679f4fa7b5361ef-IAD
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:47:49 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+x-ua-device: desktop
+x-xss-protection: 1
+strict-transport-security: max-age=0; includeSubDomains
+content-security-policy: frame-ancestors 'self' https://*.amplience.net https,https://*.centrepointstores.com https://www.youtube.com https://www.youtube-nocookie.com;
+set-cookie: concept=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: lang=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: country=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: device=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: _app_deviceId=<redacted>; Max-Age=31536000; Path=/
+set-cookie: lang=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: lang=<redacted>; Max-Age=31536000; Path=/
+set-cookie: country=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: concept=<redacted>; Max-Age=31536000; Path=/ae
+set-cookie: XSRF-TOKEN=<redacted>; Path=/
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centrepointstores.com; Expires=Thu, 10 Dec 2026 06:17:49 GMT
+vary: Accept-Encoding
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: no-referrer
+cf-cache-status: DYNAMIC
+content-encoding: br
+cf-ray: a679f4fb0df161ef-IAD
+alt-svc: h3=":443"; ma=86400
+

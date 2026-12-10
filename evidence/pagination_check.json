@@ -1,0 +1,27 @@
+{
+ "amazon": [
+  51,
+  53,
+  5
+ ],
+ "noon": [
+  50,
+  49,
+  5
+ ],
+ "namshi": [
+  21,
+  1,
+  0
+ ],
+ "noon_deals_listitems": 15,
+ "noon_search_sale_price_samples": [
+  "749",
+  "749",
+  "387",
+  "429",
+  "489",
+  "489"
+ ],
+ "noon_search_price_samples": []
+}

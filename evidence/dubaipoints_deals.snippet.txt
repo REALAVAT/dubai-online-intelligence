@@ -1,0 +1,89 @@
+# https://dubaipoints.ae/deals/
+# status=200 final=https://dubaipoints.ae/deals/ bytes=55455
+# truncated snippet; full body not stored
+<!DOCTYPE html><html lang="en" dir="ltr" data-design="runway"> <head><meta charset="utf-8"><script>(function initialiseDeferredGoogleTag(window, document) {
+	if (window.__dpGoogleTagLoader) return window.__dpGoogleTagLoader;
+	var id = "G-VS2RL6KX46";
+	var src = "https://www.googletagmanager.com/gtag/js?id=" + id;
+	var initialEpoch = Date.now();
+	var navigationClock = Boolean(window.performance && typeof window.performance.now === "function");
+	function now() {
+		return navigationClock ? Math.max(0, window.performance.now()) : Math.max(0, Date.now() - initialEpoch);
+	}
+	var state = {
+		phase: "scheduled",
+		reason: null,
+		startedAt: null,
+		initialisedAt: now(),
+		deadline: 3e3,
+		clock: navigationClock ? "navigation" : "initialisation-fallback"
+	};
+	window.__dpGoogleTagLoader = state;
+	if (document.querySelector("script[src=\"" + src + "\"]")) {
+		state.phase = "existing";
+		return state;
+	}
+	var timer = null;
+	var suspended = false;
+	function cleanupSchedule() {
+		if (timer !== null) window.clearTimeout(timer);
+		timer = null;
+		window.removeEventListener("pagehide", pageHide);
+		window.removeEventListener("pageshow", pageShow);
+		document.removeEventListener("visibilitychange", visibilityChange);
+	}
+	function start(reason) {
+		if (state.phase !== "scheduled" || suspended) return;
+		cleanupSchedule();
+		if (document.querySelector("script[src=\"" + src + "\"]")) {
+			state.phase = "existing";
+			return;
+		}
+		state.phase = "loading";
+		state.reason = reason;
+		state.startedAt = now();
+		try {
+			window.dataLayer = window.dataLayer || [];
+			window.gtag = window.gtag || function() {
+				window.dataLayer.push(arguments);
+			};
+			window.gtag("js", /* @__PURE__ */ new Date());
+			window.gtag("config", id);
+			var script = document.createElement("script");
+			script.async = true;
+			script.src = src;
+			script.setAttribute("data-dp-google-tag", id);
+			function loaded() {
+				script.removeEventListener("error", failed);
+				if (state.phase === "loading") state.phase = "loaded";
+			}
+			function failed() {
+				script.removeEventListener("load", loaded);
+				if (state.phase === "loading") state.phase = "error";
+			}
+			script.addEventListener("load", loaded, { once: true });
+			script.addEventListener("error", failed, { once: true });
+			document.head.appendChild(script);
+		} catch (_) {
+			state.phase = "error";
+		}
+	}
+	function armDeadline() {
+		if (timer !== null) window.clearTimeout(timer);
+		timer = window.setTimeout(function() {
+			timer = null;
+			if (now() < state.deadline) armDeadline();
+			else start("deadline");
+		}, Math.ceil(Math.max(0, state.deadline - now())));
+	}
+	function visibilityChange() {
+		if (state.phase !== "scheduled" || suspended) return;
+		if (document.visibilityState !== "hidden" && now() >= state.deadline) start("visible-deadline");
+	}
+	function pageHide(event) {
+		if (state.phase !== "scheduled") return;
+		if (event.persisted) {
+			suspended = true;
+			if (timer !== null) window.clearTimeout(timer);
+			timer = null;
+		} e

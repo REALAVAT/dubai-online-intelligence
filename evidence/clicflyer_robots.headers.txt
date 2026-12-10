@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Content-Length: 950
+Content-Type: text/plain
+Date: Thu, 10 Dec 2026 05:44:49 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: "1dd87b11e66d5b6"
+Last-Modified: Wed, 09 Dec 2026 07:44:28 GMT
+Set-Cookie: utm_data=<redacted>; expires=Sat, 09 Jan 2027 05:44:50 GMT; path=/; secure; samesite=lax
+Strict-Transport-Security: max-age=2592000
+Request-Context: appId=cid-v1:72583acd-cff4-4d96-9677-839d65a78bc7
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: geolocation=(), microphone=(), camera=()
+

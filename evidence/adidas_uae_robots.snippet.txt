@@ -1,0 +1,56 @@
+# https://www.adidas.ae/robots.txt
+# status=200 final=https://www.adidas.ae/robots.txt bytes=403
+# truncated snippet; full body not stored
+User-agent: *
+Disallow: /*?cgid=root
+Disallow: */cart
+Disallow: /*search?*
+Disallow: */my-account*
+Disallow: */account*
+Disallow: /*payment*
+Disallow: /*order-history
+Disallow: /*checkout
+Disallow: /*order-tracker
+Disallow: /*wishlist
+Disallow: /*placeholder*
+
+# PLP Filters
+Disallow: /*?srule
+Disallow: /*|*
+Disallow: /*%7C*
+Disallow: /*?prefn*
+Disallow: /*?prefv*
+Disallow: /*pmin*
+Disallow: /*pmax*
+Disallow: /*-search*
+
+# Others
+Disallow: /*Search-UpdateGrid?*
+Disallow: /*Product-ShowQuickView*
+Disallow: /*Product-ShowProductSet?*
+Disallow: /*Product-Variation?*
+Disallow: /*Product-SizeChart?*
+Disallow: /*Login-OAuthLogin?*
+Disallow: /*Cart-AddProduct
+Disallow: /*Page-ShowCountrySelector*
+
+Allow: /*-*-*-*-*.js*
+Allow: /*-*-*-*-*.json*
+Allow: /*-*-*-*-*.css*
+Allow: /*-*-*-*-*.svg*
+Allow: /*-*-*-*-*.png*
+Allow: /*-*-*-*-*.ico*
+Allow: /*-*-*-*-*.gif*
+Allow: /*-*-*-*-*.jpg*
+Allow: /*-*-*-*-*.jpeg*
+Allow: /*-*-*-*-*.avif*
+Allow: /*-*-*-*-*.webp*
+Allow: /*-*-*-*-*.woff2*
+Allow: /*-*-*-*-*.html*
+Allow: /*-*-*-*-*.xml*
+Allow: /*/*.html*
+
+Disallow: /*-*-*-*-*
+
+Sitemap: https://www.adidas.ae/en/sitemap_index.xml
+Sitemap: https://www.adidas.ae/en/sitemap_0.xml

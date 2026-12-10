@@ -1,0 +1,43 @@
+HTTP/2 301 
+date: Thu, 10 Dec 2026 05:43:57 GMT
+content-length: 0
+location: home/
+server: cloudflare
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=114,cfOrigin;dur=4
+strict-transport-security: max-age=10368000; includeSubDomains; preload
+accept-ranges: bytes
+x-dwsid-samesite: None
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: Thu, 01 Dec 1994 16:00:00 GMT
+set-cookie: dwsid=<redacted>; path=/; HttpOnly; Secure; SameSite=None
+cf-cache-status: DYNAMIC
+cf-ray: a679ef56defb2e9b-DXB
+
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:58 GMT
+content-type: text/html;charset=UTF-8
+server: cloudflare
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=202,cfOrigin;dur=455
+strict-transport-security: max-age=10368000; includeSubDomains; preload
+set-cookie: dwac_ae1c3c2d05b9aa9414ece5a2f9=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: cqcid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: cquid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: sid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dwanonymous_dc33333070a5b2851030f5226f2a3171=<redacted>; Max-Age=15552000; Expires=Tue, 08 Jun 2027 05:43:57 GMT; Path=/; Secure; SameSite=None
+set-cookie: __cq_dnt=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dw_dnt=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dwsid=<redacted>; path=/; HttpOnly; Secure; SameSite=None
+x-content-type-options: nosniff
+content-security-policy: frame-ancestors 'self'
+x-dw-request-base-id: YHKqHHkdGmsBAAB_
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: Thu, 01 Dec 1994 16:00:00 GMT
+vary: accept-encoding
+cf-cache-status: DYNAMIC
+content-encoding: br
+cf-ray: a679ef59fa8f2e9b-DXB
+

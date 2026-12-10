@@ -1,0 +1,17 @@
+HTTP/2 200 
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 237802
+cache-control: public, max-age=0, must-revalidate
+content-disposition: inline
+content-type: text/plain
+date: Thu, 10 Dec 2026 05:44:08 GMT
+etag: "1cc493578c518bbe0398bd73a62f119b"
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: RSC, Next-Router-State-Tree, Next-Router-Prefetch
+x-matched-path: /robots.txt
+x-vercel-cache: HIT
+x-vercel-id: bom1::xplrw-1796881447545-daba1a188205
+content-length: 646
+

@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:44:59 GMT
+content-type: text/html; charset=utf-8
+x-frame-options: DENY
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=RENWXrqUJU1szlYCczdyeJDY8wSkhQKXYhOPuv4RXeoWVNSpWL%2FLmkslGssRllnyoIzSIkErghJ4xm%2Fd1qIsARcrwI6vd%2Fp7d%2FGN%2BWWBMxs4mYgH8ovfAT2vF90LG9HvcDcs7j1Ehib6EgOKdw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+x-content-type-options: nosniff
+strict-transport-security: max-age=604800
+content-security-policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://static.cloudflareinsights.com https://www.googletagmanager.com 'sha256-4GnCnlRb3H3SQAlvj3+u8bnQrn9xEDJLN8A9r3Gj49Q=' 'sha256-5jRugd33nEI+OFt+nd05iEcfDm4KVssdal2neBMZv+M=' 'sha256-6IRua+S3PJBI40goqf7KZwFkaUOgqf0e6k1C9UjYPeU=' 'sha256-7+s3PhyLQwNS5HNqc7bz02cTtUs9wYAUMQO7XK3G88I=' 'sha256-7bXm0R43OBzWEiEZAwAz9CpLYc4E7bLiL7Abd6Z71Uc=' 'sha256-GX1z3fpl1ehaHmyI7J3qlofI8Nih53kh6KPMrhJtNpA=' 'sha256-GyhjqLxjrhE9jWrBL1y++4dB7TdXGF8mu27HDkyyRuU=' 'sha256-I7jOO0wCSe18deXbQ1YobwhBs1Q6cSpRnQwCnOvUtq0=' 'sha256-P46U27SJTKtrXj0Re7slSaQG9oWQJ58Kg6V3IYSfAsE=' 'sha256-Q2BPg90ZMplYY+FSdApNErhpWafg2hcRRbndmvxuL/Q=' 'sha256-QifyAbZY7kJ4we5Q8W+G+mCSF6GAhnq61vO+IDEMRVw=' 'sha256-QzWFZi+FLIx23tnm9SBU4aEgx4x8DsuASP07mfqol/c=' 'sha256-S6Ad8lwiv0HUkGImRI+5DGCZxOQMPwg6rIQDClVB6TY=' 'sha256-Ya0pUYrC7nM5Cn/056TyVuEiz6dFGrzmkWzgON0pF0U=' 'sha256-Z2c59g/7b9QNiwkZcdEotTLfD+BaOdWZSm6Sw0jzX6Y=' 'sha256-dkPGrVx42crwPkGY5LexhgIJhNPqnXIg9ID5U6xGyIM=' 'sha256-iGT0D2vy8EhyIjbbQJPPf1PFqROLk5hjW335fs/8nPM=' 'sha256-tVT8wEYO5DNxP8pxS6j4UNphxvD9HPAbhqwtmO3G5u0='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; media-src 'self' blob:; frame-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+referrer-policy: strict-origin-when-cross-origin
+vary: accept-encoding
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=17,cfOrigin;dur=47
+server: cloudflare
+cf-cache-status: DYNAMIC
+content-encoding: br
+cf-ray: a679f0ddaf0ab135-IAD
+alt-svc: h3=":443"; ma=86400
+

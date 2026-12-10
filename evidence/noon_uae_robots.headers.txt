@@ -1,0 +1,23 @@
+HTTP/2 200 
+server: istio-envoy
+content-type: text/plain
+last-modified: Wed, 09 Dec 2026 13:57:54 GMT
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+x-envoy-upstream-service-time: 0
+content-encoding: br
+content-length: 508
+cache-control: max-age=73296
+expires: Fri, 11 Dec 2026 02:04:25 GMT
+date: Thu, 10 Dec 2026 05:42:49 GMT
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:42:49 GMT; path=/; domain=noon.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=14
+server-timing: origin; dur=0
+set-cookie: ak_bmsc=<redacted>; Domain=.noon.com; Path=/; Expires=Thu, 10 Dec 2026 07:42:49 GMT; Max-Age=7200; HttpOnly
+set-cookie: bm_s=<redacted>; Domain=.noon.com; Path=/; Expires=Sun, 10 Jan 2027 05:42:49 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.noon.com; Path=/; Expires=Fri, 11 Dec 2026 05:42:49 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881369919_400219979_237923842_1326_21897_1_8_15";dur=1
+

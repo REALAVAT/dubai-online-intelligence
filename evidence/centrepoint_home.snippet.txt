@@ -1,0 +1,26 @@
+# https://www.centrepointstores.com/ae/en
+# status=200 final=https://www.centrepointstores.com/ae/en/ bytes=181839
+# truncated snippet; full body not stored
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><meta http-equiv="Cache-control" content="no-transform"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"/><meta charSet="utf-8"/><meta name="viewport" content="minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no, maximum-scale=1, user-scalable=0"/><link rel="apple-touch-icon" sizes="152x152" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_centrepoint_apple-touch-icon-152x152?fmt=png"/><link rel="icon" type="image/png" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_centrepoint_favicon-32x32?fmt=png" sizes="32x32"/><link rel="icon" type="image/png" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_centrepoint_favicon-16x16?fmt=png" sizes="16x16"/><link rel="mask-icon" href="https://lmg.a.bigcontent.io/v1/static/website_images_ae_favicons_centrepoint_mask-icon?fmt=svg" color="#fa405a"/><link rel="shortcut icon" href="https://i1.lmsin.net/website_images/ae/favicons/centrepoint/favicon.ico"/><link rel="preconnect" href="https://reactconfig.lmsin.net"/><link rel="stylesheet" href="https://reactconfig.lmsin.net/styles/fonts/currency-symbols.css"/><link rel="stylesheet" href="https://reactconfig.lmsin.net/styles/centrepoint-en.css"/><link rel="stylesheet" href="https://reactconfig.lmsin.net/icons/centrepoint/css/sprite.css"/><script async="" type="text/javascript">var monetateT = new Date().getTime(); window.monetateQ = window.monetateQ || []; window.monetateQ.push([`addPollForElement`, `body`]);</script><script async="" type="text/javascript" src="//se.monetate.net/js/2/a-927c8120/p/centrepointstores.com/entry.js"></script><link rel="manifest" href="/static/moengage/manifest.json"/><script>
+    window.dataLayer = window.dataLayer || [];
+    (function(){
+      var attrs = null;
+      try { var s = window.localStorage.getItem('ga_user_attrs'); if(s) attrs = JSON.parse(s); } catch(e){}
+      window.dataLayer.push({
+        'UserID': attrs ? (attrs.UserID || null) : null,
+        'loginstatus': attrs ? (attrs.loginstatus || 'guest') : 'guest',
+        'ShukranID': attrs ? (attrs.ShukranID || null) : null,
+        'customerTier': attrs ? (attrs.customerTier || null) : null,
+        'Language': "en",
+        'Country': "ae"
+      });
+    })();
+  </script><script>
+              (function(){
+                window.dataLayer.push({
+                  event: 'page_view',
+                  page_name: "home-page",
+                  page_path: "/ae/en"
+                });
+              })();
+            </script><title>Fashion, Beauty, Home &amp; Kids&#x27; Essentials | Centrepoint UAE</title><meta name="title" content="Fashion, Beauty, Home &amp; Kids&#x27; Essentials | Centrepoint UAE"/><meta name="description" content="Shop new clothing online for women, men &amp; kids, as well as beauty products, home decor

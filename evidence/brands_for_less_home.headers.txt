@@ -1,0 +1,26 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:23 GMT
+content-type: text/html; charset=utf-8
+cf-ray: a679ee82992ee762-IAD
+cf-cache-status: DYNAMIC
+cache-control: no-store
+content-language: en
+server: cloudflare
+strict-transport-security: max-age=86400
+vary: Accept-Encoding
+content-security-policy: default-src 'self';script-src 'nonce-dLEygoKepQQrafYTufq5Qg==' 'strict-dynamic' 'unsafe-eval' https: https://cdn.moengage.com/ https://app-cdn.moengage.com/ 'self' https://*.contentsquare.net https://app.contentsquare.com https://heapanalytics.com https://eu.heapanalytics.com https://cdn.eu.heap-api.com https://cdn.us.heap-api.com;connect-src 'self' https://*.bflcdn.com https://*.brandsforless.com https://*.brandsforlessuae.com https://checkout.tabby.ai https://appleid.apple.com https://*.google.com https://*.google.ae https://*.googleapis.com https://*.googletagmanager.com https://*.google-analytics.com https://*.googleadservices.com https://storage.googleapis.com https://*.doubleclick.net https://*.bing.com https://*.contentsquare.net https://*.contentsquare.com https://*.criteo.com https://*.dynamicyield.com https://*.dynamicyield.eu https://*.facebook.com https://*.moengage.com https://*.nr-data.net https://*.quora.com https://*.snapchat.com https://*.stormly.com https://*.syteapi.com https://*.tiktok.com https://*.tiktokw.us https://*.adjust.com https://*.stackadapt.com https://*.lisa-api.net https://*.looksize.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://challenges.cloudflare.com https://c.eu.heap-api.com https://c.us.heap-api.com https://cdn.eu.heap-api.com https://cdn.us.heap-api.com https://heapanalytics.com https://eu.heapanalytics.com https://bfl-ts.ogloba.com;media-src 'self' https:;img-src 'self' data: blob: https:;style-src 'self' 'unsafe-inline' https:;font-src 'self' data: https:;frame-src 'self' https://*.brandsforless.com https://*.brandsforlessuae.com https://*.doubleclick.net https://*.facebook.com https://*.google.com https://*.loveslisa.tech https://*.moneyhash.io https://*.reciproci.com https://*.tamara.co https://checkout.tabby.ai https://*.criteo.com https://player.vimeo.com https://*.snapchat.com https://*.googletagmanager.com https://www.youtube.com https://*.sc-static.net https://appleid.apple.com https://applepay.cdn-apple.com https://challenges.cloudflare.com https://*.amplifyapp.com https://form.typeform.com https://bfl-nd2026.com;worker-src 'self' blob:;script-src-attr 'unsafe-hashes' 'sha256-uq+4nUqZONgARzmy2kR1w9EC+Qeig/Syd091LyT8vOk=';object-src 'none';base-uri 'self';form-action 'self' https://checkout.tabby.ai https://*.tamara.co https://*.moneyhash.io https://*.facebook.com https://accounts.google.com https://appleid.apple.com;frame-ancestors 'none';report-uri;upgrade-insecure-requests
+cross-origin-opener-policy: same-origin-allow-popups
+origin-agent-cluster: ?1
+permissions-policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-xss-protection: 0
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=brandsforless.com; Expires=Thu, 10 Dec 2026 06:13:23 GMT
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=8,cfOrigin;dur=0,cfWorker;dur=299
+content-encoding: br
+

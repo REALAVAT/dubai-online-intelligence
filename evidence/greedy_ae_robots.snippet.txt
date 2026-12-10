@@ -1,0 +1,150 @@
+# https://greedy.ae/robots.txt
+# status=200 final=https://greedy.ae/robots.txt bytes=765
+# truncated snippet; full body not stored
+# Greedy.ae — UAE price comparison. Policy: search and AI answers welcome, AI training not.
+# Site summary for AI agents: /llms.txt
+
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: Google-Extended
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: GoogleOther
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Bingbot
+User-Agent: DuckAssistBot
+User-Agent: Applebot
+User-Agent: Yandex
+User-Agent: YandexBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
+Disallow: /api/
+Disallow: /go/
+Disallow: /auth/
+Disallow: /account
+Disallow: /watchlist
+Disallow: /notifications
+Disallow: /_next/image
+Disallow: /search?
+Disallow: /compare
+Disallow: /ar/api/
+Disallow: /ar/go/
+Disallow: /ar/auth/
+Disallow: /ar/account
+Disallow: /ar/watchlist
+Disallow: /ar/notifications
+Disallow: /ar/search?
+Disallow: /ar/compare
+Disallow: /*?*sort=
+Disallow: /*?*min_price=
+Disallow: /*?*max_price=
+Disallow: //
+
+User-Agent: Bytespider
+User-Agent: PetalBot
+User-Agent: Baiduspider
+User-Agent: CCBot
+User-Agent: Diffbot
+User-Agent: omgili
+User-Agent: omgilibot
+User-Agent: Amazonbot
+User-Agent: MistralAI-Training
+User-Agent: meta-externalagent
+User-Agent: meta-externalfetcher
+User-Agent: FacebookBot
+User-Agent: SemrushBot-SWA
+User-Agent: magpie-crawler
+User-Agent: ImagesiftBot
+User-Agent: Timpibot
+User-Agent: img2dataset
+User-Agent: cohere-training-data-crawler
+User-Agent: AI2Bot
+User-Agent: Scrapy
+User-Agent: DataForSeoBot
+User-Agent: AhrefsBot
+User-Agent: Applebot-Extended
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: anthropic-ai
+User-Agent: SemrushBot
+User-Agent: SERankingBacklinksBot
+User-Agent: SERanking
+User-Agent: MJ12bot
+User-Agent: DotBot
+User-Agent: BLEXBot
+User-Agent: Barkrowler
+User-Agent: serpstatbot
+User-Agent: SeekportBot
+User-Agent: Crolbot
+User-Agent: Keenable
+User-Agent: Sofya
+User-Agent: PitchCentric
+User-Agent: ElevenlabsCrawler
+Disallow: /
+
+User-Agent: meta-webindexer
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
+Disallow: /api/
+Disallow: /go/
+Disallow: /search?
+Disallow: /compare
+Disallow: /ar/api/
+Disallow: /ar/go/
+Disallow: /ar/search?
+Disallow: /ar/compare
+Disallow: /*?*sort=
+Disallow: /*?*min_price=
+Disallow: /*?*max_price=
+Disallow: //
+Disallow: /_next/image
+Crawl-delay: 6
+
+User-Agent: Amzn-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
+Disallow: /api/
+Disallow: /go/
+Disallow: /search?
+Disallow: /compare
+Disallow: /ar/api/
+Disallow: /ar/go/
+Disallow: /ar/search?
+Disallow: /ar/compare
+Disallow: /*?*sort=
+Disallow: /*?*min_price=
+Disallow: /*?*max_price=
+Disallow: //
+Disallow: /_next/image
+Crawl-delay: 3
+
+User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
+Disallow: /api/
+Disallow: /go/
+Disallow: /auth/
+Disallow: /account
+Disallow: /watchlist
+Disallow: /notifications
+Disallow: /_next/image
+Disallow: /search?
+Disallow: /compare
+Disallow: /ar/api/
+Disallow: /ar/go/
+Disallow: /ar/auth/
+Disallow: /ar/account
+Disallow: /ar/watchlist
+Disallow: /ar/notifications
+Disallow: /ar/search?
+Disallow: /ar/compare
+Disallow: /*?*sort=
+Disallow: /*?*min_price=
+Disallow: /*?*max_price=
+Disallow: //
+
+Sitemap: https://greedy.ae/sitemap.xml
+Sitemap: https://greedy.ae/sitemap/ar.xml

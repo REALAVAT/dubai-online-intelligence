@@ -1,0 +1,689 @@
+# https://www.jumbo.ae/robots.txt
+# status=200 final=https://www.jumbo.ae/robots.txt bytes=26557
+# truncated snippet; full body not stored
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PingRelyRobot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: Mail.RU_Bot
+Disallow: /
+
+User-agent: Eebzbot
+Disallow: /
+
+User-agent: YaDirectFetcher
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Mediatoolkitbot
+Disallow: /
+
+User-agent: AwarioSmartBot
+Disallow: /
+
+User-agent: SeznamBot
+Disallow: /
+
+User-agent: GuzzleHttp
+Disallow: /
+
+User-agent: coccocbot-image
+Disallow: /
+
+User-agent: WRTNBot
+Disallow: /
+
+User-agent: YandexImages
+Disallow: /
+
+User-agent: 2ip
+Disallow: /
+
+User-agent: *
+Disallow: 
+
+# Disable Default Instructions 
+Disallow: /lib/ 
+Disallow: /*.php$ 
+Disallow: /pkginfo/ 
+Disallow: /report/ 
+Disallow: /var/ 
+Disallow: /catalog/ 
+Disallow: /customer/ 
+Disallow: /sendfriend/ 
+Disallow: /review/ 
+Disallow: /*SID= 
+
+# Disable checkout & customer account 
+Disallow: /checkout/ 
+Disallow: /onestepcheckout/ 
+Disallow: /customer/ 
+Disallow: /customer/account/ 
+Disallow: /customer/account/login/ 
+
+# Disable Search pages 
+Disallow: /catalogsearch/ 
+Disallow: /catalog/product_compare/ 
+Disallow: /catalog/category/view/ 
+Disallow: /catalog/product/view/ 
+Disallow: /search?q= 
+Disallow: /search?br_nodes 
+Disallow: /search?page= 
+Disallow: /search?make 
+Disallow: /search?Lifestyle 
+Disallow: /search?FamilyType 
+Disallow: /search?ProcessorType 
+
+# Disable common folders 
+Disallow: /app/ 
+Disallow: /bin/ 
+Disallow: /dev/ 
+Disallow: /lib/ 
+Disallow: /phpserver/ 
+Disallow: /pub/ 
+
+# Disable urls
+
+Disallow: /sony-dvp-sr370-multisystem-dvd-player-employee-sale-html.html
+Disallow: /sony-ht-a9-high-performance-home-theater-system-employee-sale-html.html
+Disallow: /sony-ht-g700-tv-soundbar-with-dolby-atmos-employee-sale-html.html
+Disallow: /sony-75-bravia-9-class-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-77-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-bravia-55-inch-x95g-led-4k-hdr-ultra-hd-smart-android-tv-employee-sale.html
+Disallow: /sony-bravia-kd65x80j-65-inch-led-4k-ultra-hd-high-dynamic-range-hdr-google-tv-black-employee-sale.html
+Disallow: /sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /sony-kd75x8500f-75-inch-4k-ultra-hd-android-smart-led-tv-employee-sale.html
+Disallow: /sony-75-x85l-4k-ultra-hd-high-dynamic-range-hdr-smart-tv-google-tv-kd75x85l-r-employee-sale.html
+Disallow: /sony-ex-series-in-ear-headphones-black-employee-sale-html.html
+Disallow: /sony-mdrxb450ap-extra-bass-smartphone-headset-black-employee-sale-html.html
+Disallow: /sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-employee-sale-html.html
+Disallow: /sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html.html
+Disallow: /sony-ubpx700-4k-ultra-hd-blu-ray-player-employee-sale-html.html
+Disallow: /sony-g700-inzone-buds-black-wfg700n-b-r-employee-sale.html
+Disallow: /sony-bravia-xr-65-class-a80l-oled-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /sony-bravia-xr-65-class-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /sony-77-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr77a80l-r-employee-sale.html
+Disallow: /sony-83-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr83a80l-r-employee-sale.html
+Disallow: /sony-bdps1500-blu-ray-disc-player-employee-sale.html
+Disallow: /sony-dvp-sr370-dvd-player-employee-sale.html
+Disallow: /sony-dvp-sr760-dvd-player-employee-sale.html
+Disallow: /sony-dvp-sr760hp-dvd-player-with-hd-upscaling-employee-sale.html
+Disallow: /sony-ecm-b1m-shotgun-microphone-employee-sale.html
+Disallow: /sony-ecm-cg60-gun-shooting-microphone-employee-sale.html
+Disallow: /sony-ecmxyst1m-stereo-mic-for-multi-interface-shoe-employee-sale.html
+Disallow: /sony-wireless-sports-bluetooth-headset-employee-sale.html
+Disallow: /sony-mdre9-in-ear-headphone-blue-employee-sale.html
+Disallow: /sony-in-ear-wired-headphone-white-mdre9w-employee-sale.html
+Disallow: /sony-ex155-in-ear-headphones-blue-employee-sale.html
+Disallow: /sony-mdrex15lp-in-ear-headphones-without-mic-white-employee-sale.html
+Disallow: /sony-mdrxb450apb-extra-bass-smartphone-headset-black-employee-sale.html
+Disallow: /sony-mdrzx310ap-zx-series-headband-stereo-headset-employee-sale.html
+Disallow: /sony-mhc-m40d-high-power-dvd-hifi-system-employee-sale.html
+Disallow: /sony-mhc-m80d-high-power-audio-system-with-dvd-employee-sale.html
+Disallow: /sony-mhcv13-high-power-audio-system-employee-sale.html
+Disallow: /sony-np-f970-l-series-info-lithium-battery-pack-employee-sale.html
+Disallow: /sony-saz9r-wireless-rear-speakers-for-ht-z9f-employee-sale.html
+Disallow: /sony-sel1670z-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /sony-fe-50mm-f-2-5-g-lens-employee-sale.html
+Disallow: /sony-x-series-portable-wireless-speaker-xp500-employee-sale.html
+Disallow: /sony-ubpx700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /sony-ubp-x700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /sony-wf-1000xm4-wireless-noise-cancelling-headphones-black-employee-sale.html
+Disallow: /sony-wf-1000xm4-wireless-noise-cancelling-headphones-silver-employee-sale.html
+Disallow: /sony-linkbuds-truly-wireless-earbuds-gray-employee-sale.html
+Disallow: /sony-linkbuds-s-noise-canceling-true-wireless-in-ear-headphones-white-employee-sale.html
+Disallow: /sony-wf-sp800n-noise-canceling-true-wireless-in-ear-sport-headphones-black-employee-sale.html
+Disallow: /sony-wf-xb700-truly-wireless-in-ear-headphones-black-employee-sale.html
+Disallow: /sony-whg700-w-inzone-h7-wireless-over-ear-gaming-headset-white-employee-sale.html
+Disallow: /sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-html.html
+Disallow: /sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html-html.html
+Disallow: /sony-a80k-65-inch-tv-xr65a80k-bravia-xr-oled-4k-uhd-smart-google-tv-2022-model-employee-sale-html.html
+Disallow: /sony-77-a95l-qd-oled-4k-hdr-google-tv-employee-sale-html-html.html
+
+
+
+
+Disallow: /sony-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /sony-dvp-sr760-dvd-player-employee-sale.html
+Disallow: /sony-dvp-sr760hp-dvd-player-with-hd-upscaling-employee-sale.html
+Disallow: /sony-mdre9-in-ear-headphone-blue-employee-sale.html
+Disallow: /sony-in-ear-wired-headphone-white-mdre9w-employee-sale.html
+Disallow: /sony-mdrex15lp-in-ear-headphones-without-mic-white-employee-sale.html
+Disallow: /sony-mhc-m40d-high-power-dvd-hifi-system-employee-sale.html
+Disallow: /sony-mhcv13-high-power-audio-system-employee-sale.html
+Disallow: /sony-fe-50mm-f-2-5-g-lens-employee-sale.html
+Disallow: /sony-ubpx700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /sony-wf-1000xm4-wireless-noise-cancelling-headphones-black-employee-sale.html
+Disallow: /sony-wf-1000xm4-wireless-noise-cancelling-headphones-silver-employee-sale.html
+Disallow: /sony-whg700-w-inzone-h7-wireless-over-ear-gaming-headset-white-employee-sale.html
+Disallow: /sony-bdps1500-blu-ray-disc-player-employee-sale.html
+Disallow: /sony-ecm-b1m-shotgun-microphone-employee-sale.html
+Disallow: /sony-ecm-cg60-gun-shooting-microphone-employee-sale.html
+Disallow: /sony-ecmxyst1m-stereo-mic-for-multi-interface-shoe-employee-sale.html
+Disallow: /sony-mdrxb450apb-extra-bass-smartphone-headset-black-employee-sale.html
+Disallow: /sony-mdrzx310ap-zx-series-headband-stereo-headset-employee-sale.html
+Disallow: /sony-sel1670z-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /sony-x-series-portable-wireless-speaker-xp500-employee-sale.html
+Disallow: /sony-linkbuds-s-noise-canceling-true-wireless-in-ear-headphones-white-employee-sale.html
+Disallow: /sony-wf-sp800n-noise-canceling-true-wireless-in-ear-sport-headphones-black-employee-sale.html
+Disallow: /sony-dvp-sr370-dvd-player-employee-sale.html
+Disallow: /sony-wireless-sports-bluetooth-headset-employee-sale.html
+Disallow: /sony-ex155-in-ear-headphones-blue-employee-sale.html
+Disallow: /sony-mhc-m80d-high-power-audio-system-with-dvd-employee-sale.html
+Disallow: /sony-np-f970-l-series-info-lithium-battery-pack-employee-sale.html
+Disallow: /sony-saz9r-wireless-rear-speakers-for-ht-z9f-employee-sale.html
+Disallow: /sony-dvp-sr370-multisystem-dvd-player-employee-sale-html.html
+Disallow: /sony-ht-a9-high-performance-home-theater-system-employee-sale-html.html
+Disallow: /sony-ubp-x700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /sony-linkbuds-truly-wireless-earbuds-gray-employee-sale.html
+Disallow: /sony-wf-xb700-truly-wireless-in-ear-headphones-black-employee-sale.html
+Disallow: /sony-ht-g700-tv-soundbar-with-dolby-atmos-employee-sale-html.html
+Disallow: /sony-ex-series-in-ear-headphones-black-employee-sale-html.html
+Disallow: /sony-mdrxb450ap-extra-bass-smartphone-headset-black-employee-sale-html.html
+Disallow: /sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-employee-sale-html.html
+Disallow: /sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html.html
+Disallow: /sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html-html.html
+Disallow: /sony-ubpx700-4k-ultra-hd-blu-ray-player-employee-sale-html.html
+Disallow: /sony-g700-inzone-buds-black-wfg700n-b-r-employee-sale.html
+Disallow: /sony-75-bravia-9-class-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-bravia-55-inch-x95g-led-4k-hdr-ultra-hd-smart-android-tv-employee-sale.html
+Disallow: /sony-bravia-kd65x80j-65-inch-led-4k-ultra-hd-high-dynamic-range-hdr-google-tv-black-employee-sale.html
+Disallow: /sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /sony-kd75x8500f-75-inch-4k-ultra-hd-android-smart-led-tv-employee-sale.html
+Disallow: /sony-75-x85l-4k-ultra-hd-high-dynamic-range-hdr-smart-tv-google-tv-kd75x85l-r-employee-sale.html
+Disallow: /sony-bravia-xr-65-class-a80l-oled-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /sony-bravia-xr-65-class-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /sony-77-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr77a80l-r-employee-sale.html
+Disallow: /sony-77-a95l-qd-oled-4k-hdr-google-tv-employee-sale-html-html.html
+Disallow: /sony-83-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr83a80l-r-employee-sale.html
+Disallow: /sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-employee-sale.html
+Disallow: /sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-1-employee-sale.html
+Disallow: /sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-2-employee-sale.html
+Disallow: /sony-dual-sense-wireless-controller-cfi-zct1w-black-ps5-employee-sale.html
+Disallow: /sony-camera-hd-ps5-camera-cfi-zeyi-employee-sale.html
+Disallow: /sony-playstation-media-remote-cfi-zmr1-employee-sale.html
+Disallow: /sony-pulse-explore-wireless-earphone-for-ps5-cfi-zwe1-white-employee-sale.html
+Disallow: /sony-cuh-zct2e-ps4-dual-shock-4-wireless-controller-employee-sale.html
+Disallow: /sony-a7c-ii-compact-full-frame-camera-with-28-60mm-zoom-lens-ilce-7cm2l-employee-sale.html
+Disallow: /sony-dsczv1-digital-vlogging-camera-black-employee-sale.html
+Disallow: /sony-98-bz50l-uhd-4k-led-tv-fw98bz50l-r-employee-sale.html
+Disallow: /sony-360-spatial-sound-mapping-dolby-atmosr-dts-xr-5-1-2ch-soundbar-ht-a5000-employee-sale.html
+Disallow: /sony-bravia-theater-bar-8-495w-11-channel-dolby-atmos-soundbar-ht-a8000-bcn-employee-sale.html
+Disallow: /sony-tv-soundbar-with-dolby-atmos-htg700-c4-bcn-employee-sale.html
+Disallow: /sony-ht-g700-tv-soundbar-with-dolby-atmos-htg700-jr-bcn-employee-sale.html
+Disallow: /sony-2-1ch-soundbar-hts400-bcn-employee-sale.html
+Disallow: /sony-5-1ch-home-cinema-with-wireless-rear-speakers-employee-sale.html
+Disallow: /sony-5-1ch-home-cinema-with-wireless-rear-speakers-hts40r-d-bcn-employee-sale.html
+Disallow: /sony-ht-s500rf-1000w-high-power-real-5-1ch-dolby-digital-soundbar-employee-sale.html
+Disallow: /sony-a7cr-mirrorless-camera-black-employee-sale.html
+Disallow: /sony-alpha-a7-iv-mirrorless-digital-camera-with-28-70mm-lens-kit-black-ilce7m4-bcn-employee-sale.html
+Disallow: /sony-zv-e10-mirrorless-vlog-camera-with-16-50mm-lens-content-creator-kit-black-employee-sale.html
+Disallow: /sony-55-bravia-3-class-led-4k-hdr-google-tv-k-55s30-bcn-employee-sale.html
+Disallow: /sony-55-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-65-bravia-3-class-led-4k-hdr-google-tv-k-65s30-bcn-employee-sale.html
+Disallow: /sony-65-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-bravia-3-75-inch-uhd-smart-led-google-tv-k-75s30-black-employee-sale.html
+Disallow: /sony-bravia-3-75-inch-uhd-smart-led-google-tv-k75s31d-black-employee-sale.html
+Disallow: /sony-75-bravia-9-class-led-4k-hdr-google-tv-k-75xr90-bcn-employee-sale.html
+Disallow: /sony-75-bravia-9-class-led-4k-hdr-google-tv-k-75xr90-employee-sale.html
+Disallow: /sony-77-bravia-8-class-oled-4k-hdr-google-tv-k-77xr80-bcn-employee-sale.html
+Disallow: /sony-85-inch-4k-ultra-hd-smart-led-tv-k-85s31d-black-employee-sale.html
+Disallow: /sony-85-inch-bravia-7-series-mini-led-xr-qled-4k-hdr-google-tv-with-cognitive-processor-xr-k85xr70-2024-employee-sale.html
+Disallow: /sony-85-inch-bravia-7-series-mini-led-xr-qled-4k-hdr-google-tv-with-cognitive-processor-k-85xr90-bcn-2024-employee-sale.html
+Disallow: /sony-43-inch-x75k-series-4k-hdr-google-tv-with-4k-processor-x1-kd-43x75k-2022-employee-sale.html
+Disallow: /sony-bravia-55-inch-4k-ultra-hd-high-dynamic-range-hdr-smart-google-tv-2022-model-employee-sale.html
+Disallow: /sony-bravia-55-inch-4k-ultra-hd-high-dynamic-range-hdr-smart-google-tv-kd-55x75ak-bcn-1-2022-model-employee-sale.html
+Disallow: /sony-kd-55x75ak-4k-hdr-smart-google-television-55inch-2022-model-employee-sale.html
+Disallow: /sony-bravia-55-inch-tv-4k-uhd-high-dynamic-range-smart-google-tv-kd-55x75k-employee-sale.html
+Disallow: /sony-bravia-55-inch-tv-4k-uhd-high-dynamic-range-smart-google-tv-kd-55x75k-2022-model-employee-sale.html
+Disallow: /sony-kd65x75ak-4k-hdr-led-tv-65inch-2022-model-employee-sale.html
+Disallow: /sony-kd65x75k-4k-uhd-65-inch-alexa-enabled-android-tv-with-motionflow-xr-black-2022-model-employee-sale.html
+Disallow: /sony-65-inch-bravia-x80j-smart-google-tv-4k-ultra-hd-with-high-dynamic-range-hdr-kd65x80j-bcn-2021-model-employee-sale.html
+Disallow: /sony-kd65x80j-bcn-1-4k-uhd-android-television-65inch-2021-model-employee-sale.html
+Disallow: /sony-bravia-65-inch-tv-4k-uhd-led-smart-google-tv-kd-65x80l-2023-model-employee-sale.html
+Disallow: /sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-kd-65x85l-bcn-employee-sale.html
+Disallow: /sony-x85l-65-inch-tv-kd-65x85l-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /sony-kd-65x85l-4k-ultra-hdr-smart-led-television-65inch-2023-model-employee-sale.html
+Disallow: /sony-bravia-75-inch-led-tv-4k-uhd-hdr-smart-google-tv-and-exclusive-features-for-the-playstation-5-kd-75x77l-employee-sale.html
+Disallow: /sony-x80k-series-75-inch-led-smart-google-tv-kd-75x80k-black-employee-sale.html
+Disallow: /sony-kd75x80l-4k-uhd-smart-google-television-75inch-2023-model-employee-sale.html
+Disallow: /sony-kd75x85k-4k-uhd-hdr-google-television-75inch-2022-model-employee-sale.html
+Disallow: /sony-kd-75x85l-full-array-led-4k-uhd-smart-television-75inch-2023-model-employee-sale.html
+Disallow: /sony-kd85x85ak-4k-uhd-hdr-google-television-85inch-2022-model-kd-85x85ak-c4-bcn-employee-sale.html
+Disallow: /sony-bravia-85-inch-tv-4k-ultra-hd-led-smart-google-tv-with-dolby-vision-hdr-and-native-120hz-refresh-rate-kd-85x85k-employee-sale.html
+Disallow: /sony-high-power-audio-system-mhcv13-bcn-employee-sale.html
+Disallow: /sony-sel2870gm-fe-28-70mm-f2-gm-lens-employee-sale.html
+Disallow: /sony-fe-70-200mm-f-2-8-gm-oss-ii-telephoto-zoom-lens-black-employee-sale.html
+Disallow: /sony-wh-ch510-wireless-on-ear-headphones-black-employee-sale.html
+Disallow: /sony-wireless-on-ear-headphones-black-wh-ch510-b-bcn-1-employee-sale.html
+Disallow: /sony-55-x90l-full-array-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /sony-bravia-65-inch-tv-xr-oled-4k-uhd-smart-google-tv-xr-65a80l-2023-model-employee-sale.html
+Disallow: /sony-bravia-xr-65-inch-4k-ultra-hd-black-smart-full-array-led-google-tv-xr-65x90k-employee-sale.html
+Disallow: /sony-bravia-65-inch-4k-ultra-hd-tv-xr-65x90k-employee-sale.html
+Disallow: /sony-xr65x90k-4k-hdr-television-65inch-2022-model-employee-sale.html
+Disallow: /sony-65-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /sony-75-x90l-full-array-led-4k-hdr-google-tv-2023-xr-75x90l-bcn-employee-sale.html
+Disallow: /sony-75-inch-x90l-series-full-array-led-4k-hdr-google-tv-with-cognitive-processor-xr-xr-75x90l-2023-employee-sale.html
+Disallow: /sony-85-inch-x90l-series-full-array-led-4k-hdr-google-tv-with-cognitive-processor-xr-xr-85x90l-2023-employee-sale.html
+
+
+Disallow: /ar/sony-dvp-sr370-multisystem-dvd-player-employee-sale-html.html
+Disallow: /ar/sony-ht-a9-high-performance-home-theater-system-employee-sale-html.html
+Disallow: /ar/sony-ht-g700-tv-soundbar-with-dolby-atmos-employee-sale-html.html
+Disallow: /ar/sony-75-bravia-9-class-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-77-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-x95g-led-4k-hdr-ultra-hd-smart-android-tv-employee-sale.html
+Disallow: /ar/sony-bravia-kd65x80j-65-inch-led-4k-ultra-hd-high-dynamic-range-hdr-google-tv-black-employee-sale.html
+Disallow: /ar/sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /ar/sony-kd75x8500f-75-inch-4k-ultra-hd-android-smart-led-tv-employee-sale.html
+Disallow: /ar/sony-75-x85l-4k-ultra-hd-high-dynamic-range-hdr-smart-tv-google-tv-kd75x85l-r-employee-sale.html
+Disallow: /ar/sony-ex-series-in-ear-headphones-black-employee-sale-html.html
+Disallow: /ar/sony-mdrxb450ap-extra-bass-smartphone-headset-black-employee-sale-html.html
+Disallow: /ar/sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-employee-sale-html.html
+Disallow: /ar/sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html.html
+Disallow: /ar/sony-ubpx700-4k-ultra-hd-blu-ray-player-employee-sale-html.html
+Disallow: /ar/sony-g700-inzone-buds-black-wfg700n-b-r-employee-sale.html
+Disallow: /ar/sony-bravia-xr-65-class-a80l-oled-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /ar/sony-bravia-xr-65-class-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /ar/sony-77-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr77a80l-r-employee-sale.html
+Disallow: /ar/sony-83-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr83a80l-r-employee-sale.html
+Disallow: /ar/sony-bdps1500-blu-ray-disc-player-employee-sale.html
+Disallow: /ar/sony-dvp-sr370-dvd-player-employee-sale.html
+Disallow: /ar/sony-dvp-sr760-dvd-player-employee-sale.html
+Disallow: /ar/sony-dvp-sr760hp-dvd-player-with-hd-upscaling-employee-sale.html
+Disallow: /ar/sony-ecm-b1m-shotgun-microphone-employee-sale.html
+Disallow: /ar/sony-ecm-cg60-gun-shooting-microphone-employee-sale.html
+Disallow: /ar/sony-ecmxyst1m-stereo-mic-for-multi-interface-shoe-employee-sale.html
+Disallow: /ar/sony-wireless-sports-bluetooth-headset-employee-sale.html
+Disallow: /ar/sony-mdre9-in-ear-headphone-blue-employee-sale.html
+Disallow: /ar/sony-in-ear-wired-headphone-white-mdre9w-employee-sale.html
+Disallow: /ar/sony-ex155-in-ear-headphones-blue-employee-sale.html
+Disallow: /ar/sony-mdrex15lp-in-ear-headphones-without-mic-white-employee-sale.html
+Disallow: /ar/sony-mdrxb450apb-extra-bass-smartphone-headset-black-employee-sale.html
+Disallow: /ar/sony-mdrzx310ap-zx-series-headband-stereo-headset-employee-sale.html
+Disallow: /ar/sony-mhc-m40d-high-power-dvd-hifi-system-employee-sale.html
+Disallow: /ar/sony-mhc-m80d-high-power-audio-system-with-dvd-employee-sale.html
+Disallow: /ar/sony-mhcv13-high-power-audio-system-employee-sale.html
+Disallow: /ar/sony-np-f970-l-series-info-lithium-battery-pack-employee-sale.html
+Disallow: /ar/sony-saz9r-wireless-rear-speakers-for-ht-z9f-employee-sale.html
+Disallow: /ar/sony-sel1670z-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /ar/sony-fe-50mm-f-2-5-g-lens-employee-sale.html
+Disallow: /ar/sony-x-series-portable-wireless-speaker-xp500-employee-sale.html
+Disallow: /ar/sony-ubpx700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /ar/sony-ubp-x700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /ar/sony-wf-1000xm4-wireless-noise-cancelling-headphones-black-employee-sale.html
+Disallow: /ar/sony-wf-1000xm4-wireless-noise-cancelling-headphones-silver-employee-sale.html
+Disallow: /ar/sony-linkbuds-truly-wireless-earbuds-gray-employee-sale.html
+Disallow: /ar/sony-linkbuds-s-noise-canceling-true-wireless-in-ear-headphones-white-employee-sale.html
+Disallow: /ar/sony-wf-sp800n-noise-canceling-true-wireless-in-ear-sport-headphones-black-employee-sale.html
+Disallow: /ar/sony-wf-xb700-truly-wireless-in-ear-headphones-black-employee-sale.html
+Disallow: /ar/sony-whg700-w-inzone-h7-wireless-over-ear-gaming-headset-white-employee-sale.html
+Disallow: /ar/sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-html.html
+Disallow: /ar/sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html-html.html
+Disallow: /ar/sony-a80k-65-inch-tv-xr65a80k-bravia-xr-oled-4k-uhd-smart-google-tv-2022-model-employee-sale-html.html
+Disallow: /ar/sony-77-a95l-qd-oled-4k-hdr-google-tv-employee-sale-html-html.html
+
+
+
+
+Disallow: /ar/sony-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /ar/sony-dvp-sr760-dvd-player-employee-sale.html
+Disallow: /ar/sony-dvp-sr760hp-dvd-player-with-hd-upscaling-employee-sale.html
+Disallow: /ar/sony-mdre9-in-ear-headphone-blue-employee-sale.html
+Disallow: /ar/sony-in-ear-wired-headphone-white-mdre9w-employee-sale.html
+Disallow: /ar/sony-mdrex15lp-in-ear-headphones-without-mic-white-employee-sale.html
+Disallow: /ar/sony-mhc-m40d-high-power-dvd-hifi-system-employee-sale.html
+Disallow: /ar/sony-mhcv13-high-power-audio-system-employee-sale.html
+Disallow: /ar/sony-fe-50mm-f-2-5-g-lens-employee-sale.html
+Disallow: /ar/sony-ubpx700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /ar/sony-wf-1000xm4-wireless-noise-cancelling-headphones-black-employee-sale.html
+Disallow: /ar/sony-wf-1000xm4-wireless-noise-cancelling-headphones-silver-employee-sale.html
+Disallow: /ar/sony-whg700-w-inzone-h7-wireless-over-ear-gaming-headset-white-employee-sale.html
+Disallow: /ar/sony-bdps1500-blu-ray-disc-player-employee-sale.html
+Disallow: /ar/sony-ecm-b1m-shotgun-microphone-employee-sale.html
+Disallow: /ar/sony-ecm-cg60-gun-shooting-microphone-employee-sale.html
+Disallow: /ar/sony-ecmxyst1m-stereo-mic-for-multi-interface-shoe-employee-sale.html
+Disallow: /ar/sony-mdrxb450apb-extra-bass-smartphone-headset-black-employee-sale.html
+Disallow: /ar/sony-mdrzx310ap-zx-series-headband-stereo-headset-employee-sale.html
+Disallow: /ar/sony-sel1670z-vario-tessar-t-e-16-70mm-f-4-za-oss-lens-employee-sale.html
+Disallow: /ar/sony-x-series-portable-wireless-speaker-xp500-employee-sale.html
+Disallow: /ar/sony-linkbuds-s-noise-canceling-true-wireless-in-ear-headphones-white-employee-sale.html
+Disallow: /ar/sony-wf-sp800n-noise-canceling-true-wireless-in-ear-sport-headphones-black-employee-sale.html
+Disallow: /ar/sony-dvp-sr370-dvd-player-employee-sale.html
+Disallow: /ar/sony-wireless-sports-bluetooth-headset-employee-sale.html
+Disallow: /ar/sony-ex155-in-ear-headphones-blue-employee-sale.html
+Disallow: /ar/sony-mhc-m80d-high-power-audio-system-with-dvd-employee-sale.html
+Disallow: /ar/sony-np-f970-l-series-info-lithium-battery-pack-employee-sale.html
+Disallow: /ar/sony-saz9r-wireless-rear-speakers-for-ht-z9f-employee-sale.html
+Disallow: /ar/sony-dvp-sr370-multisystem-dvd-player-employee-sale-html.html
+Disallow: /ar/sony-ht-a9-high-performance-home-theater-system-employee-sale-html.html
+Disallow: /ar/sony-ubp-x700-4k-ultra-hd-blu-ray-player-with-dolby-vision-employee-sale.html
+Disallow: /ar/sony-linkbuds-truly-wireless-earbuds-gray-employee-sale.html
+Disallow: /ar/sony-wf-xb700-truly-wireless-in-ear-headphones-black-employee-sale.html
+Disallow: /ar/sony-ht-g700-tv-soundbar-with-dolby-atmos-employee-sale-html.html
+Disallow: /ar/sony-ex-series-in-ear-headphones-black-employee-sale-html.html
+Disallow: /ar/sony-mdrxb450ap-extra-bass-smartphone-headset-black-employee-sale-html.html
+Disallow: /ar/sony-sasw3-200w-wireless-subwoofer-for-ht-a9-a7000-soundbar-employee-sale-html.html
+Disallow: /ar/sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html.html
+Disallow: /ar/sony-powerful-300w-wireless-subwoofer-for-ht-a9-a7000-employee-sale-html-html.html
+Disallow: /ar/sony-ubpx700-4k-ultra-hd-blu-ray-player-employee-sale-html.html
+Disallow: /ar/sony-g700-inzone-buds-black-wfg700n-b-r-employee-sale.html
+Disallow: /ar/sony-75-bravia-9-class-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-x95g-led-4k-hdr-ultra-hd-smart-android-tv-employee-sale.html
+Disallow: /ar/sony-bravia-kd65x80j-65-inch-led-4k-ultra-hd-high-dynamic-range-hdr-google-tv-black-employee-sale.html
+Disallow: /ar/sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /ar/sony-kd75x8500f-75-inch-4k-ultra-hd-android-smart-led-tv-employee-sale.html
+Disallow: /ar/sony-75-x85l-4k-ultra-hd-high-dynamic-range-hdr-smart-tv-google-tv-kd75x85l-r-employee-sale.html
+Disallow: /ar/sony-bravia-xr-65-class-a80l-oled-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /ar/sony-bravia-xr-65-class-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /ar/sony-77-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr77a80l-r-employee-sale.html
+Disallow: /ar/sony-77-a95l-qd-oled-4k-hdr-google-tv-employee-sale-html-html.html
+Disallow: /ar/sony-83-bravia-xr-class-a80l-oled-4k-hdr-google-tv-xr83a80l-r-employee-sale.html
+Disallow: /ar/sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-employee-sale.html
+Disallow: /ar/sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-1-employee-sale.html
+Disallow: /ar/sony-playstation-5-slim-digital-edition-console-cfi-2016bo1y-sbc-2-employee-sale.html
+Disallow: /ar/sony-dual-sense-wireless-controller-cfi-zct1w-black-ps5-employee-sale.html
+Disallow: /ar/sony-camera-hd-ps5-camera-cfi-zeyi-employee-sale.html
+Disallow: /ar/sony-playstation-media-remote-cfi-zmr1-employee-sale.html
+Disallow: /ar/sony-pulse-explore-wireless-earphone-for-ps5-cfi-zwe1-white-employee-sale.html
+Disallow: /ar/sony-cuh-zct2e-ps4-dual-shock-4-wireless-controller-employee-sale.html
+Disallow: /ar/sony-a7c-ii-compact-full-frame-camera-with-28-60mm-zoom-lens-ilce-7cm2l-employee-sale.html
+Disallow: /ar/sony-dsczv1-digital-vlogging-camera-black-employee-sale.html
+Disallow: /ar/sony-98-bz50l-uhd-4k-led-tv-fw98bz50l-r-employee-sale.html
+Disallow: /ar/sony-360-spatial-sound-mapping-dolby-atmosr-dts-xr-5-1-2ch-soundbar-ht-a5000-employee-sale.html
+Disallow: /ar/sony-bravia-theater-bar-8-495w-11-channel-dolby-atmos-soundbar-ht-a8000-bcn-employee-sale.html
+Disallow: /ar/sony-tv-soundbar-with-dolby-atmos-htg700-c4-bcn-employee-sale.html
+Disallow: /ar/sony-ht-g700-tv-soundbar-with-dolby-atmos-htg700-jr-bcn-employee-sale.html
+Disallow: /ar/sony-2-1ch-soundbar-hts400-bcn-employee-sale.html
+Disallow: /ar/sony-5-1ch-home-cinema-with-wireless-rear-speakers-employee-sale.html
+Disallow: /ar/sony-5-1ch-home-cinema-with-wireless-rear-speakers-hts40r-d-bcn-employee-sale.html
+Disallow: /ar/sony-ht-s500rf-1000w-high-power-real-5-1ch-dolby-digital-soundbar-employee-sale.html
+Disallow: /ar/sony-a7cr-mirrorless-camera-black-employee-sale.html
+Disallow: /ar/sony-alpha-a7-iv-mirrorless-digital-camera-with-28-70mm-lens-kit-black-ilce7m4-bcn-employee-sale.html
+Disallow: /ar/sony-zv-e10-mirrorless-vlog-camera-with-16-50mm-lens-content-creator-kit-black-employee-sale.html
+Disallow: /ar/sony-55-bravia-3-class-led-4k-hdr-google-tv-k-55s30-bcn-employee-sale.html
+Disallow: /ar/sony-55-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-65-bravia-3-class-led-4k-hdr-google-tv-k-65s30-bcn-employee-sale.html
+Disallow: /ar/sony-65-bravia-8-class-oled-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-bravia-3-75-inch-uhd-smart-led-google-tv-k-75s30-black-employee-sale.html
+Disallow: /ar/sony-bravia-3-75-inch-uhd-smart-led-google-tv-k75s31d-black-employee-sale.html
+Disallow: /ar/sony-75-bravia-9-class-led-4k-hdr-google-tv-k-75xr90-bcn-employee-sale.html
+Disallow: /ar/sony-75-bravia-9-class-led-4k-hdr-google-tv-k-75xr90-employee-sale.html
+Disallow: /ar/sony-77-bravia-8-class-oled-4k-hdr-google-tv-k-77xr80-bcn-employee-sale.html
+Disallow: /ar/sony-85-inch-4k-ultra-hd-smart-led-tv-k-85s31d-black-employee-sale.html
+Disallow: /ar/sony-85-inch-bravia-7-series-mini-led-xr-qled-4k-hdr-google-tv-with-cognitive-processor-xr-k85xr70-2024-employee-sale.html
+Disallow: /ar/sony-85-inch-bravia-7-series-mini-led-xr-qled-4k-hdr-google-tv-with-cognitive-processor-k-85xr90-bcn-2024-employee-sale.html
+Disallow: /ar/sony-43-inch-x75k-series-4k-hdr-google-tv-with-4k-processor-x1-kd-43x75k-2022-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-4k-ultra-hd-high-dynamic-range-hdr-smart-google-tv-2022-model-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-4k-ultra-hd-high-dynamic-range-hdr-smart-google-tv-kd-55x75ak-bcn-1-2022-model-employee-sale.html
+Disallow: /ar/sony-kd-55x75ak-4k-hdr-smart-google-television-55inch-2022-model-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-tv-4k-uhd-high-dynamic-range-smart-google-tv-kd-55x75k-employee-sale.html
+Disallow: /ar/sony-bravia-55-inch-tv-4k-uhd-high-dynamic-range-smart-google-tv-kd-55x75k-2022-model-employee-sale.html
+Disallow: /ar/sony-kd65x75ak-4k-hdr-led-tv-65inch-2022-model-employee-sale.html
+Disallow: /ar/sony-kd65x75k-4k-uhd-65-inch-alexa-enabled-android-tv-with-motionflow-xr-black-2022-model-employee-sale.html
+Disallow: /ar/sony-65-inch-bravia-x80j-smart-google-tv-4k-ultra-hd-with-high-dynamic-range-hdr-kd65x80j-bcn-2021-model-employee-sale.html
+Disallow: /ar/sony-kd65x80j-bcn-1-4k-uhd-android-television-65inch-2021-model-employee-sale.html
+Disallow: /ar/sony-bravia-65-inch-tv-4k-uhd-led-smart-google-tv-kd-65x80l-2023-model-employee-sale.html
+Disallow: /ar/sony-kd-65x85l-65-inch-4k-uhd-full-array-led-smart-google-tv-kd-65x85l-bcn-employee-sale.html
+Disallow: /ar/sony-x85l-65-inch-tv-kd-65x85l-4k-uhd-full-array-led-smart-google-tv-employee-sale.html
+Disallow: /ar/sony-kd-65x85l-4k-ultra-hdr-smart-led-television-65inch-2023-model-employee-sale.html
+Disallow: /ar/sony-bravia-75-inch-led-tv-4k-uhd-hdr-smart-google-tv-and-exclusive-features-for-the-playstation-5-kd-75x77l-employee-sale.html
+Disallow: /ar/sony-x80k-series-75-inch-led-smart-google-tv-kd-75x80k-black-employee-sale.html
+Disallow: /ar/sony-kd75x80l-4k-uhd-smart-google-television-75inch-2023-model-employee-sale.html
+Disallow: /ar/sony-kd75x85k-4k-uhd-hdr-google-television-75inch-2022-model-employee-sale.html
+Disallow: /ar/sony-kd-75x85l-full-array-led-4k-uhd-smart-television-75inch-2023-model-employee-sale.html
+Disallow: /ar/sony-kd85x85ak-4k-uhd-hdr-google-television-85inch-2022-model-kd-85x85ak-c4-bcn-employee-sale.html
+Disallow: /ar/sony-bravia-85-inch-tv-4k-ultra-hd-led-smart-google-tv-with-dolby-vision-hdr-and-native-120hz-refresh-rate-kd-85x85k-employee-sale.html
+Disallow: /ar/sony-high-power-audio-system-mhcv13-bcn-employee-sale.html
+Disallow: /ar/sony-sel2870gm-fe-28-70mm-f2-gm-lens-employee-sale.html
+Disallow: /ar/sony-fe-70-200mm-f-2-8-gm-oss-ii-telephoto-zoom-lens-black-employee-sale.html
+Disallow: /ar/sony-wh-ch510-wireless-on-ear-headphones-black-employee-sale.html
+Disallow: /ar/sony-wireless-on-ear-headphones-black-wh-ch510-b-bcn-1-employee-sale.html
+Disallow: /ar/sony-55-x90l-full-array-led-4k-hdr-google-tv-employee-sale.html
+Disallow: /ar/sony-bravia-65-inch-tv-xr-oled-4k-uhd-smart-google-tv-xr-65a80l-2023-model-employee-sale.html
+Disallow: /ar/sony-bravia-xr-65-inch-4k-ultra-hd-black-smart-full-array-led-google-tv-xr-65x90k-employee-sale.html
+Disallow: /ar/sony-bravia-65-inch-4k-ultra-hd-tv-xr-65x90k-employee-sale.html
+Disallow: /ar/sony-xr65x90k-4k-hdr-television-65inch-2022-model-employee-sale.html
+Disallow: /ar/sony-65-x90l-full-array-led-4k-hdr-google-tv-2023-employee-sale.html
+Disallow: /ar/sony-75-x90l-full-array-led-4k-hdr-google-tv-2023-xr-75x90l-bcn-employee-sale.html
+Disallow: /ar/sony-75-inch-x90l-series-full-array-led-4k-hdr-google-tv-with-cognitive-processor-xr-xr-75x90l-2023-employee-sale.html
+Disallow: /ar/sony-85-inch-x90l-series-full-array-led-4k-hdr-google-tv-with-cognitive-processor-xr-xr-85x90l-2023-employee-sale.html
+
+ Disallow: /pre-order-oppo-reno-8-pro-5g-smartphone-10094175.html
+
+ Disallow: /honor-magic-6-pro-5g-smartphone-12gb-512gb-epi-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-5g-smartphone-12gb-moonlight-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-ocean-cyan-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x6b-4g-smartphone-6-256gb-forrest-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x9c-smart-5g-smartphone-12gb-256gb-ocean-cyan-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x8c-4g-smartphone-8gb-256gb-marrs-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-pura-70-pro-12gb-smartphone-white-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-mate-x6-12gb-smartphone-nebula-grey-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-nova-13-4g-smartphone-12gb-256gb-loden-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-fusion-5g-smartphone-hot-pink-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-ultra-5g-smartphone-nordic-wood-1-tb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-ultra-12gb-5g-smartphone-512gb-spring-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-ultra-12gb-5g-smartphone-hot-pink-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-256gb-koala-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-spritz-orange-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-beach-sand-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g85-5g-smartphone-12gb-256gb-olive-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-5g-smartphone-12gb-512gb-jungle-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g75-5g-smartphone-aqua-blue-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nothing-phone-2-5g-smartphone-white-256gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-reno-11-12gb-5g-smartphone-256gb-rock-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a60-4g-smartphone-8gb-256gb-ripple-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-reno-12-pro-12gb-5g-smartphone-512gb-space-brown-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3x-4g-smartphone-nebula-red-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3-4g-smartphone-sparkle-black-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-reno-13f-5g-smartphone12gb-512gb-graphite-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-12gb-256gb-titanium-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a06-4gb-4g-smartphone-64gb-light-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a16-5g-smartphone-4gb-128gb-light-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-5g-smartphone-12gb-128gb-navy-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-lite-5g-smartphone-8gb-256gb-starry-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-5g-smartphone-12gb-moonlight-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-ocean-cyan-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x6b-4g-smartphone-6-256gb-forrest-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x7c-smartphone-forest-green-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x5b-plus-smartphone-4gb-128gb-ocean-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x9c-smart-5g-smartphone-12gb-256gb-ocean-cyan-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x8c-4g-smartphone-8gb-256gb-marrs-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-pro-5g-smartphone-12gb-512gb-pearl-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-ultra-5g-smartphone-nordic-wood-1-tb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g85-dual-sim-5g-12gb-ram-256gb-middle-east-version-viva-magenta-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a35-5g-smartphone-8gb-awesome-navy-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a55-5g-smartphone-8gb-128gb-lilac-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a06-4gb-4g-smartphone-64gb-light-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-12gb-256gb-titanium-grey-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-60-ultra-5g-16gb-512gb-rio-red-red-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a5-pro-5g-smartphone-12gb-256gb-mocha-brown-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-v40-lite-5g-smartphone-titanium-silver-256-gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-skyline-5g-smartphone-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-fusion-5g-smartphone-12gb-256gb-noir-indigo-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-barbie-128mb-pink-4g-feature-phone-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-lite-5g-smartphone-8gb-256gb-starry-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-512gb-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x8c-4g-smartphone-8gb-256gb-marrs-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-400-5g-smartphone-12gb-256gb-midnight-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-400-5g-smartphone-12gb-ram-desert-gold-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-pro-5g-smartphone-12gb-512gb-pearl-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-reno-13f-5g-smartphone-12gb-256gb-graphite-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a5-4g-smartphone-6gb-128gb-mist-white-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a54-5g-smartphone-8gb-128gb-awesome-lime-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-fe-5g-smartphone-gray-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-black-512-gb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-titanium-black-1-tb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-titanium-gray-512-gb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-barbie-128mb-pink-4g-feature-phone-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-aura2-4g-smartphone-4gb-ram-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-magic-v3-5g-smartphone-12gb-reddish-brown-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-ultra-5g-smartphone-nordic-wood-1-tb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-5g-smartphone-12gb-512gb-jungle-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-find-n5-fold-16gb-5g-smartphone-512gb-misty-white-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-y19s-pro-6gb-4g-smartphone-pearl-silver-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g15-4g-smartphone-iguana-green-256-gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3x-4g-smartphone-nebula-red-128-gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-pro-max-smartphone-desert-titanium-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3-pro-8gb-5g-smartphone-256gb-starry-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3x-4g-smartphone-nebula-red-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3-4g-smartphone-sparkle-black-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a15-4gb-4g-smartphone-128gb-blue-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-y28s-8gb-5g-smartphone-mocha-brown-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-12-5g-smartphone-128gb-black-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-black-512-gb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-5g-smartphone-12gb-512gb-jungle-green-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-fusion-5g-smartphone-hot-pink-512-gb-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g85-5g-smartphone-12gb-256gb-olive-green-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-reno-13f-5g-smartphone-12gb-512gb-graphite-grey-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a16-5g-smartphone-light-green-128-gb-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-fusion-5g-smartphone-12gb-256gb-noir-indigo-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-crest-max-5g-smartphone-purple-256-gb-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-pulse-pro-4g-smartphone-purple-256-gb-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-barbie-128mb-pink-4g-feature-phone-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-aura-4g-smartphone-green-128-gb-display-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x7-4gb-4g-smartphone-128gb-ocean-blue-ber-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-pura-70-pro-12gb-smartphone-white-512-gb-ber-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-5g-smartphone-8gb-256gb-marble-grey-ber-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-13-smartphone-5g-black-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-14-5g-smartphone-purple-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-smartphone-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-plus-smartphone-black-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-pro-smartphone-black-titanium-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-pro-max-smartphone-black-titanium-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16e-5g-smartphone-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hmd-aura-4g-smartphone-4gb-128gb-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-90-5g-smartphone-12gb-512gb-diamond-silver-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x9b-12gb-5g-smartphone-sunrise-orange-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-magic-v2-5g-smartphone-purple-glass-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-5g-smartphone-12gb-moonlight-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-512gb-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-ocean-cyan-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x9c-smart-5g-smartphone-12gb-256gb-ocean-cyan-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x7c-5g-smartphone-4gb-256gb-forest-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-p60-pro-4g-smartphone-12gb-512gb-rococo-pearl-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-nova-12s-4g-smartphone-8gb-256gb-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-pura-70-12gb-smartphone-256gb-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-pura-80-pro-4g-smartphone-12gb-glazed-red-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-fusion-5g-smartphone-hot-pink-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-spritz-orange-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g75-5g-smartphone-aqua-blue-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-60-fusion-5g-12gb-slipstream-grey-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-60-pro-5g-12gb-ram-smartphone-512gb-sparkling-grape-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nokia-c12-pro-4g-smartphone-4gb-charcoal-64gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nokia-c22-4gb-4g-smartphone-charcoal-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nothing-phone-2-5g-smartphone-dark-grey-256gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nothing-phone-2-5g-smartphone-white-256gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a60-4g-smartphone-8gb-256gb-ripple-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a5-pro-5g-smartphone-8gb-256gb-mocha-brown-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a05s-4g-smartphone-4gb-128gb-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-plus-5g-smartphone-12gb-256gb-onyx-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-plus-5g-smartphone-cobalt-violet-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-titanium-gray-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-12gb-512gb-titanium-violet-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-z-flip6-5g-smartphone-12gb-256gb-mint-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-a16-4g-4gb-smartphone-128gb-light-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a06-4g-smartphone-black-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-5g-smartphone-12gb-256gb-navy-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-5g-smartphone-silver-shadow-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-titanium-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-12gb-256gb-titanium-whitesilver-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-titanium-gray-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-a26-5g-smartphone-8gb-ram-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-14-5g-smartphone-black-256-gb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-pro-max-smartphone-black-titanium-256-gb-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s25-ultra-5g-smartphone-12gb-256gb-titanium-whitesilver-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-magic-v3-5g-smartphone-12gb-reddish-brown-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-12gb-256gb-titanium-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-s24-ultra-5g-smartphone-black-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-iphone-16-smartphone-ultramarine-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-ultra-12gb-5g-smartphone-512gb-spring-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-ultra-12gb-5g-smartphone-hot-pink-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-60-ultra-5g-16gb-scarab-blue-green-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-50-ultra-5g-16gb-16gb-ram-1tb-gb-rom-snapdragon-8s-gen-3-6-7-144-hz-poled-display-turbopower-125w-android-14-beige-mtl-edge50u-5g-1tb-pch-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-60-8gb-5g-smartphone-256gb-lightest-sky-white-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-edge-60-pro-5g-12gb-ram-smartphone-pantone-shadow-green-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-spritz-orange-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-razr-50-8gb-5g-smartphone-256gb-koala-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-pro-5g-smartphone-12gb-ocean-cyan-512-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-200-5g-smartphone-12gb-moonlight-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /reno-14f-5g-smartphone-12gb-ram-blue-512-gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-v50-lite-5g-smartphone-12gb-256gb-titanium-gold-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-nova-10-se-4g-smartphone-256gb-silver-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /nothing-phone-2-5g-smartphone-white-256gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a5-pro-5g-smartphone-12gb-256gb-mocha-brown-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g85-5g-smartphone-12gb-256gb-olive-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-y39-5g-smartphone-8gb-256gb-royal-purple-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-a16-4g-4gb-smartphone-128gb-light-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g15-4g-smartphone-iguana-green-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /honor-x7c-smartphone-moonlight-white-256-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g35-5g-smartphone-8gb-128gb-midnight-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /motorola-g05-4g-smartphone-4gb-256gb-forest-green-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /oppo-a3x-4g-smartphone-nebula-red-128-gb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /samsung-galaxy-a06-4gb-4g-smartphone-64gb-light-blue-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /vivo-y04-5g-smartphone-4g-ram-jade-green-128-gb-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /dell-alienware-m15-i9-16gb-2tb-ssd-8gb-rtx-2080-graphic-15-gaming-laptop-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-pro-2020-13-i5-16gb-ram-512gb-english-space-gray-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-arabic-space-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-arabic-space-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-english-space-gray-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-english-space-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-256gb-english-silver-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-english-gold-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m1-chip-with-8-core-cpu-and-7-core-gpu-8gb-ram-256gb-english-gold-damage-inc-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-pro-13-m1-chip-with-8-core-cpu-and-8-core-gpu-8gb-ram-256gb-ssd-arabic-keyboard-space-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /huawei-matebook-d16-ryzen-5-4600h-16gb-ram-512gb-ssd-16-1-fhd-ultrabook-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /microsoft-surface-laptop-4-ryzen-5-4680u-8gb-ram-256gb-ssd-13-5-pixelsense-laptop-platinum-fabric-finish-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /acer-aspire-5-core-i7-1165g7-12gb-ram-1tb-ssd-nvidia-geforce-mx350-2gb-graphics-14-fhd-laptop-silver-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-spectre-x360-14-ea0005ne-core-i7-1165g7-16gb-ram-1tb-ssd-13-5-wuxga-converitble-laptop-black-damage-inc-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-pavilion15-dk2049ne-15-6-inch-fhd-intel-core-i5-processor-8gb-ram-512gb-en-ar-kb-gaming-laptop-black-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /dell-g15-core-i7-11800h-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-4gb-graphics-15-6-fhd-gaming-laptop-dark-gray-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /dell-inspiron-2-in-1-core-i7-1165g7-16gb-ram-512gb-ssd-13-3-fhd-convertible-laptop-silver-damage-inc-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /microsoft-surface-pro-8-8pn-00007-8xa-core-i5-1135g7-8-gb-ram-128-gb-ssd-intel-iris-graphics-13-inch-pixelsence-flow-display-platium-with-type-cover-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /dell-g15-5515-2400-gry-amd-ryzen-7-5800h-16-gb-ram-512-gb-ssd-nvidia-geforce-rtx-3060-6-gb-graphics-15-6-inch-fhd-laptop-grey-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m2-chip-with-8-core-cpu-and-8-core-gpu-256gb-ssd-space-gray-english-arabic-keyboard-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m2-chip-with-8-core-cpu-and-8-core-gpu-256gb-ssd-space-gray-english-keyboard-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m2-chip-with-8-core-cpu-and-8-core-gpu-256gb-ssd-midnight-english-keyboard-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-13-m2-chip-with-8-core-cpu-and-8-core-gpu-256gb-ssd-midnight-english-keyboard-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /dell-inspirion-intel-core-i5-1235u-16-gb-ram-512gb-ssd-nvidia-geforce-mx570-2gb-graphics-14-inch-1920-x-1080-laptop-silver-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-pavilion-dv2004ne-core-i5-1235u-8gb-ram-512gb-ssd-nvidia-geforce-mx550-2gb-graphics-14-laptop-silver-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /tulpar-t7-v20-5-1-intel-core-i7-12700h-16gb-ram-1tb-ssd-nvidia-geforce-rtx-3060-6gb-graphics-17-3-gaming-laptop-black-t7v205-fgm-gs7ag0r0082fb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /tulpar-t7-v20-5-1-intel-core-i7-12700h-16gb-ram-1tb-ssd-nvidia-geforce-rtx-3060-6gb-graphics-17-3-gaming-laptop-black-t7v205-fgm-gs7ag0r0082fb-damage-inc-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /tulpar-a5-v19-3-1-intel-core-i7-12700h-16gb-ram-1tb-ssd-nvidia-geforce-rtx-3050-ti-4gb-graphics-15-6-gaming-laptop-black-a5v193-fgm-gm5agfv0061fb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /tulpar-a5-v19-3-1-intel-core-i7-12700h-16gb-ram-1tb-ssd-nvidia-geforce-rtx-3050-ti-4gb-graphics-15-6-gaming-laptop-black-a5v193-fgm-gm5agfv0061fb-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /microsoft-surface-laptop-5-core-i7-11255u-16gb-ram-512gb-ssd-intel-integrated-graphics-13-5-laptop-black-rbg-00039-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /microsoft-surface-laptop-5-core-i7-1255u-16gb-ram-512gb-ssd-intel-integrated-graphics-15-laptop-black-rip-00039-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-sl-core-i7-1255u-16gb-ram-1tb-ssd-intel-iris-graphics-14-fhd-laptop-silver-pavx360-p14-ek0023ne-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /asus-tuf-f15-intel-core-i5-11400h-8gb-ram-512gb-ssd-nvidia-geforce-rtx-2050-4gb-15-6-inch-fhd-1920x1080-144hz-1-zone-rgb-win11-home-black-fx506hf-hn014w-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /asus-tuf-gaming-a15-amd-ryzen-7-7735hs-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4050-6gb-graphics-15-6-laptop-mecha-gray-fa507nu-lp031w-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /acer-aspire-3-core-i5-1235u-8gb-ram-512gb-ssd-15-6-fhd-laptop-silver-a315-59-nx-k6sem-004-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /asus-zenbook-14-amd-ryzen-r7-7730u-16gb-ram-1tb-ssd-14-2-8k-laptop-black-um3402ya-oledr7w-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-core-i5-1235u-8gb-ram-512gb-ssd-intel-iris-x-graphics-14-fhd-laptop-silver-14s-dq5029ne-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-pavilion-ryzen-7-7730u-16gb-ram-512gb-ssd-amd-radeon-graphics-15-6-fhd-laptop-cloud-blue-15-eh3003ne-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /microsoft-surface-pro-9-core-i5-1235u-8gb-ram-256gb-ssd-integrated-graphics-13-laptop-platinum-pen-sold-separately-qez-00008-8xa-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-victus-15fa0092ne-core-i5-12450h-16gb-ram-512gb-ssd-nvidia-geforce-rtx-3050-graphics-15-6-fhd-gaming-laptop-blue-v-15fa0092ne-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-victus-15fa1067ne-core-i7-13700h-16gb-ram-512gb-ssd-nvidia-geforce-rtx-4050-graphics-15-6-fhd-gaming-laptop-mica-silver-v-15fa1067ne-defective-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /lenovo-thinkpad-ore-i7-1255u-8gb-ram-512gb-ssd-integrated-intel-iris-xe-graphics-functions-as-uhd-graphics-15-6-fhd-laptop-black-e15-21e600brgr-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /rog-ally-7-gaming-handheld-amd-z1-extreme-processor-up-to-5-10-ghz-boost-16gb-ram-512gb-ssd-fhd-1920x1080-120hz-windows11-home-white-with-3-months-of-game-pass-ultimate-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-victus-gaming-2023-laptop-intel-core-i7-13700h-16gb-ram-512g-ssd-nvidia-geforce-rtx-4050-6gb-graphics-16-1inch-fhd-windows-11-home-silver-v-16r0005ne-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-15-inch-2023-apple-m2-chip-8gb-ram-512gb-ssd-8-core-cpu-10-core-gpu-macos-ventura-english-keyboard-space-grey-middle-east-version-mqkq3zs-a-repaired-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /apple-macbook-air-15-inch-2023-m2-pro-chip-with-8-core-cpu-256gb-10-core-gpu-starlight-english-keyboard-mqku3zs-a-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /hp-pavilion-13be2008-amdr5-7535-8gb-ram-512gb-ssd-integrated-md-radeona-s-a-graphics-laptop-white-p-13be2008-onl-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /asus-vivobook-go-14-amd-ryzen-r5-7520u-8gb-ram-512gb-ssd-amd-radeon-graphics-14-fhd-windows-11-home-mixed-black-e1404fa-nk185w-open-unit-exclusive-for-jumbo-employees.html 
+ Disallow: /asus-vivobook-go-14-amd-ryzen-r5-7520u-8gb-ram-512gb-ssd-amd-radeon-graphics-14-fhd-windows-11-home-mixed-black-e1404fa-nk185w-defective-unit-exclusive-for-jumbo

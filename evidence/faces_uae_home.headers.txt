@@ -1,0 +1,32 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:40 GMT
+content-type: text/html;charset=UTF-8
+server: cloudflare
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=28,cfOrigin;dur=263
+set-cookie: dwac_812b26456542bde6625a6b0963=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: cqcid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: cquid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dwanonymous_ee9d92e59a891591b32858b80565d238=<redacted>; Max-Age=15552000; Expires=Tue, 08 Jun 2027 05:43:39 GMT; Path=/; Secure; SameSite=None
+set-cookie: sid=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: www_site_locale=<redacted>; Max-Age=31536000; Expires=Fri, 10 Dec 2027 05:43:39 GMT; Domain=faces.ae; Path=/; Secure; SameSite=None
+set-cookie: __cq_dnt=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dw_dnt=<redacted>; Path=/; Secure; SameSite=None
+set-cookie: dwsid=<redacted>; path=/; HttpOnly; Secure; SameSite=None
+x-content-type-options: nosniff
+x-dw-request-base-id: GFgrcSZrGWsBAAB_
+x-frame-options: SAMEORIGIN
+content-security-policy: frame-ancestors 'self'
+x-xss-protection: 0
+cache-control: no-cache, no-store, must-revalidate
+pragma: no-cache
+expires: Thu, 01 Dec 1994 16:00:00 GMT
+vary: accept-encoding
+strict-transport-security: max-age=300; preload
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wRni8WiOxaLid39mlOu9B0%2F9INa3ioB%2BwJ4SHN5Nhkfl8TYBt672EFeYMjgwVL8JLVj8tqVGHUZgzZLgjiCldk0u%2FeT34Et%2B8IziNWBkp1KtzCDevMtxqfV92RMmoQ6hVk%2Fv%2BQIB5Zd1Ce0%3D"}]}
+content-encoding: zstd
+cf-ray: a679eee92996823c-IAD
+alt-svc: h3=":443"; ma=86400
+

@@ -1,0 +1,51 @@
+# https://d4donline.com/en/united-arab-emirates/dubai/offers
+# status=200 final=https://d4donline.com/en/united-arab-emirates/dubai/offers bytes=67252
+# truncated snippet; full body not stored
+<!DOCTYPE html>
+<html lang="EN" dir="ltr">
+
+<head>
+    <meta name="ads-enabled" content="1">
+
+    <link rel="icon" href="/img/icons/medium/icon.png">
+    <meta charset="utf-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="#854cc9">
+    <meta name="theme-color" content="#854cc9"/>
+    <!-- Windows Phone -->
+    <meta name="msapplication-navbutton-color" content="#854cc9">
+    <meta name="apple-mobile-web-app-title" content="D4D">
+    <meta name="apple-itunes-app" content="app-id=1118537235, app-argument=https://d4donline.com/en/united-arab-emirates/dubai/offers">
+    <meta name="google-play-app" content="app-id=com.voixme.d4d">
+    <meta name="csrf-param" content="_csrf-frontend">
+<meta name="csrf-token" content="dbiHsxO2ivBc0SnMJjrY4V6Y9OVGHRLoojxPjdfcGlo43qrnWNftxxiQf5ofZeGmEc2OpgpIJInaRATmupViYg==">
+    <title>UAE - Dubai offers in D4D Online</title>
+    <meta name="author" content="VOIX ME TECHNOLOGIES W.L.L"/>
+    <meta name="title" content="UAE - Dubai offers in D4D Online">
+            <meta name="keywords" content="D4D, Offers, Deals, Shopping, Bahrain, Qatar, Saudi Arabia, Dubai, Kuwait, Oman, Cash,
+              Free, Prize, Price, Stores, sales, special offers, discount, promotions, deals, shopping, coupons, KSA, UAE">
+        <meta name="application-name" content="D4D Online">
+    <meta name="msapplication-tooltip" content="D4D Online - All in one mobile app ">
+    <meta name="propeller" content="37bddeb53a8a6c5fe286c869909f7675">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="apple-touch-icon" href="/fav/apple-touch-icon.png">
+
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+    <link rel="dns-prefetch" href="https://adservice.google.com.bh">
+    <link rel="dns-prefetch" href="https://adservice.google.com">
+    <link rel="dns-prefetch" href="https://www.gstatic.com">
+    <link rel="dns-prefetch" href="https://www.googleadservices.com">
+    <link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">
+    <link rel="dns-prefetch" href="https://www.google.com.bh">
+    <link rel="dns-prefetch" href="https://www.google-analytics.com">
+    <link rel="dns-prefetch" href="https://connect.facebook.net">
+    <link rel="dns-prefetch" href="https://www.google.com">
+    <link rel="stylesheet" href="/css/styles/details.css?v=10.0.1">
+
+    <link href="/css/styles/home.css?v=22.27.7" rel="stylesheet" type="text/css">
+            <script type="application/ld+json">
+            {"@context":"https:\/\/schema.org","@type":"ItemList","numberOfItems":91,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"SaleEvent","name":"Lulu Hypermarket","description":"Lulu Hypermarket Lulu Savers  in Dubai","image":{"@type":"ImageObject","url":"https:\/\/cdn.d4donline.com\/u\/o\/cp\/424184b21e743849b2d818ebcb1fc36c.webp"},"url

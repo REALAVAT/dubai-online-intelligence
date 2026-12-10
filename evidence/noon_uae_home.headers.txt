@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: istio-envoy
+content-type: text/html; charset=utf-8
+x-authproxy: l16
+x-permitted-cross-domain-policies: none
+x-envoy-upstream-service-time: 146
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+x-akamai-transformed: 9 - 0 pmb=mRUM,2
+vary: Accept-Encoding
+content-encoding: br
+cache-control: max-age=30152
+expires: Thu, 10 Dec 2026 14:03:46 GMT
+date: Thu, 10 Dec 2026 05:41:14 GMT
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:41:14 GMT; path=/; domain=noon.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=1
+link: <https://z.nooncdn.com>;rel="preconnect"
+set-cookie: bm_mi=<redacted>; Domain=.noon.com; Path=/; Expires=Thu, 10 Dec 2026 05:41:14 GMT; Max-Age=0; Secure
+set-cookie: bm_s=<redacted>; Domain=.noon.com; Path=/; Expires=Sun, 10 Jan 2027 05:41:14 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.noon.com; Path=/; Expires=Fri, 11 Dec 2026 05:41:14 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881273972_400219990_2667387769_120_29444_1_8_15";dur=1
+

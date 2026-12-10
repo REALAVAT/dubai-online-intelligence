@@ -1,0 +1,26 @@
+HTTP/2 103 
+link: </dc/hero-mobile-412w-1-75x-86a4c9c8.avif>; as=image; fetchpriority=high; imagesizes=(orientation: landscape) 50vw, 100vw; imagesrcset=/dc/hero-mobile-390w-1x-56e0e9f2.avif 390w, /dc/hero-mobile-430w-1x-dd5abd9e.avif 430w, /dc/hero-mobile-390w-1-5x-63c3da5d.avif 585w, /dc/hero-mobile-320w-2x-92cd2948.avif 640w, /dc/hero-mobile-430w-1-5x-a0e0e873.avif 645w, /dc/hero-mobile-360w-2x-1706302f.avif 720w, /dc/hero-mobile-412w-1-75x-86a4c9c8.avif 721w, /dc/hero-mobile-390w-2x-d4b3dbf1.avif 780w, /dc/hero-mobile-430w-2x-5da6bfe7.avif 860w, /dc/hero-mobile-320w-3x-2c92d16d.avif 960w, /dc/hero-mobile-360w-3x-88cca6e3.avif 1080w, /dc/hero-mobile-390w-3x-f9fc2b19.avif 1170w, /dc/hero-mobile-430w-3x-cfdbe8cd.avif 1216w; media=(max-width: 767.98px) and (orientation: portrait), (max-width: 1023.98px) and (orientation: landscape) and (max-height: 520px); rel=preload; type=image/avif
+
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:44:25 GMT
+content-type: text/html; charset=utf-8
+server: cloudflare
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://mc.yandex.ru https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://mc.yandex.ru https://challenges.cloudflare.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
+content-security-policy: frame-ancestors 'self'
+cache-control: public, max-age=0, s-maxage=60, stale-while-revalidate=120
+link: </dc/hero-mobile-412w-1-75x-86a4c9c8.avif>; rel=preload; as=image; fetchpriority=high; type="image/avif"; media="(max-width: 767.98px) and (orientation: portrait), (max-width: 1023.98px) and (orientation: landscape) and (max-height: 520px)"; imagesrcset="/dc/hero-mobile-390w-1x-56e0e9f2.avif 390w, /dc/hero-mobile-430w-1x-dd5abd9e.avif 430w, /dc/hero-mobile-390w-1-5x-63c3da5d.avif 585w, /dc/hero-mobile-320w-2x-92cd2948.avif 640w, /dc/hero-mobile-430w-1-5x-a0e0e873.avif 645w, /dc/hero-mobile-360w-2x-1706302f.avif 720w, /dc/hero-mobile-412w-1-75x-86a4c9c8.avif 721w, /dc/hero-mobile-390w-2x-d4b3dbf1.avif 780w, /dc/hero-mobile-430w-2x-5da6bfe7.avif 860w, /dc/hero-mobile-320w-3x-2c92d16d.avif 960w, /dc/hero-mobile-360w-3x-88cca6e3.avif 1080w, /dc/hero-mobile-390w-3x-f9fc2b19.avif 1170w, /dc/hero-mobile-430w-3x-cfdbe8cd.avif 1216w"; imagesizes="(orientation: landscape) 50vw, 100vw"
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+content-encoding: gzip
+strict-transport-security: max-age=300
+x-frame-options: SAMEORIGIN
+last-modified: Thu, 10 Dec 2026 05:44:25 GMT
+cf-cache-status: HIT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lqhT0%2BB%2B9sJLgwv7MIp6Zpb6N9LI94%2FlWeFuA9k9fCtqgQRkNZE%2BIn3Kx7yKlwpEFB3GNdQDZLLNyWOhNSKzKo%2Fp5EcMTq1Yq5sn8geO0hx7lq7MchPsBd9SlL%2Bw3MJUHDOPmZCb4Q%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a679f0096b4fdffc-IAD
+alt-svc: h3=":443"; ma=86400
+server-timing: earlyhints
+

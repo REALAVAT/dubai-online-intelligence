@@ -1,0 +1,11 @@
+HTTP/2 200 
+etag: "47-6ad493df-180488750;;;"
+last-modified: Sun, 18 Oct 2026 09:39:43 GMT
+content-type: text/plain
+content-length: 71
+accept-ranges: bytes
+date: Thu, 10 Dec 2026 05:44:43 GMT
+server: LiteSpeed
+strict-transport-security: max-age=31536000
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

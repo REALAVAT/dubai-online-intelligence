@@ -1,0 +1,87 @@
+# https://www.faces.ae/robots.txt
+# status=200 final=https://www.faces.ae/robots.txt bytes=691
+# truncated snippet; full body not stored
+User-agent: *
+Disallow: /*&sz=*
+Disallow: /*?locale=*
+Disallow: /*&locale=*
+Disallow: /*?fdid=*
+Disallow: /*&fdid=*
+Disallow: /*?dwcont=*
+Disallow: /*&dwcont=*
+Disallow: /*?cgid=*
+Disallow: /*&cgid=*
+Disallow: /*?cid=*
+Disallow: /*&cid=*
+Disallow: /*?pid=*
+Disallow: /*&pid=*
+Disallow: /*prefv*
+Disallow: /*prefn*
+Disallow: /*pmin=*
+Disallow: /*pmax=*
+Disallow: /*search?q=*
+Disallow: /on/demandware.store/*
+Allow: /on/demandware.store/*/Home-GetFooter
+
+#Controller Requests
+Disallow: */GiftCard-*
+Disallow: */Account-*
+Disallow: */Address-*
+Disallow: */BackInStock-*
+Disallow: */Cart-MiniCart
+Disallow: */Cart-AddProduct
+Disallow: */Cart-RemoveProductLineItem
+Disallow: */Cart-UpdateQuantity
+Disallow: */Cart-SelectShippingMethod
+Disallow: */Cart-MiniCartShow
+Disallow: */Cart-AddCoupon
+Disallow: */Cart-RemoveCouponLineItem
+Disallow: */Cart-AddBonusProducts
+Disallow: */Cart-EditBonusProduct
+Disallow: */Cart-GetProduct
+Disallow: */Cart-EditProductLineItem
+Disallow: */Cart-UpdateNonNestedBonusProducts
+Disallow: */Cart-UpdateCartGift
+Disallow: */Case-SaveCase
+Disallow: */Checkout-*
+Disallow: */CheckoutAddressServices-*
+Disallow: */CheckoutServices-*
+Disallow: */CheckoutShippingServices-*
+Disallow: */ConsentTracking-*
+Disallow: */CSRF-*
+Disallow: */Error-*
+Disallow: */Home-ErrorNotFound
+Disallow: */Invoice-*
+Disallow: */Login-IncludeModal
+Disallow: */Login-Include
+Disallow: */Login-Logout
+Disallow: */Login-OAuthLogin
+Disallow: */Login-OAuthReentry
+Disallow: */Order-*
+Disallow: */Page-*
+Disallow: */PaymentInstruments-*
+Disallow: */Product-*
+Disallow: */RedirectURL-*
+Disallow: */ReportingEvent-*
+Disallow: */Search-ProductsById
+Disallow: */Search-UpdateGrid
+Disallow: */Search-Refinebar
+Disallow: */SearchServices-GetSuggestions
+Disallow: */SmsVerification-*
+Disallow: */SocialAccount-*
+Disallow: */SourceCodeRedirect-*
+Disallow: */Subscribe-Email
+Disallow: */Subscribe-Start
+Disallow: */Subscribe-Save
+Disallow: */Subscribe-Start
+Disallow: */Stores-Find
+Disallow: */Stores-FindStores
+Disallow: */Test-*
+Disallow: */Tile-*
+Disallow: */Wishlist-*
+#END
+
+# TODO: fill sitemap url when done
+
+Sitemap: https://www.faces.ae/en/sitemap_index.xml
+Sitemap: https://www.faces.ae/ar/sitemap_index.xml

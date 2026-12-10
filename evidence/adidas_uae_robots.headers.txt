@@ -1,0 +1,26 @@
+HTTP/2 200 
+content-type: text/plain;charset=UTF-8
+accept-ranges: bytes
+x-dw-request-base-id: 9V4zEZJCFmsBAAB_
+pragma: no-cache
+vary: accept-encoding
+content-encoding: gzip
+cf-cache-status: BYPASS
+cf-ray: a66117b42975d699-IAD
+content-length: 403
+x-serial: 211757
+cache-control: no-cache, no-store, must-revalidate
+date: Thu, 10 Dec 2026 05:44:01 GMT
+set-cookie: geo_ip=<redacted>; path=/
+set-cookie: geo_country=<redacted>; path=/
+set-cookie: onesite_country=<redacted>; path=/
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:44:01 GMT; path=/; domain=adidas.ae; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=5
+x-akamai-trace-id: 0.54dfda17.1796881441.16821ee9
+remaining_edge_ttl: 344305
+set-cookie: ak_bmsc=<redacted>; Domain=.adidas.ae; Path=/; Expires=Thu, 10 Dec 2026 07:44:01 GMT; Max-Age=7200; HttpOnly
+set-cookie: bm_s=<redacted>; Domain=.adidas.ae; Path=/; Expires=Sun, 10 Jan 2027 05:44:01 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.adidas.ae; Path=/; Expires=Fri, 11 Dec 2026 05:44:01 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881441585_400219988_377626345_546_36399_1_20_15";dur=1
+

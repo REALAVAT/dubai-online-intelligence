@@ -1,0 +1,25 @@
+# https://sasta.ae/
+# status=200 final=https://sasta.ae/ bytes=85433
+# truncated snippet; full body not stored
+<!DOCTYPE html><html lang="en-AE"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><!-- Admitad (Mitgo) checks this tag to verify sasta.ae as our ad space, for the Sharaf DG programme --><meta name="mitgo-verification" content="9aebf414-df82-46fe-a6ef-d0464dde3e14"><!-- page-specific early hints (the home page preloads its hero photo); before the stylesheet, so they run at once --><!-- Manrope's Latin file (25 KB, every page's text): fetched alongside the stylesheet instead of after it, so on a phone
+       it is usually in before the first paint. Found only through the stylesheet, it arrived ~2s in on slow 4G and the
+       swap re-wrapped chip rows and headings (layout shift 0.12 on /smartphones/, 0.23 on /refurbished-iphones/) --><link rel="preload" href="/_astro/manrope-latin-wght-normal.DHIcAJRg.woff2" as="font" type="font/woff2" crossorigin><!-- ? notes (a button with aria-describedby inside a .group whose note opens on hover or focus): Safari on iPhone doesn't
+       focus a tapped button and phones have no hover, so a tap never opened them. A tap now focuses the button, a second tap
+       closes the note, and a tap anywhere outside the note closes it; a link inside the note still works. --><script>
+    var tipOpen = false, tip = function (t) { return t && t.closest && t.closest('button[aria-describedby]'); };
+    addEventListener('pointerdown', function (e) { var b = tip(e.target); tipOpen = !!b && b === document.activeElement; }, true);
+    addEventListener('click', function (e) {
+      var b = tip(e.target);
+      if (b) { if (tipOpen) b.blur(); else b.focus(); return; }
+      var a = tip(document.activeElement), g = a && a.closest('.group');
+      if (a && !(g && g.contains(e.target))) a.blur();
+    });
+  </script><!-- affiliate links: the HTML carries the plain store page as href and the tracked link in data-aff (outHref() in
+       src/lib/affiliate.ts, and the build's rewrite in astro.config.mjs), so crawlers never fetch the trackers; a person pressing
+       the link (mouse, touch, keyboard or right-click) gets the tracked link swapped in first, before the browser follows it --><script>
+    (function () { function swap(e) { var a = e.target && e.target.closest && e.target.closest('a[data-aff]'); if (a && a.getAttribute('href') !== a.dataset.aff) a.setAttribute('href', a.dataset.aff); }
+      ['pointerdown', 'mousedown', 'touchstart', 'keydown', 'contextmenu', 'click', 'auxclick'].forEach(function (t) { addEventListener(t, swap, { capture: true, passive: true }); }); })();
+  </script><!-- Google tag (gtag.js) and AdSense: production builds only, so local dev visits stay out of Analytics and ads --><script async src="https://www.googletagmanager.com/gtag/js?id=G-5B6Y8GGH53"></script><script>window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-5B6Y8GGH53', {"content_group":"home"});</script><scr

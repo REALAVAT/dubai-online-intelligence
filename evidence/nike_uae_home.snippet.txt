@@ -1,0 +1,164 @@
+# https://www.nike.ae/en/
+# status=200 final=https://www.nike.ae/en/home/ bytes=48620
+# truncated snippet; full body not stored
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en"
+dir="ltr"
+data-locale="en_UG"
+data-locale-lang="EN"
+data-country="UG"
+class="js-html"
+>
+<head>
+<meta charset=UTF-8 />
+
+<meta http-equiv="x-ua-compatible" content="ie=edge" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+
+
+
+
+
+
+<meta property="al:ios:url" content="https://www.nike.ae/" />
+<meta property="al:ios:app_store_id" content="6444790147" />
+<meta property="al:ios:app_name" content="Nike: Shoes, apparel, fashion" />
+<meta name="apple-itunes-app" content="app-id=6444790147, app-argument="/>
+<meta property="al:android:url" content="https://www.nike.ae/" />
+<meta property="al:android:package" content="com.nikeme.android" />
+<meta property="al:android:app_name" content="Nike: Shoes, apparel, fashion" />
+<meta name="google-play-app" content="app-id=com.nikeme.android" />
+<meta property="al:web:should_fallback" content="true" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <title>Nike UAE Official Online Store - Shop Shoes, Clothing, Bags & More</title>
+   <meta name="description" content="Shop on Nike's official UAE Online Store for the latest Nike sports shoes, sneakers, clothing, bags, and more. Get free delivery, exclusive deals and the newest collections. Shop your athleisure collection today!"/>
+
+
+<meta name="keywords" content="nike shoes, nike bags, nike, nike clothing, nike shirts, nike tops, sneaker, shoe, bags, nike uae, nike uae"/>
+<meta name="title" content="Nike UAE Official Online Store - Shop Shoes, Clothing, Bags & More"/>
+
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="en_AE"/>
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.nike.ae/en/home/"/>
+<meta property="og:title" content="Nike UAE Official Online Store - Shop Shoes, Clothing, Bags &amp; More"/>
+<meta property="og:description" content="Shop on Nike's official UAE Online Store for the latest Nike sports shoes, sneakers, clothing, bags, and more. Get free delivery, exclusive deals and the newest collections. Shop your athleisure collection today!"/>
+<meta property="og:site_name" content="Nike"/>
+
+
+<meta property="og:video" content=" " />
+<meta property="og:video:secure_url" content=" " />
+
+<meta property="og:video:width" content="400" />
+<meta property="og:video:height" content="300" />
+
+<meta property="og:image:height" content="600" />
+<meta property="og:image:width" content="1200" />
+<meta property="fb:app_id" content="215958821354416"/>
+
+
+<meta property="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@Nike"/>
+<meta name="twitter:creator" content="@Nike"/>
+<meta property="twitter:url" content="https://www.nike.ae/en/home/" />
+<meta property="twitter:title" content="Nike UAE Official Online Store - Shop Shoes, Clothing, Bags &amp; More">
+<meta property="twitter:description" content="Shop on Nike's official UAE Online Store for the latest Nike sports shoes, sneak

@@ -1,0 +1,40 @@
+HTTP/2 301 
+server: AkamaiGHost
+content-length: 0
+location: https://www.carrefouruae.com/mafuae/en
+date: Thu, 10 Dec 2026 05:41:26 GMT
+set-cookie: cart_api=<redacted>; expires=Mon, 31-Dec-2038 23:59:59 GMT; path=/
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:41:26 GMT; path=/; domain=carrefouruae.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=1
+alt-svc: h3=":443"; ma=93600
+link: <https://cdn.mafrservices.com/mafrp-web/_next/static/media/01f0c602c274ea55-s.p.woff2>;rel="preload";as="font";type="font/woff2";crossorigin,<https://cdn.mafrservices.com/mafrp-web/_next/static/media/904be59b21bd51cb-s.p.woff2>;rel="preload";as="font";type="font/woff2";crossorigin
+link: <https://cdn.mafrservices.com>;rel="preconnect",<https://cdn-prod.eu.securiti.ai>;rel="preconnect"
+strict-transport-security: max-age=86400
+set-cookie: _abck=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Fri, 10 Dec 2027 05:41:26 GMT; Max-Age=31536000; Secure
+set-cookie: bm_s=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Sun, 10 Jan 2027 05:41:26 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Fri, 11 Dec 2026 05:41:26 GMT; Max-Age=86400; Secure
+set-cookie: bm_sz=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Thu, 10 Dec 2026 09:41:26 GMT; Max-Age=14400
+server-timing: ak_p; desc="1796881286057_400321289_1498491170_27_87050_1_13_15";dur=1
+
+HTTP/2 403 
+server: AkamaiGHost
+mime-version: 1.0
+content-type: text/html
+content-length: 385
+cache-control: max-age=0
+expires: Thu, 10 Dec 2026 05:41:26 GMT
+date: Thu, 10 Dec 2026 05:41:26 GMT
+set-cookie: cart_api=<redacted>; expires=Mon, 31-Dec-2038 23:59:59 GMT; path=/
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:41:26 GMT; path=/; domain=carrefouruae.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=1
+alt-svc: h3=":443"; ma=93600
+link: <https://cdn.mafrservices.com/mafrp-web/_next/static/media/01f0c602c274ea55-s.p.woff2>;rel="preload";as="font";type="font/woff2";crossorigin,<https://cdn.mafrservices.com/mafrp-web/_next/static/media/904be59b21bd51cb-s.p.woff2>;rel="preload";as="font";type="font/woff2";crossorigin
+link: <https://cdnprod.mafretailproxy.com>;rel="preconnect",<https://mafretailblobstorage.blob.core.windows.net>;rel="preconnect"
+link: <https://cdn.mafrservices.com>;rel="preconnect",<https://cdn-prod.eu.securiti.ai>;rel="preconnect"
+strict-transport-security: max-age=86400
+set-cookie: bm_s=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Sun, 10 Jan 2027 05:41:26 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Fri, 11 Dec 2026 05:41:26 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881286213_400321289_1498491350_123_129539_2_0_15";dur=1
+

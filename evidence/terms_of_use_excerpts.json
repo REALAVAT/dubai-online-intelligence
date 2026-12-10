@@ -1,0 +1,53 @@
+{
+ "jumbo": {
+  "url": "https://www.jumbo.ae/terms-and-conditions",
+  "len": 57994,
+  "hits": [
+   "1. Enter the relevant coupon code at checkout. The discount will be applied automatically based on the code used.",
+   "- Commercial or professional use may require additional approvals and permits from the competent authority which the Customer should procure and comply. ",
+   "2.1.8 Merchant: means any commercial entity that provides Tamara Services to its customers pursuant to an agreement between it and Tamara, or between Tamara and the Merchant Platform, as updated from time to time.",
+   "7.1. You acknowledge that all Intellectual Property Rights on the Website and/or Mobile App (as applicable) shall automatically belong to Tamara, its licensors, or third-party Merchants to the fullest extent permitted by law.",
+   "7.3. You are prohibited from using any trademark or any Intellectual Property Rights belonging to Tamara from any part of the Tamara Services and are prohibited from reproducing or modifying the Tamara Services or conducting any process of preparing, publishing, executing, sending, displaying, broadcasting or other means of exploiting the Tamara Services unless Tamara permits or expressly authorizes it in writing. In addition, you may not, and you agree not to o"
+  ]
+ },
+ "virgin": {
+  "url": "https://www.virginmegastore.ae/en/terms-of-use",
+  "err": "ToolError: Error fetching URL https://www.virginmegastore.ae/en/terms-of-use: Error fetching URL, status code: 404 Not F"
+ },
+ "sharaf": {
+  "url": "https://uae.sharafdg.com/terms-and-conditions/",
+  "len": 51817,
+  "hits": [
+   "11. Auto cancellation: If delivery is not accepted within 30 calendar days from the date of purchase, the order will be automatically cancelled. The refund will be issued as a Sharaf DG gift card, redeemable for future purchases.",
+   "ur delivery method, the customer will receive an SMS/IVR call to confirm the delivery. The order will be on hold for the next 6 hours until the customer confirms the order. Thereafter the system will automatically cancel the non-confirmed orders and send the communication to the customer.",
+   "Insurance You should always insure international shipments if the carrier does not provide automatic coverage. Check with the carrier for insurance regulations for each country, they may vary.",
+   "nterests in all copyrights and other intellectual properties in the Comments. Thus, SharafDG.com owns exclusively all such rights, titles and interests and shall not be limited in any way in its use, commercial or otherwise, of any Comments. SharafDG.com will be entitled to use, reproduce, disclose, modify, adapt, create derivative works from, publish, display and distribute any Comments you submit for any purpose whatsoever, without restriction and without compensating you in any way. SharafDG.",
+   "ght, in this website are owned by or licensed to SharafDG.com. Any use of this website or its contents, including copying or storing it or them in whole or part, other than for your own personal, non-commercial use is prohibited without the permission of SharafDG.com. You may not modify, distribute or re-post anything on this website for any purpose. The SharafDG.com names and logos and all related product and service names, design marks and slogans are the trademarks or service marks of Sharaf "
+  ]
+ },
+ "greedy": {
+  "url": "https://greedy.ae/terms",
+  "len": 2720,
+  "hits": [
+   "Account sign-in is via Google. You are responsible for activity under your account. We may suspend accounts used for scraping, abuse, fraud or any unlawful purpose.",
+   "You may not scrape, bulk-download or resell our data; interfere with the service’s operation; or use it in violation of UAE law. Personal, non-commercial use is what the service is for."
+  ]
+ },
+ "namshi": {
+  "url": "https://www.namshi.com/uae-en/terms-of-use/",
+  "err": "ToolError: Error fetching URL https://www.namshi.com/uae-en/terms-of-use/: WebFetch couldn't read www.namshi.com: the si"
+ },
+ "amazon_ae": {
+  "url": "https://www.amazon.ae/gp/help/customer/display.html?nodeId=201909000",
+  "hits": [
+   "You may not extract and/or re-utilize parts of the content of any Amazon Service without our express written consent. In particular, you may not utilize any data mining, robots, or similar data gathering and extraction tools to extract (whether once or many times) for re-utilization any substantial parts of the content...",
+   "This license does not include any resale or commercial use of any Amazon Service or its contents; any collection and use of any product listings, descriptions, or prices; ... or any use of data mining, robots, or similar data gathering and extraction tools."
+  ]
+ },
+ "noon_ae": {
+  "url": "https://www.noon.com/uae-en/terms-of-use/",
+  "hits": [
+   "No explicit robot/scraper/data-mining clause found in the fetched text (keyword scan). Relevant: '18. harvest or otherwise collect information about users without their consent' and '10. miscellaneous activities conducted with the sole intention to cause loss to business/revenue to noon'."
+  ]
+ }
+}

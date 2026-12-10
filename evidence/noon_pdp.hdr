@@ -1,0 +1,29 @@
+HTTP/2 200 
+server: istio-envoy
+content-type: text/html; charset=utf-8
+x-authproxy: l16
+x-permitted-cross-domain-policies: none
+x-envoy-upstream-service-time: 502
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+x-akamai-transformed: 9 - 0 pmb=mRUM,2
+vary: Accept-Encoding
+content-encoding: br
+cache-control: max-age=43200
+expires: Thu, 10 Dec 2026 17:47:25 GMT
+date: Thu, 10 Dec 2026 05:47:25 GMT
+set-cookie: nguestv2=<redacted>; Path=/; Expires=Fri, 10 Dec 2027 05:47:24 GMT
+server-timing: cdn-cache; desc=MISS
+server-timing: edge; dur=9041
+server-timing: origin; dur=603
+set-cookie: bm_mi=<redacted>; Domain=.noon.com; Path=/; Expires=Thu, 10 Dec 2026 05:47:25 GMT; Max-Age=0; Secure
+set-cookie: bm_s=<redacted>; Domain=.noon.com; Path=/; Expires=Sun, 10 Jan 2027 05:47:25 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.noon.com; Path=/; Expires=Fri, 11 Dec 2026 05:47:25 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881635474_400219979_238349775_964378_30330_1_9_15";dur=1
+

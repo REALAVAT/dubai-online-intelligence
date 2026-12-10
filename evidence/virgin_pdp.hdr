@@ -1,0 +1,25 @@
+HTTP/2 200 
+server: *
+x-frame-options: SAMEORIGIN
+content-security-policy: frame-ancestors 'self' capacitor://app.virginmegastore.ae  https://app.virginmegastore.ae
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+x-xss-protection: 0
+x-content-type-options: nosniff
+content-type: text/html;charset=UTF-8
+content-language: en
+x-sap-pad: 470439135
+x-akamai-transformed: 9 - 0 pmb=mRUM,2
+content-encoding: gzip
+date: Thu, 10 Dec 2026 05:47:35 GMT
+vary: Accept-Encoding
+set-cookie: JSESSIONID=<redacted>; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: JSESSIONID=<redacted>; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: ROUTE=<redacted>; Path=/; Secure; HttpOnly; SameSite=None
+server-timing: cdn-cache; desc=MISS
+server-timing: edge; dur=319
+server-timing: origin; dur=243
+strict-transport-security: max-age=15768000
+server-timing: ak_p; desc="1796881654924_400425161_1954761272_56247_14621_1_8_15";dur=1
+

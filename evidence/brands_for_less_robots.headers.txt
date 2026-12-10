@@ -1,0 +1,27 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:20 GMT
+content-type: text/plain; charset=UTF-8
+cf-ray: a679ee729c801c75-IAD
+cf-cache-status: HIT
+age: 1105164
+cache-control: public, max-age=2592000
+etag: W/"f61-1a1cf1b0d38"
+expires: Sat, 09 Jan 2027 05:43:20 GMT
+last-modified: Thu, 12 Nov 2026 09:33:39 GMT
+server: cloudflare
+strict-transport-security: max-age=86400
+vary: accept-encoding
+cross-origin-opener-policy: same-origin-allow-popups
+origin-agent-cluster: ?1
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-dns-prefetch-control: off
+x-download-options: noopen
+x-frame-options: DENY
+x-permitted-cross-domain-policies: none
+x-xss-protection: 0
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=brandsforless.com; Expires=Thu, 10 Dec 2026 06:13:20 GMT
+server-timing: cfCacheStatus;desc="HIT"
+server-timing: cfEdge;dur=10,cfOrigin;dur=0,cfWorker;dur=8
+content-encoding: br
+

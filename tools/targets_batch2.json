@@ -1,0 +1,202 @@
+[
+ {
+  "name": "Amazon UAE",
+  "tag": "robots",
+  "url": "https://www.amazon.ae/robots.txt"
+ },
+ {
+  "name": "Noon UAE",
+  "tag": "robots",
+  "url": "https://www.noon.com/robots.txt"
+ },
+ {
+  "name": "Carrefour UAE",
+  "tag": "robots",
+  "url": "https://www.carrefouruae.com/robots.txt"
+ },
+ {
+  "name": "Sharaf DG",
+  "tag": "robots",
+  "url": "https://uae.sharafdg.com/robots.txt"
+ },
+ {
+  "name": "Jumbo",
+  "tag": "robots",
+  "url": "https://www.jumbo.ae/robots.txt"
+ },
+ {
+  "name": "Emax",
+  "tag": "robots",
+  "url": "https://uae.emaxme.com/robots.txt"
+ },
+ {
+  "name": "Lulu Hypermarket",
+  "tag": "robots",
+  "url": "https://gcc.luluhypermarket.com/robots.txt"
+ },
+ {
+  "name": "Virgin Megastore",
+  "tag": "robots",
+  "url": "https://www.virginmegastore.ae/robots.txt"
+ },
+ {
+  "name": "Namshi",
+  "tag": "robots",
+  "url": "https://www.namshi.com/robots.txt"
+ },
+ {
+  "name": "Namshi",
+  "tag": "home",
+  "url": "https://www.namshi.com/uae-en/"
+ },
+ {
+  "name": "Centrepoint",
+  "tag": "robots",
+  "url": "https://www.centrepointstores.com/robots.txt"
+ },
+ {
+  "name": "Centrepoint",
+  "tag": "home",
+  "url": "https://www.centrepointstores.com/ae/en"
+ },
+ {
+  "name": "Brands For Less",
+  "tag": "robots",
+  "url": "https://www.brandsforless.com/robots.txt"
+ },
+ {
+  "name": "Brands For Less",
+  "tag": "home",
+  "url": "https://www.brandsforless.com/en-ae/"
+ },
+ {
+  "name": "Sephora UAE",
+  "tag": "robots",
+  "url": "https://www.sephora.ae/robots.txt"
+ },
+ {
+  "name": "Sephora UAE",
+  "tag": "home",
+  "url": "https://www.sephora.ae/en/"
+ },
+ {
+  "name": "Faces UAE",
+  "tag": "robots",
+  "url": "https://www.faces.ae/robots.txt"
+ },
+ {
+  "name": "Faces UAE",
+  "tag": "home",
+  "url": "https://www.faces.ae/en/"
+ },
+ {
+  "name": "Boots UAE",
+  "tag": "robots",
+  "url": "https://www.boots.ae/robots.txt"
+ },
+ {
+  "name": "Boots UAE",
+  "tag": "home",
+  "url": "https://www.boots.ae/"
+ },
+ {
+  "name": "Nike UAE",
+  "tag": "robots",
+  "url": "https://www.nike.ae/robots.txt"
+ },
+ {
+  "name": "Nike UAE",
+  "tag": "home",
+  "url": "https://www.nike.ae/en/"
+ },
+ {
+  "name": "Adidas UAE",
+  "tag": "robots",
+  "url": "https://www.adidas.ae/robots.txt"
+ },
+ {
+  "name": "Adidas UAE",
+  "tag": "home",
+  "url": "https://www.adidas.ae/en"
+ },
+ {
+  "name": "DealOasis",
+  "tag": "robots",
+  "url": "https://dealoasis.me/robots.txt"
+ },
+ {
+  "name": "DealOasis",
+  "tag": "home",
+  "url": "https://dealoasis.me/"
+ },
+ {
+  "name": "DealHabibi",
+  "tag": "robots",
+  "url": "https://dealhabibi.com/robots.txt"
+ },
+ {
+  "name": "DealHabibi",
+  "tag": "home",
+  "url": "https://dealhabibi.com/"
+ },
+ {
+  "name": "Greedy.ae",
+  "tag": "robots",
+  "url": "https://greedy.ae/robots.txt"
+ },
+ {
+  "name": "Greedy.ae",
+  "tag": "home",
+  "url": "https://greedy.ae/"
+ },
+ {
+  "name": "Sasta.ae",
+  "tag": "robots",
+  "url": "https://sasta.ae/robots.txt"
+ },
+ {
+  "name": "Sasta.ae",
+  "tag": "home",
+  "url": "https://sasta.ae/"
+ },
+ {
+  "name": "PriceGate",
+  "tag": "robots",
+  "url": "https://pricegate.ae/robots.txt"
+ },
+ {
+  "name": "PriceGate",
+  "tag": "home",
+  "url": "https://pricegate.ae/"
+ },
+ {
+  "name": "D4D Online",
+  "tag": "robots",
+  "url": "https://d4donline.com/robots.txt"
+ },
+ {
+  "name": "D4D Online",
+  "tag": "home",
+  "url": "https://d4donline.com/en/united-arab-emirates/dubai/offers"
+ },
+ {
+  "name": "ClicFlyer",
+  "tag": "robots",
+  "url": "https://www.clicflyer.com/robots.txt"
+ },
+ {
+  "name": "ClicFlyer",
+  "tag": "home",
+  "url": "https://www.clicflyer.com/"
+ },
+ {
+  "name": "DubaiPoints",
+  "tag": "robots",
+  "url": "https://dubaipoints.ae/robots.txt"
+ },
+ {
+  "name": "DubaiPoints",
+  "tag": "deals",
+  "url": "https://dubaipoints.ae/deals/"
+ }
+]

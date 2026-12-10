@@ -1,0 +1,7 @@
+# https://sasta.ae/robots.txt
+# status=200 final=https://sasta.ae/robots.txt bytes=68
+# truncated snippet; full body not stored
+User-agent: *
+Allow: /
+
+Sitemap: https://sasta.ae/sitemap-index.xml

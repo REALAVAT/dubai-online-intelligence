@@ -1,0 +1,20 @@
+HTTP/2 200 
+content-type: text/plain
+content-length: 6711
+date: Thu, 10 Dec 2026 05:42:47 GMT
+edge-cache-control: no-store,no-cache,stale-if-error=0,stale-while-revalidate=0
+server: Server
+accept-ranges: bytes
+last-modified: Fri, 15 May 2026 07:58:43 GMT
+etag: "54740dc5a2184abb31a6c51921d520b1"
+x-amz-server-side-encryption: AES256
+vary: User-Agent,Accept-Encoding
+x-amz-rid: G84K0FDP3W545QQ8G1YK
+strict-transport-security: max-age=47474747; includeSubDomains; preload
+x-frame-options: SAMEORIGIN
+x-cache: Miss from cloudfront
+via: 1.1 c76d9e92339a1245c68a714d0875a1b4.cloudfront.net (CloudFront)
+x-amz-cf-pop: DXB52-P3
+alt-svc: h3=":443"; ma=86400
+x-amz-cf-id: ZHs_vM8S0Ab2yKTF5HbCV9kt-XaLvTDERiu766I4h8RHSlaXQlq-WQ==
+

@@ -1,0 +1,21 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:44:23 GMT
+content-type: text/plain; charset=utf-8
+server: cloudflare
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://mc.yandex.ru https://challenges.cloudflare.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://mc.yandex.ru https://challenges.cloudflare.com https://cloudflareinsights.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests
+content-security-policy: frame-ancestors 'self'
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding
+cache-control: public, max-age=300, s-maxage=300
+cdn-cache-control: max-age=300
+content-encoding: gzip
+strict-transport-security: max-age=300
+x-frame-options: SAMEORIGIN
+cf-cache-status: DYNAMIC
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LHTaTsiOmQoki55sdKDfKW0yyzv%2FUEJpblHAWy2daA%2Bv3W0bJjhG1AkIDkiZY9WxHglP1J7cl%2BR3EhpBPJPxaO6hntgnmApuy3k%2BIVJVQM38CdqOR%2B8MZoNB4WrFiVMDtVQDzDqr%2Fg%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a679eff7aec70c9f-IAD
+alt-svc: h3=":443"; ma=86400
+

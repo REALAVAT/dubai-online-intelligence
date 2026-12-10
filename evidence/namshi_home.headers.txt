@@ -1,0 +1,27 @@
+HTTP/2 200 
+server: istio-envoy
+content-type: text/html; charset=utf-8
+link: <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/093f2bf7a0e705fb-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/2e864e79df4be2b3-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/402a78f0bb8ec6ff-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/53208f690186e4ac-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/6c25f6e897d845a3-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/a3bd7d11820e057d-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/a7bcbdb85b3774a3-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/c41b1366bbbb3736-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/d2bd8e7e9ebad9d5-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/da0e36b98062874a-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/e04ca03209fd31da-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/efdaa1de4700f636-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/f3bc5aab7a3d1589-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://nm.nooncdn.com/s/app/perm/nm-namshi-frontend/169c5fd0528a1a2816dd7c3bda64d332dd644363/bigalog/_next/_static/_next/static/media/f4e74c3d505de8fc-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", <https://f.nooncdn.com/s/app/com/namshi/icons-v3/chevronLeftSmall.svg>; rel=preload; as="image", <https://f.nooncdn.com/s/app/com/namshi/icons-v3/chevronRightSmall.svg>; rel=preload; as="image", <https://f.nooncdn.com/s/app/com/namshi/images/flag-uae.svg>; rel=preload; as="image", <https://f.nooncdn.com/s/app/com/namshi/icons-v3/arrow-head-down.svg>; rel=preload; as="image", <https://f.nooncdn.com/s/app/com/namshi/icons-v3/translate.svg>; rel=preload; as="image", <https://f.nooncdn.com/s/app/com/namshi/icons-v3/hamburger.svg>; rel=preload; as="image"
+x-authproxy: l16
+x-pathname: /uae-en
+x-permitted-cross-domain-policies: none
+x-envoy-upstream-service-time: 32
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 1; mode=block
+x-akamai-transformed: 9 - 0 pmb=mRUM,2
+vary: Accept-Encoding
+content-encoding: br
+cache-control: private, no-cache, no-store, must-revalidate
+expires: Thu, 10 Dec 2026 05:43:12 GMT
+date: Thu, 10 Dec 2026 05:43:12 GMT
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:43:12 GMT; path=/; domain=namshi.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=28
+server-timing: origin; dur=0
+link: <https://nm.nooncdn.com>;rel="preconnect"
+set-cookie: ak_bmsc=<redacted>; Domain=.namshi.com; Path=/; Expires=Thu, 10 Dec 2026 07:43:12 GMT; Max-Age=7200; HttpOnly
+set-cookie: bm_mi=<redacted>; Domain=.namshi.com; Path=/; Expires=Thu, 10 Dec 2026 05:43:12 GMT; Max-Age=0; Secure
+server-timing: ak_p; desc="1796881392587_400219989_3846188098_2885_21194_1_8_15";dur=1
+

@@ -1,0 +1,56 @@
+# https://www.virginmegastore.ae/en
+# status=200 final=https://www.virginmegastore.ae/en bytes=153137
+# truncated snippet; full body not stored
+
+
+
+
+<!DOCTYPE html>
+<!--[if IE 8 ]> <html class="lt-ie9 ie8" lang="en" dir="ltr"> <![endif]-->
+<!--[if IE 9 ]> <html class="lt-ie10 ie9" lang="en" dir="ltr"> <![endif]-->
+<!--[if (gte IE 10)|!(IE)]><!--> <html lang="en" dir="ltr"> <!--<![endif]--><head>
+	<title>
+		Virgin Megastore | Shop Online for Tech, Toys, Home Decor &amp; More</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, minimum-scale=1, maximum-scale=1">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-config" content="/_ui/responsive/theme-virgin/images/icons/browserconfig.xml">
+	<meta name="theme-color" content="#ffffff">
+	<meta name="apple-mobile-web-app-title" content="Virgin Megastore">
+	<meta name="application-name" content="Virgin Megastore">
+
+	
+
+
+
+
+
+    <script type="text/javascript">
+        window.addEventListener('beforeinstallprompt', (e) => e.preventDefault(), { once: true });
+    </script>
+
+
+
+
+
+
+<script type="text/javascript">
+    window.parent.postMessage({
+        event_id: "loginStatus",
+        loggedInStatus: 'false',
+    }, "*");
+</script>
+<meta name="msvalidate.01" content="D1EAD7D5C2ED626960668C0EAD15CB6A"/>
+
+	<meta name="keywords">
+<meta name="description" content="Shop online for electronics, music, toys, fashion, home decor &amp; more from top brands. ✓Free delivery on orders above AED 200. ✓Click &amp; collect. ✓Earn Loyalty Points ">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.virginmegastore.ae/en"/>
+	<link rel = "alternate" href = "https://www.virginmegastore.qa/ar" hreflang = "ar-QA"><link rel = "alternate" href = "https://www.virginmegastore.ae/en" hreflang = "en-AE"><link rel = "alternate" href = "https://www.virginmegastore.qa/en" hreflang = "en-QA"><link rel = "alternate" href = "https://www.virginmegastore.bh/en" hreflang = "en-BH"><link rel = "alternate" href = "https://www.virginmegastore.om/en" hreflang = "en-OM"><link rel = "alternate" href = "https://www.virginmegastore.bh/ar" hreflang = "ar-BH"><link rel = "alternate" href = "https://www.virginmegastore.om/ar" hreflang = "ar-OM"><link rel="apple-touch-icon" sizes="180x180" href="https://www.virginmegastore.ae/_ui/responsive/theme-virgin/images/icons/apple-touch-icon.png">
+<link rel="shortcut icon" sizes="48x48" href="https://www.virginmegastore.ae/_ui/responsive/theme-virgin/images/icons/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="https://www.virginmegastore.ae/_ui/responsive/theme-virgin/images/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://www.virginmegastore.ae/_ui/responsive/theme-virgin/images/icons/favicon-16x16.png">
+<link rel="manifest" href="https://www.virginmegastore.ae/_ui/responsive/theme-virgin/images/icons/manifest.json">
+<link rel="mask-icon" href="https://www.virginmegastore.ae/_ui/res

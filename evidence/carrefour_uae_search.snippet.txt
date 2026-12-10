@@ -1,0 +1,13 @@
+# https://www.carrefouruae.com/mafuae/en/search?keyword=airpods
+# status=403 final=https://www.carrefouruae.com/mafuae/en/search?keyword=airpods bytes=399
+# truncated snippet; full body not stored
+<HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access "http&#58;&#47;&#47;www&#46;carrefouruae&#46;com&#47;mafuae&#47;en&#47;search&#63;" on this server.<P>
+Reference&#32;&#35;18&#46;c6bdc17&#46;1796881288&#46;973b7f5
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c6bdc17&#46;1796881288&#46;973b7f5</P>
+</BODY>
+</HTML>

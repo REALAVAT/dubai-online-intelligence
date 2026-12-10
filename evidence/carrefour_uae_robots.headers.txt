@@ -1,0 +1,27 @@
+HTTP/2 200 
+content-type: text/plain
+content-md5: IufRDma4/K8SmV/GhTRX7A==
+last-modified: Thu, 17 Sep 2026 12:41:11 GMT
+etag: 0x8DF14B8F440C350
+server: Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0
+x-ms-request-id: 4cad9cf4-001e-0073-33a2-46a64e000000
+x-ms-version: 2009-09-19
+x-ms-lease-status: unlocked
+x-ms-blob-type: BlockBlob
+content-encoding: br
+content-length: 616
+cache-control: max-age=2372809
+expires: Wed, 06 Jan 2027 16:49:41 GMT
+date: Thu, 10 Dec 2026 05:42:52 GMT
+set-cookie: cart_api=<redacted>; expires=Mon, 31-Dec-2038 23:59:59 GMT; path=/
+set-cookie: AKA_A2=<redacted>; expires=Thu, 10-Dec-2026 06:42:52 GMT; path=/; domain=carrefouruae.com; secure; HttpOnly
+server-timing: cdn-cache; desc=HIT
+server-timing: edge; dur=334
+server-timing: origin; dur=0
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=86400
+set-cookie: ak_bmsc=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Thu, 10 Dec 2026 07:42:52 GMT; Max-Age=7200; HttpOnly
+set-cookie: bm_s=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Sun, 10 Jan 2027 05:42:52 GMT; Max-Age=2678400; Secure; HttpOnly
+set-cookie: bm_so=<redacted>; Domain=.carrefouruae.com; Path=/; Expires=Fri, 11 Dec 2026 05:42:52 GMT; Max-Age=86400; Secure
+server-timing: ak_p; desc="1796881372572_389185968_311658706_33344_22723_1_19_15";dur=1
+

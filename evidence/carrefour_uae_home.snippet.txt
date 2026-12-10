@@ -1,0 +1,13 @@
+# https://www.carrefouruae.com/mafuae/en/
+# status=403 final=https://www.carrefouruae.com/mafuae/en bytes=385
+# truncated snippet; full body not stored
+<HTML><HEAD>
+<TITLE>Access Denied</TITLE>
+</HEAD><BODY>
+<H1>Access Denied</H1>
+ 
+You don't have permission to access "http&#58;&#47;&#47;www&#46;carrefouruae&#46;com&#47;mafuae&#47;en" on this server.<P>
+Reference&#32;&#35;18&#46;96bdc17&#46;1796881286&#46;595129d6
+<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;96bdc17&#46;1796881286&#46;595129d6</P>
+</BODY>
+</HTML>

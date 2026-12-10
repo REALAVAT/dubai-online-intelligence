@@ -1,0 +1,56 @@
+# https://www.clicflyer.com/
+# status=200 final=https://www.clicflyer.com/corporate/ bytes=111293
+# truncated snippet; full body not stored
+
+    <!DOCTYPE html>
+    <html lang="en" dir="ltr">
+        <head>
+            <script>
+    (function () {
+        var PRIMARY = 'cdn.clicflyer.net';
+        var FALLBACK = 'cdn.clicflyer.net'; //cdn.clicflyer.com  
+        var ATTR = 'data-cdn-fallback-attempted';
+        var DEAD_FLAG = '__cdnPrimaryDead';
+        var PROBE_TIMEOUT_MS = 3500;   // Active-probe network timeout.
+        var HANG_TIMEOUT_MS = 6000;    // IMG hang detection (Bitdefender-style stalls).
+
+        function attempted(el) { return !!(el && el.getAttribute && el.getAttribute(ATTR) === 'true'); }
+        function mark(el) { if (el && el.setAttribute) el.setAttribute(ATTR, 'true'); }
+        function uses(s) { return typeof s === 'string' && s.indexOf(PRIMARY) !== -1; }
+        function swap(s) { return uses(s) ? s.split(PRIMARY).join(FALLBACK) : s; }
+        function isDead() { return window[DEAD_FLAG] === true; }
+        function log(m) { try { console.warn('[CDN-Fallback] ' + m); } catch (e) { } }
+
+        // --- single-element rewrite ------------------------------------------------
+        function rewriteEl(el) {
+            if (!el || el.nodeType !== 1) return false;
+            var tag = el.tagName && el.tagName.toUpperCase();
+            if (!tag) return false;
+            var changed = false;
+            try {
+                if (tag === 'IMG') {
+                    var s = el.getAttribute('src');
+                    if (uses(s) && !attempted(el)) { mark(el); el.src = swap(s); changed = true; }
+                    var ds = el.getAttribute('data-src');
+                    if (uses(ds)) el.setAttribute('data-src', swap(ds));
+                    var ss = el.getAttribute('srcset');
+                    if (uses(ss)) el.setAttribute('srcset', swap(ss));
+                } else if (tag === 'SOURCE') {
+                    var sr = el.getAttribute('srcset');
+                    if (uses(sr)) { mark(el); el.setAttribute('srcset', swap(sr)); changed = true; }
+                    var ssrc = el.getAttribute('src');
+                    if (uses(ssrc)) { mark(el); el.setAttribute('src', swap(ssrc)); changed = true; }
+                } else if (tag === 'LINK') {
+                    var h = el.getAttribute('href');
+                    if (uses(h) && !attempted(el)) {
+                        // Replacing the node (instead of just .href) forces every
+                        // browser to re-fetch the stylesheet/preload from the
+                        // fallback host even if the original request is still pending.
+                        mark(el);
+                        var nl = document.createElement('link');
+                        var attrs = el.attributes;
+                        for (var a = 0; a < attrs.length; a++) {
+                            try { nl.setAttribute(attrs[a].name, attrs[a].value); } catch (e) { }
+                        }
+                        nl.setAttribute('href', swap(h));
+                        mark(

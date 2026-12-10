@@ -1,0 +1,102 @@
+# https://uae.sharafdg.com/
+# status=200 final=https://uae.sharafdg.com/ bytes=119425
+# truncated snippet; full body not stored
+
+
+
+<!DOCTYPE html>
+<html lang="en-AE">
+<head>
+        <script>
+      var is_home_guest = "true";
+
+                
+(function () {
+  var STORAGE_KEY = 'wp_api_nonce';
+  var TTL_MS = 15 * 60 * 1000; // 15 minutes; tune as needed
+    localStorage.removeItem(STORAGE_KEY);
+  function now(){ return Date.now(); }
+
+  function readCache() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (!obj || typeof obj.nonce !== 'string' || typeof obj.receivedAt !== 'number') return null;
+      if (now() - obj.receivedAt > TTL_MS) return null;
+      return obj;
+    } catch (e) { return null; }
+  }
+
+  function writeCache(nonce) {
+    var payload = { nonce: nonce, receivedAt: now() };
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(payload)); } catch(_) {}
+    return payload;
+  }
+
+  function setGlobal(nonce, fromCache) {
+    window.WP_API_NONCE = nonce;
+    if (typeof ms_script_nonce !== 'undefined' && ms_script_nonce.nonce) {
+      ms_script_nonce.nonce = nonce;
+    }
+    window.dispatchEvent(new CustomEvent('wp:rest-nonce:success', {
+        detail: { nonce: window.WP_API_NONCE, receivedAt: Date.now(), cached: !!fromCache }
+    }));
+  }
+
+  function fetchNonce(){
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', '/wp-json/my/v1/nonce', true);
+    xhr.withCredentials = true;
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4) return;
+      if (xhr.status === 200) {
+        try {
+          var data = JSON.parse(xhr.responseText);
+          if (!data || !data.nonce) throw new Error('missing nonce');
+          writeCache(data.nonce);
+          setGlobal(data.nonce, false);
+        } catch (e) {
+          console.error('Bad JSON from nonce endpoint:', e);
+        }
+      } else {
+        console.error('Nonce fetch failed:', xhr.status, xhr.responseText);
+      }
+    };
+    xhr.send();
+  }
+
+  // Only call the API if missing/expired
+  var cached = readCache();
+  if (cached && cached.nonce) {
+    setGlobal(cached.nonce, true);
+  } else {
+    fetchNonce();
+  }
+
+  // Optional: when you get a 403 rest_cookie_invalid_nonce on a request, clear cache.
+  window.addEventListener('wp:rest-nonce:invalidate', function(){
+    try { localStorage.removeItem(STORAGE_KEY); } catch(_){}
+    fetchNonce();
+  });
+})();
+
+  var DEVICE = 'Desktop';
+  var SDGiPhone15 = "";
+  var pageTemplate  = "template-search.php";
+  var disable_facebook_event = 1;
+                var appType = 'desktop';
+                  var sdgCurrency =  ('AED ').trim();
+      var GACurrency =  'AED';
+        
+    var ENV = 'PROD';
+    var isUserLoggedIn = false;
+            var sdg_min_showable_discount_percentage = 5;
+                var sdg_min_showable_discount_value = 51;
+            </script>
+        <script>
+        var dgMemberUser = false;
+    </script>
+              <!-- <script
+  src="https://browser.sentry-cdn.com/7.15.0/bundle.tracing.min.js"
+  integrity="sha384-skDdPkdiECE8otf9rbWXqVqnroCJqP

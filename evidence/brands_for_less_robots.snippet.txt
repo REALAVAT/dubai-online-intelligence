@@ -1,0 +1,165 @@
+# https://www.brandsforless.com/robots.txt
+# status=200 final=https://www.brandsforless.com/robots.txt bytes=1029
+# truncated snippet; full body not stored
+# robots.txt for www.brandsforless.com
+# Bots welcome. Competitors spying on this file… copying won't make you rank better.
+# Go optimize your own site instead of Ctrl+C / Ctrl+V.
+
+Sitemap: https://www.brandsforless.com/sitemap-index.xml
+
+# S1
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/ae/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/sa/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/kw/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/qa/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/bh/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/om/sitemap-homepage.xml
+
+# S2
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/sg/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/lb/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/my/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/vn/sitemap-homepage.xml
+Sitemap: https://sm.brandsforless.com/prod-bflcms-homepage/sitemap/in/sitemap-homepage.xml
+
+# A1
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: AdsBot-Google
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: SemrushBot
+Allow: /
+User-agent: PetalBot
+Allow: /
+
+# A2
+User-agent: *
+Disallow: /login/
+Disallow: /sign-up/
+Disallow: */wishlist/
+Disallow: */my-cart/
+Disallow: */checkout/
+Disallow: */my-account/
+Disallow: /customer/
+Disallow: /contentful/preview
+Disallow: /experiments
+Disallow: /v2/maintenance
+Disallow: /WebResource.axd
+Disallow: /ScriptResource.axd
+Disallow: /index.html
+Disallow: /styleguide.info
+Disallow: /submit-review.info
+Disallow: /products.foundationMatcher
+Disallow: /components/diversionNotifier/
+Disallow: /components/internationalOverlay/
+Disallow: /basketinterface.json?productId=*
+Disallow: /my.basket?*buy=*
+Disallow: /my.basket?*buylist=*
+Disallow: /*.location
+Disallow: /search/*
+Disallow: /*search=*
+Disallow: /*sortOrder=*
+Disallow: /*pagination_sortSelect=*
+Disallow: /*sessionSettings.overlay
+Disallow: /*switchLocale.overlay
+Disallow: /*_escaped_fragment_
+Disallow: /*.html?buy=*
+Disallow: /*helpfulReview.account?*reviewId=*
+Disallow: /*reportReview.account?*reviewId=*
+Disallow: /*aggregate*
+Disallow: /*metrics*
+Disallow: /*page_view*
+Disallow: /*jserror*
+Disallow: /*undefined*
+Disallow: /*utm_*
+Disallow: /*fbclid=*
+Disallow: /*gclid=*
+Disallow: /*session*
+Disallow: /*tracking*
+
+# A3
+Allow: /static/
+Allow: /js/
+Allow: /css/
+Allow: /assets/
+Allow: /images/
+Allow: /fonts/
+Allow: /_next/
+Allow: /cdn-cgi/
+
+# BSub
+User-agent: *
+Disallow: /en-us/
+Disallow: /ar-us/
+Disallow: /en-in/
+Disallow: /ar-in/
+Disallow: /en-vn/
+Disallow: /ar-vn/
+
+# X1
+User-agent: NPBot
+Disallow: /
+User-agent: MJ12bot
+Disallow: /
+User-agent: rogerbot
+Disallow: /
+User-agent: dotbot
+Disallow: /
+User-agent: ia_archiver
+Disallow: /
+User-agent: asterias
+Disallow: /
+User-agent: BackDoorBot/1.0
+Disallow: /
+User-agent: Black Hole
+Disallow: /
+User-agent: BunnySlippers
+Disallow: /
+User-agent: CheeseBot
+Disallow: /
+User-agent: CherryPicker
+Disallow: /
+User-agent: Crescent
+Disallow: /
+User-agent: DittoSpyder
+Disallow: /
+User-agent: EmailCollector
+Disallow: /
+User-agent: EmailSiphon
+Disallow: /
+User-agent: ExtractorPro
+Disallow: /
+User-agent: Foobot
+Disallow: /
+User-agent: harvest
+Disallow: /
+User-agent: lwp-trivial
+Disallow: /
+User-agent: Mata Hari
+Disallow: /
+User-agent: NetAnts
+Disallow: /
+User-agent: Offline Explorer
+Disallow: /
+User-agent: RepoMonkey
+Disallow: /
+User-agent: spanner
+Disallow: /
+User-agent: Teleport
+Disallow: /
+User-agent: TeleportPro
+Disallow: /
+User-agent: WebCopier
+Disallow: /
+User-agent: WebStripper
+Disallow: /
+User-agent: WebZIP
+Disallow: /
+User-agent: Wget
+Disallow: /
+User-agent: Zeus
+Disallow: /

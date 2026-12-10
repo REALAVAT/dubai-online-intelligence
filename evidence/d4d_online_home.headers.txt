@@ -1,0 +1,21 @@
+HTTP/2 200 
+set-cookie: advanced-frontend=<redacted>; path=/; secure; HttpOnly; SameSite=Lax
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+cache-control: no-store, no-cache, must-revalidate
+pragma: no-cache
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=()
+content-security-policy: default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' https: 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'
+content-type: text/html; charset=UTF-8
+set-cookie: _csrf-frontend=<redacted>; path=/; secure; HttpOnly; SameSite=Lax
+x-litespeed-cache: miss
+content-encoding: gzip
+vary: Accept-Encoding
+content-length: 67252
+date: Thu, 10 Dec 2026 05:44:46 GMT
+server: LiteSpeed
+strict-transport-security: max-age=31536000
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000
+

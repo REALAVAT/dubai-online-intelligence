@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:43:15 GMT
+content-type: text/plain
+server: cloudflare
+last-modified: Thu, 26 Nov 2026 14:13:18 GMT
+vary: Accept-Encoding
+etag: W/"6b083e7e-5e4"
+x-ua-device: desktop
+strict-transport-security: max-age=0; includeSubDomains
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+referrer-policy: strict-origin-when-cross-origin
+content-encoding: gzip
+expires: Thu, 10 Dec 2026 09:43:15 GMT
+cache-control: public, max-age=14400
+cf-cache-status: EXPIRED
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centrepointstores.com; Expires=Thu, 10 Dec 2026 06:13:15 GMT
+server-timing: cfCacheStatus;desc="EXPIRED"
+server-timing: cfEdge;dur=92,cfOrigin;dur=13
+cf-ray: a679ee50b9459a25-IAD
+alt-svc: h3=":443"; ma=86400
+

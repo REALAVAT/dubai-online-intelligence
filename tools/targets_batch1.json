@@ -1,0 +1,107 @@
+[
+ {
+  "name": "Amazon UAE",
+  "tag": "robots",
+  "url": "https://www.amazon.ae/robots.txt"
+ },
+ {
+  "name": "Amazon UAE",
+  "tag": "deals",
+  "url": "https://www.amazon.ae/deals"
+ },
+ {
+  "name": "Amazon UAE",
+  "tag": "search",
+  "url": "https://www.amazon.ae/s?k=airpods+pro"
+ },
+ {
+  "name": "Noon UAE",
+  "tag": "robots",
+  "url": "https://www.noon.com/robots.txt"
+ },
+ {
+  "name": "Noon UAE",
+  "tag": "home",
+  "url": "https://www.noon.com/uae-en/"
+ },
+ {
+  "name": "Noon UAE",
+  "tag": "deals",
+  "url": "https://www.noon.com/uae-en/top-deals-of-the-week-ae/"
+ },
+ {
+  "name": "Noon UAE",
+  "tag": "search",
+  "url": "https://www.noon.com/uae-en/search/?q=airpods%20pro"
+ },
+ {
+  "name": "Carrefour UAE",
+  "tag": "robots",
+  "url": "https://www.carrefouruae.com/robots.txt"
+ },
+ {
+  "name": "Carrefour UAE",
+  "tag": "home",
+  "url": "https://www.carrefouruae.com/mafuae/en/"
+ },
+ {
+  "name": "Carrefour UAE",
+  "tag": "search",
+  "url": "https://www.carrefouruae.com/mafuae/en/search?keyword=airpods"
+ },
+ {
+  "name": "Sharaf DG",
+  "tag": "robots",
+  "url": "https://uae.sharafdg.com/robots.txt"
+ },
+ {
+  "name": "Sharaf DG",
+  "tag": "home",
+  "url": "https://uae.sharafdg.com/"
+ },
+ {
+  "name": "Sharaf DG",
+  "tag": "search",
+  "url": "https://uae.sharafdg.com/?q=airpods"
+ },
+ {
+  "name": "Jumbo",
+  "tag": "robots",
+  "url": "https://www.jumbo.ae/robots.txt"
+ },
+ {
+  "name": "Jumbo",
+  "tag": "home",
+  "url": "https://www.jumbo.ae/"
+ },
+ {
+  "name": "Emax",
+  "tag": "robots",
+  "url": "https://www.emaxme.com/robots.txt"
+ },
+ {
+  "name": "Emax",
+  "tag": "home",
+  "url": "https://www.emaxme.com/"
+ },
+ {
+  "name": "Lulu Hypermarket",
+  "tag": "robots",
+  "url": "https://www.luluhypermarket.com/robots.txt"
+ },
+ {
+  "name": "Lulu Hypermarket",
+  "tag": "home",
+  "url": "https://www.luluhypermarket.com/en-ae"
+ },
+ {
+  "name": "Virgin Megastore",
+  "tag": "robots",
+  "url": "https://www.virginmegastore.ae/robots.txt"
+ },
+ {
+  "name": "Virgin Megastore",
+  "tag": "home",
+  "url": "https://www.virginmegastore.ae/en"
+ }
+]

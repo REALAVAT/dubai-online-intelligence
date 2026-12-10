@@ -1,0 +1,33 @@
+HTTP/2 302 
+server: AkamaiGHost
+content-length: 0
+location: https://www.sephora.ae/?host=sephora.ae
+expires: Thu, 10 Dec 2026 05:43:28 GMT
+cache-control: max-age=0, no-cache, no-store
+pragma: no-cache
+date: Thu, 10 Dec 2026 05:43:28 GMT
+set-cookie: akacd_Sephora_AE_PR=<redacted>; path=/; Expires=Tue, 19 Jan 2038 03:14:07 GMT; Secure; SameSite=None
+strict-transport-security: max-age=15768000
+
+HTTP/2 200 
+accept-ranges: bytes
+content-type: text/html
+etag: "323025701ef634f7a69d7fad4a44bb20:1788955473.515618"
+last-modified: Wed, 09 Sep 2026 12:04:33 GMT
+server: AkamaiNetStorage
+x-akamai-transformed: 0 - 0 -
+vary: Accept-Encoding
+content-encoding: br
+expires: Thu, 10 Dec 2026 05:43:29 GMT
+cache-control: max-age=0, no-cache, no-store
+pragma: no-cache
+date: Thu, 10 Dec 2026 05:43:29 GMT
+set-cookie: akacd_Sephora_AE_PR=<redacted>; path=/; Expires=Tue, 19 Jan 2038 03:14:07 GMT; Secure; SameSite=None
+link: <https://www.sephora.ae>;rel="preconnect";<https://cdn.tagcommander.com>;rel="preconnect",<https://cdn.cquotient.com>;rel="preconnect",<https://www.google-analytics.com>;rel="preconnect",<https://try.abtasty.com>;rel="preconnect",<https://s.ytimg.com>;rel="preconnect",<https://connect.facebook.net>;rel="preconnect", <https://static.target2sell.com>;rel="preconnect", <https:// serv-api.target2sell.com>;rel="preconnect"
+content-security-policy-report-only: default-src https: wss: 'unsafe-inline' 'unsafe-eval'; img-src https: data: blob:; worker-src blob: 'self'; font-src https: data: 'unsafe-inline' 'unsafe-eval'; media-src https: wss: blob: data: 'unsafe-inline' 'unsafe-eval'; frame-ancestors 'none'
+x-content-type-options: nosniff
+content-security-policy: default-src https: wss: 'unsafe-inline' 'unsafe-eval'; img-src https: data: blob:; worker-src blob: 'self'; font-src https: data: 'unsafe-inline' 'unsafe-eval'; media-src https: wss: blob: data: 'unsafe-inline' 'unsafe-eval'
+strict-transport-security: max-age=15768000
+set-cookie: ak_bmsc=<redacted>; Domain=.sephora.ae; Path=/; Expires=Thu, 10 Dec 2026 07:43:29 GMT; Max-Age=7200; HttpOnly
+set-cookie: bm_mi=<redacted>; Domain=.sephora.ae; Path=/; Expires=Thu, 10 Dec 2026 05:43:29 GMT; Max-Age=0; Secure
+

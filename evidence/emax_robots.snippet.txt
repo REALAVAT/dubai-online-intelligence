@@ -1,0 +1,47 @@
+# https://uae.emaxme.com/robots.txt
+# status=200 final=https://uae.emaxme.com/robots.txt bytes=284
+# truncated snippet; full body not stored
+User-agent: *
+
+Disallow: /*cart
+Disallow: /*checkout
+Disallow: /*my-account
+Disallow: /*fastpay
+Disallow: /*checkout/
+Disallow: /*khosomat
+Disallow: /*coupon
+Disallow: /*voucher
+Disallow: /*aff
+Disallow: /*UAT*
+
+
+# URL parameters blocking for SEO
+Disallow: /*?q=
+Disallow: /*?country
+Disallow: /*preBasket
+Disallow: /*&discount=
+Disallow: /*&sizeRank
+Disallow: /*&price=
+Disallow: /*&range=
+Disallow: /*manufacturerName
+
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: EtaoSpider
+Disallow: /
+
+User-agent: CazoodleBot
+Disallow: /
+
+User-agent: dotbot/1.0
+Disallow: /
+
+# Block Gigabot
+User-agent: Gigabot
+Disallow: /
+
+Sitemap: https://uae.emaxme.com/sitemapindex.xml
+
+Host: uae.emaxme.com

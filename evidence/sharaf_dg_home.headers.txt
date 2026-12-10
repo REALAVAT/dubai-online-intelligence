@@ -1,0 +1,14 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:41:34 GMT
+content-type: text/html; charset=UTF-8
+cf-ray: a679ebd8eb544836-IAD
+cf-cache-status: EXPIRED
+last-modified: Thu, 10 Dec 2026 05:41:34 GMT
+link: <https://uae.sharafdg.com/wp-json/>; rel="https://api.w.org/", <https://uae.sharafdg.com/>; rel=shortlink
+server: cloudflare
+vary: Accept-Encoding
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sharafdg.com; Expires=Thu, 10 Dec 2026 06:11:34 GMT
+server-timing: cfCacheStatus;desc="EXPIRED"
+server-timing: cfEdge;dur=6,cfOrigin;dur=0,cfWorker;dur=493
+content-encoding: gzip
+

@@ -1,0 +1,7 @@
+# https://d4donline.com/robots.txt
+# status=200 final=https://d4donline.com/robots.txt bytes=71
+# truncated snippet; full body not stored
+User-agent: *
+Allow: /
+
+Sitemap: https://www.d4donline.com/sitemap.xml

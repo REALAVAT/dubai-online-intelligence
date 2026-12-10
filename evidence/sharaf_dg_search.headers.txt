@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:41:37 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+server-timing: cfCacheStatus;desc="DYNAMIC"
+server-timing: cfEdge;dur=103,cfOrigin;dur=266
+set-cookie: guest_id=<redacted>; expires=Sat, 09-Jan-2027 05:41:37 GMT; Max-Age=2592000; path=/; domain=.sharafdg.com; secure
+set-cookie: ab_cache_key=<redacted>; expires=Thu, 01-Jan-1970 00:00:01 GMT; Max-Age=0; path=/; domain=.sharafdg.com; secure
+set-cookie: ab_assignments=<redacted>; expires=Sat, 09-Jan-2027 05:41:37 GMT; Max-Age=2592000; path=/; domain=.sharafdg.com; secure
+set-cookie: os_unique_user_id=<redacted>; expires=Tue, 09-Dec-2031 05:41:37 GMT; Max-Age=157680000; path=/
+set-cookie: NA_BgiDsReuPHZJYHn81dA=<redacted>; expires=Sun, 24-Jan-2027 05:41:37 GMT; Max-Age=3888000; path=/
+set-cookie: wp_woocommerce_session_21f222c94716cbc83c387c6abbe9ac92=<redacted>; expires=Sat, 12-Dec-2026 05:41:37 GMT; Max-Age=172800; path=/; domain=.sharafdg.com
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sharafdg.com; Expires=Thu, 10 Dec 2026 06:11:37 GMT
+vary: Accept-Encoding
+link: <https://uae.sharafdg.com/wp-json/>; rel="https://api.w.org/"
+link: <https://uae.sharafdg.com/>; rel=shortlink
+cf-cache-status: DYNAMIC
+content-encoding: gzip
+cf-ray: a679ebed8a287d9c-IAD
+

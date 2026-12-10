@@ -1,0 +1,26 @@
+# https://www.emaxme.com/
+# status=200 final=https://uae.emaxme.com/ bytes=86408
+# truncated snippet; full body not stored
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><meta http-equiv="Cache-control" content="no-transform"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="format-detection" content="telephone=no"/><meta charSet="utf-8"/><meta name="viewport" content="minimum-scale=1, initial-scale=1, width=device-width, shrink-to-fit=no, maximum-scale=1, user-scalable=0"/><link rel="apple-touch-icon" sizes="152x152" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_emax_apple-touch-icon-152x152?fmt=png"/><link rel="icon" type="image/png" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_emax_favicon-32x32?fmt=png" sizes="32x32"/><link rel="icon" type="image/png" href="https://cdn.media.amplience.net/i/lmg/website_images_ae_favicons_emax_favicon-16x16?fmt=png" sizes="16x16"/><link rel="mask-icon" href="https://lmg.a.bigcontent.io/v1/static/website_images_ae_favicons_emax_mask-icon?fmt=svg" color="#fa405a"/><link rel="shortcut icon" href="https://i1.lmsin.net/website_images/ae/favicons/emax/favicon.ico"/><link rel="preconnect" href="https://reactconfig.lmsin.net"/><link rel="stylesheet" href="https://reactconfig.lmsin.net/styles/fonts/currency-symbols.css"/><link rel="stylesheet" href="https://reactconfig.lmsin.net/styles/emax-en.css"/><script async="" type="text/javascript">var monetateT = new Date().getTime(); window.monetateQ = window.monetateQ || []; window.monetateQ.push([`addPollForElement`, `body`]);</script><script async="" type="text/javascript" src="//se.monetate.net/js/2/a-927c8120/p/emaxme.com/entry.js"></script><link rel="manifest" href="/static/moengage/manifest.json"/><script>
+    window.dataLayer = window.dataLayer || [];
+    (function(){
+      var attrs = null;
+      try { var s = window.localStorage.getItem('ga_user_attrs'); if(s) attrs = JSON.parse(s); } catch(e){}
+      window.dataLayer.push({
+        'UserID': attrs ? (attrs.UserID || null) : null,
+        'loginstatus': attrs ? (attrs.loginstatus || 'guest') : 'guest',
+        'ShukranID': attrs ? (attrs.ShukranID || null) : null,
+        'customerTier': attrs ? (attrs.customerTier || null) : null,
+        'Language': "en",
+        'Country': "ae"
+      });
+    })();
+  </script><script>
+              (function(){
+                window.dataLayer.push({
+                  event: 'page_view',
+                  page_name: "home-page",
+                  page_path: "/"
+                });
+              })();
+            </script><title>Emax | UAE&#x27;s leading Electronics Retailer| Shop for Mobile, TV, AC, Computer &amp; many More…</title><meta name="title" content="Emax | UAE&#x27;s leading Electronics Retailer| Shop for Mobile, TV, AC, Computer &amp; many More…"/><meta name="description" content="Shop on Emax online store, UAE&#x27;s leading authorized electronics retailer. Explore the best deals on Mobile Phones, Laptops, Appliances and more."/><meta name="robots" content=

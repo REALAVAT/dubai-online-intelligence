@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Thu, 10 Dec 2026 05:42:55 GMT
+content-type: text/plain;charset=UTF-8
+server-timing: cfEdge;dur=18,cfOrigin;dur=0,cfWorker;dur=0
+cache-control: max-age=31536000
+referrer-policy: no-referrer
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+content-security-policy: upgrade-insecure-requests
+vary: accept-encoding
+set-cookie: __cf_bm=<redacted>; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=sharafdg.com; Expires=Thu, 10 Dec 2026 06:12:55 GMT
+content-encoding: gzip
+server: cloudflare
+cf-ray: a679edd51e0d1779-IAD
+

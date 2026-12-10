@@ -1,0 +1,63 @@
+# https://www.centrepointstores.com/robots.txt
+# status=200 final=https://www.centrepointstores.com/robots.txt bytes=387
+# truncated snippet; full body not stored
+User-agent: *
+
+Allow: /ads.txt
+Allow: /app-ads.txt
+
+Disallow: /*/cart
+Disallow: /*/checkout
+Disallow: /*/my-account
+Disallow: /*/fastpay
+Disallow: /*/checkout/
+Disallow: /*/khosomat
+Disallow: /*/coupon
+Disallow: /*/voucher
+Disallow: /*/aff
+Disallow: /*UAT*
+
+
+# URL parameters blocking for SEO
+Disallow: /*?q=
+Disallow: /*?country
+Disallow: /*preBasket
+Disallow: /*&discount=
+Disallow: /*&sizeRank
+Disallow: /*&price=
+Disallow: /*&range=
+Disallow: /*manufacturerName
+Disallow: /*undefined*
+
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: EtaoSpider
+Disallow: /
+
+User-agent: CazoodleBot
+Disallow: /
+
+User-agent: dotbot/1.0
+Disallow: /
+
+# Block Gigabot
+User-agent: Gigabot
+Disallow: /
+
+Sitemap: https://www.centrepointstores.com/ae/ar/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/ae/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/bh/ar/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/bh/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/sa/ar/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/sa/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/kw/ar/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/kw/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/qa/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/qa/ar/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/om/en/sitemapindex.xml
+Sitemap: https://www.centrepointstores.com/om/ar/sitemapindex.xml
+
+Host: www.centrepointstores.com
+
