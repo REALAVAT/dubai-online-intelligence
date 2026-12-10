@@ -1,46 +1,25 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, 10:50 AM Dubai time (UTC+4)
+Last updated: Thursday, Dec 10, 2026, 5:10 PM Dubai time (UTC+4)
 
-## Where things stand
+This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
-- **Phase 0 (environment audit) and Phase 1 (source audit): done.** The results are in this repository.
-- **Phase 2 (working data engine): in progress, not finished.** The build started at about 10:45 AM Dubai time. No Phase 2 code has been committed yet, so this repository does not contain any Phase 2 results at the moment.
+## Latest result: deal intelligence optimization (Dec 10, about 2:05 PM)
 
-## Repositories
+- Chat report, with the summary, the 32-item shortlist and answers to the 11 questions: [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md)
+- All deliverables: [deal-optimization/](deal-optimization/)
+- Final shortlist: **32 GOOD DEALS, 0 TOP DEALS**. All 32 prices were re-verified on the retailers' own pages.
+  - By category: Fashion 17, Perfume 8, Sportswear 5, Electronics 1, Smartphone accessories 1. Beauty, home and living, home appliances and laptops produced no good deals.
+- None of the 32 has a comparable price from another retailer, so price advantage against the market is unknown. The "was" prices are retailer-claimed.
 
-- **Private, main project:** `REALAVAT/dubai-online-intelligence-private`. This is the project itself, which will later run on the owner's VPS. All development happens here.
-- **Public, temporary review copy:** `REALAVAT/dubai-online-intelligence` (this repository). It exists so the owner's advisor agents can review the work without GitHub access. It may be deleted later. It must never contain sensitive information.
+## Earlier results from Dec 10
 
-## What was done and found in Phase 0 and Phase 1
+- **Aggregator-first research (about 12:30 PM):** [aggregator-research/](aggregator-research/). DealOasis is the only aggregator that can be collected without breaking its terms. Greedy, Pricena, Sasta, Fynds and D4D Online forbid automated or commercial collection without permission.
+- **Day-1 retailer extraction feasibility test (11:47 AM):** [feasibility/extraction-test/](feasibility/extraction-test/). Centrepoint worked, Noon timed out and Virgin returned 403. The day-2 rerun is scheduled for Dec 11 at 11:30 AM Dubai time.
+- **Phase 2 review (11:25 AM):** [PHASE2_REVIEW.md](PHASE2_REVIEW.md). The Phase 2 engine was built but stored 0 real prices. Main application work was stopped by Ahmad.
+- **Live data check (11:19 AM):** [LIVE_DATA_CHECK.md](LIVE_DATA_CHECK.md)
+- **Phase 0 and Phase 1:** [ENVIRONMENT.md](ENVIRONMENT.md), [SOURCE_AUDIT.md](SOURCE_AUDIT.md), [SOURCE_AUDIT_MATRIX.csv](SOURCE_AUDIT_MATRIX.csv)
 
-Environment:
-- There was no existing Dubai Online project before this work started.
-- The audit ran on a Debian 13 machine with 8 CPU cores and 15 GB RAM. Docker, a PostgreSQL server, Nginx/Caddy and Playwright were not installed there.
-- The owner's Turkish VPS was not contacted. Its specifications are unknown and checking them needs the owner's authorization.
+## What is not in this public repository
 
-Source audit (27 sources tested once, from one machine, on Dec 10, 2026):
-- Details: `SOURCE_AUDIT.md` and `SOURCE_AUDIT_MATRIX.csv`. Raw proof: `evidence/`. Test script: `tools/probe.py`.
-- No official API or product feed was verified. Every one needs an account or approval.
-- Recommended pilot sources: **Noon UAE**, **Virgin Megastore UAE**, **Centrepoint UAE**. Alternates: Emax, Jumbo.
-- Also showed prices in public pages: Namshi, Faces, Brands For Less, D4D Online flyers.
-- Sharaf DG: homepage shows prices and stock, but product pages returned a Cloudflare bot check.
-- Amazon UAE: prices are visible, but its Conditions of Use forbid collecting product listings or prices. Its Creators API needs an affiliate account and 10 qualifying sales in 30 days.
-- Greedy.ae: its terms forbid scraping, so manual reference only.
-- Carrefour UAE, Sephora UAE, Adidas UAE: HTTP 403 Access Denied. Not bypassed.
-- Lulu and Nike UAE: not properly tested. Boots.ae redirects to a domain-sale page. "Dubai Deals and Discounts" was not identified.
-
-Still uncertain:
-- Terms of use for Virgin Megastore, Centrepoint, Emax, Faces, Namshi and D4D were not located or not read. Noon's terms had no explicit scraping ban in a keyword scan, but still need a careful read.
-- Online "in stock" may not match store availability for local buying.
-- Noon variants and seller-dependent prices were tested on only one product page.
-- Access was tested from one machine only, not from the VPS.
-- Reposting retailer product images on Instagram may raise copyright issues.
-
-## Phase 2 scope (from the owner's instructions)
-
-Saved in `docs/PHASE2_INSTRUCTIONS.md`. In short: project structure (Next.js foundation, FastAPI, PostgreSQL and migrations, workers, connector framework, Docker Compose); connectors for Noon UAE, Virgin Megastore UAE and Centrepoint UAE; normalization, product identity, price observations, logs; health checks, timeouts, retries, rate limits, failure isolation; automated tests; VPS deployment preparation without touching the VPS. Done when real data from at least two permitted sources is collected into PostgreSQL with genuine price observations.
-
-## Phase 2 results
-
-Not available yet. This section will be filled in when Phase 2 finishes.
+The saved raw HTML pages from DealOasis and the retailers are kept only in the private repository, because they contain client-side keys embedded by the retailer sites. All extracted data, CSVs, reports, scripts and logs are here.

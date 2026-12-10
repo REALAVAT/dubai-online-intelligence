@@ -3,9 +3,12 @@
 Finds real UAE retail deals for Ahmad's Instagram page **Dubai Online**. Ahmad buys products locally and delivers them to customers, so this is **not** affiliate marketing. Accuracy beats volume: no mock data, no simulated prices, nothing marked verified without a real test.
 
 ## Status
-- Phase 0 (environment audit): done, see ENVIRONMENT.md
-- Phase 1 (source audit): done, see SOURCE_AUDIT.md, SOURCE_AUDIT_MATRIX.csv, evidence/
-- Next: technical pilot on Noon UAE, Virgin Megastore UAE and Centrepoint UAE (pending Ahmad's go-ahead, ToS review, and a decision on the VPS)
+Updated Dec 10, 2026, 5:10 PM Dubai time. The full status and an index of all results are in [STATUS_FOR_REVIEW.md](STATUS_FOR_REVIEW.md).
+- Latest: deal intelligence optimization, with 32 verified good deals. See [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md) and [deal-optimization/](deal-optimization/).
+- Aggregator-first research: see [aggregator-research/](aggregator-research/).
+- Day-1 retailer extraction feasibility test: see [feasibility/extraction-test/](feasibility/extraction-test/). The day-2 rerun is on Dec 11 at 11:30 AM Dubai time.
+- Phase 2 engine: built, but stored 0 real prices. See [PHASE2_REVIEW.md](PHASE2_REVIEW.md). Main application work is stopped.
+- Phase 0 and Phase 1: done.
 
 ## Layout
 - `ENVIRONMENT.md`: box, VPS status, credentials (names only), proposed architecture
