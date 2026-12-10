@@ -34,3 +34,16 @@ Files:
 - [Request log](feasibility/extraction-test/runs/2026-12-10/access_summary.csv)
 
 The saved raw retailer pages are only in the private repository.
+
+## Latest result: aggregator-first research (Dec 10, 2026)
+
+Start at [aggregator-research/README.md](aggregator-research/README.md).
+
+- [AGGREGATOR_RESEARCH.md](aggregator-research/AGGREGATOR_RESEARCH.md)
+- [AGGREGATOR_COMPARISON.csv](aggregator-research/AGGREGATOR_COMPARISON.csv)
+- [REAL_AGGREGATOR_DATA/](aggregator-research/REAL_AGGREGATOR_DATA/)
+- [DATA_VERIFICATION_REPORT.md](aggregator-research/DATA_VERIFICATION_REPORT.md)
+- [DAILY_WORKFLOW_TEST.md](aggregator-research/DAILY_WORKFLOW_TEST.md)
+- [RECOMMENDED_DATA_STRATEGY.md](aggregator-research/RECOMMENDED_DATA_STRATEGY.md)
+
+Answer so far: partly. DealOasis supports a verified daily shortlist for fashion, sportswear and home. Beauty, perfume and electronics would need written permission from Greedy.ae or a similar platform.

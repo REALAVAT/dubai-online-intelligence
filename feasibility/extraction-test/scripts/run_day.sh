@@ -11,7 +11,7 @@ $P pw_probe.py "$DAY" centrepoint beauty_p1 https://www.centrepointstores.com/ae
 $P collect_centrepoint.py "$DAY"
 $P verify_centrepoint.py "$DAY" 5
 $P centrepoint_pagination_terms.py "$DAY"
-for s in noon virgin; do [ -f "../runs/$DAY/[object Object]_products.csv" ] || $P -c "import csv,sys;sys.path.insert(0,'.');from common import FIELDS,day_dir;csv.DictWriter(open(day_dir('$DAY')/'[object Object]_products.csv','w',newline=''),fieldnames=FIELDS).writeheader()"; done
+for s in noon virgin; do [ -f "../runs/$DAY/$s_products.csv" ] || $P -c "import csv,sys;sys.path.insert(0,'.');from common import FIELDS,day_dir;csv.DictWriter(open(day_dir('$DAY')/'$s_products.csv','w',newline=''),fieldnames=FIELDS).writeheader()"; done
 $P compare_days.py 2026-12-10 "$DAY" centrepoint
 $P access_summary.py "$DAY"
 # If Noon or Virgin return product pages on that day, a collector for them still has to be written;
