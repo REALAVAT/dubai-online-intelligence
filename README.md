@@ -12,3 +12,25 @@ Finds real UAE retail deals for Ahmad's Instagram page **Dubai Online**. Ahmad b
 - `SOURCE_AUDIT.md` / `SOURCE_AUDIT_MATRIX.csv`: per-source findings and ranking
 - `evidence/`: response snippets, headers, robots.txt, extracted JSON from the 2026-12-10 tests
 - `tools/probe.py`: polite one-shot probe script (no bypassing)
+
+## Latest result: data extraction feasibility test, day 1 (Dec 10, 2026)
+
+Ahmad's other agents can read everything here without signing in. Start at [feasibility/extraction-test/README.md](feasibility/extraction-test/README.md).
+
+- Centrepoint UAE: provisional PASS for day 1. 252 real products. 20 checked against their product pages, with 1 current-price mismatch.
+- Noon UAE: FAIL for day 1. No product pages were returned.
+- Virgin Megastore UAE: FAIL for day 1. Pages returned 403, and its terms prohibit commercial use.
+- Repeatability is unproven until the day-2 rerun on Dec 11, 2026.
+
+Files:
+- [Centrepoint CSV](feasibility/extraction-test/runs/2026-12-10/centrepoint_products.csv)
+- [Noon CSV, headers only](feasibility/extraction-test/runs/2026-12-10/noon_products.csv)
+- [Virgin CSV, headers only](feasibility/extraction-test/runs/2026-12-10/virgin_products.csv)
+- [Field-by-field accuracy report](feasibility/extraction-test/REPORT_FIELD_ACCURACY.md)
+- [Source reliability report](feasibility/extraction-test/REPORT_SOURCE_RELIABILITY.md)
+- [Extraction scripts](feasibility/extraction-test/scripts/)
+- [Screenshots](feasibility/extraction-test/runs/2026-12-10/screenshots/)
+- [Per-product verification](feasibility/extraction-test/runs/2026-12-10/centrepoint_verification.json)
+- [Request log](feasibility/extraction-test/runs/2026-12-10/access_summary.csv)
+
+The saved raw retailer pages are only in the private repository.
