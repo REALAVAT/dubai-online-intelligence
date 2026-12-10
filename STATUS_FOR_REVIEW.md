@@ -1,6 +1,8 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, 6:07 PM Dubai time (UTC+4)
+Last updated: Thursday, Dec 10, 2026, 6:30 PM Dubai time (UTC+4)
+
+**All results reported today, with the chat results and result tables, are in one place: [reports/PUBLIC_REPORT_2026-12-10_all_results.md](reports/PUBLIC_REPORT_2026-12-10_all_results.md).**
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
