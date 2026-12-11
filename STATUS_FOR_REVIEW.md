@@ -1,12 +1,21 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Thursday, Dec 10, 2026, 6:30 PM Dubai time (UTC+4)
+Last updated: Friday, Dec 11, 2026, 11:40 AM Dubai time (UTC+4)
 
 **All results reported today, with the chat results and result tables, are in one place: [reports/PUBLIC_REPORT_2026-12-10_all_results.md](reports/PUBLIC_REPORT_2026-12-10_all_results.md).**
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
-## Latest result: category-page discovery test (Dec 10, about 6:10 PM Dubai time)
+## Latest result: day-2 rerun of the retailer extraction feasibility test (Dec 11, 11:30-11:38 AM Dubai time)
+
+- Files: [feasibility/extraction-test/](feasibility/extraction-test/), day-2 run in [runs/2026-12-11/](feasibility/extraction-test/runs/2026-12-11/). Day-2 sections were added to [README.md](feasibility/extraction-test/README.md), [REPORT_SOURCE_RELIABILITY.md](feasibility/extraction-test/REPORT_SOURCE_RELIABILITY.md) and [REPORT_FIELD_ACCURACY.md](feasibility/extraction-test/REPORT_FIELD_ACCURACY.md). Day-1 files are unchanged.
+- **Centrepoint UAE: PASS.** Plain page requests returned 252 products from the same 3 listing pages. 20 product pages checked separately: current price 20/20, previous price 20/20, title 19/20 (one listing title has a trailing space). The normal Playwright browser got the Cloudflare check again.
+- **Centrepoint day 1 vs day 2:** 152 products on both days, 100 only on day 1, 100 only on day 2. Current price changed for 2 of the 152: Flormar Style Matic Lipliner 164735903, 42 -> 45 AED; Burberry My Burberry Black EDP 90 ml 168444949, 332 -> 400 AED.
+- **Noon UAE: FAIL.** Only robots.txt loaded; other pages timed out. 0 products.
+- **Virgin Megastore UAE: FAIL.** Pages returned 403 Access Denied. 0 products.
+- The run script stopped near the end on a quoting bug (line 14); the last three steps were run by hand with the same commands. The script was not edited.
+
+## Previous latest result: category-page discovery test (Dec 10, about 6:10 PM Dubai time)
 
 - Report: [category-page-discovery-test/CATEGORY_PAGE_DISCOVERY_TEST.md](category-page-discovery-test/CATEGORY_PAGE_DISCOVERY_TEST.md). Audit: [CATEGORY_SOURCE_AUDIT.csv](category-page-discovery-test/CATEGORY_SOURCE_AUDIT.csv). Comparison: [DISCOVERY_COMPARISON.csv](category-page-discovery-test/DISCOVERY_COMPARISON.csv). Products: [CATEGORY_PAGE_PRODUCTS.csv](category-page-discovery-test/CATEGORY_PAGE_PRODUCTS.csv). New good deals: [CATEGORY_PAGE_GOOD_DEALS.csv](category-page-discovery-test/CATEGORY_PAGE_GOOD_DEALS.csv). Combined list: [COMBINED_SHORTLIST.csv](category-page-discovery-test/COMBINED_SHORTLIST.csv).
 - 16 retailer category/sale pages (Centrepoint, Faces, ACE, Danube Home, Sun & Sand Sports; Lulu is browser-only). The same unchanged pipeline and thresholds were used, with product-page verification.
@@ -43,7 +52,7 @@ This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 ## Earlier results from Dec 10
 
 - **Aggregator-first research (about 12:30 PM):** [aggregator-research/](aggregator-research/). DealOasis is the only aggregator that can be collected without breaking its terms. Greedy, Pricena, Sasta, Fynds and D4D Online forbid automated or commercial collection without permission.
-- **Day-1 retailer extraction feasibility test (11:47 AM):** [feasibility/extraction-test/](feasibility/extraction-test/). Centrepoint worked, Noon timed out and Virgin returned 403. The day-2 rerun is scheduled for Dec 11 at 11:30 AM Dubai time.
+- **Day-1 retailer extraction feasibility test (11:47 AM):** [feasibility/extraction-test/](feasibility/extraction-test/). Centrepoint worked, Noon timed out and Virgin returned 403. The day-2 rerun was scheduled for Dec 11 at 11:30 AM Dubai time and has now run (see the top of this file).
 - **Phase 2 review (11:25 AM):** [PHASE2_REVIEW.md](PHASE2_REVIEW.md). The Phase 2 engine was built but stored 0 real prices. Main application work was stopped by Ahmad.
 - **Live data check (11:19 AM):** [LIVE_DATA_CHECK.md](LIVE_DATA_CHECK.md)
 - **Phase 0 and Phase 1:** [ENVIRONMENT.md](ENVIRONMENT.md), [SOURCE_AUDIT.md](SOURCE_AUDIT.md), [SOURCE_AUDIT_MATRIX.csv](SOURCE_AUDIT_MATRIX.csv)

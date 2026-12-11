@@ -1,0 +1,45 @@
+time_dubai,source,method,url,http_status,bytes,error_or_title
+2026-12-11T11:30:41+04:00,noon,http_get,https://www.noon.com/robots.txt,200,3637,
+2026-12-11T11:30:45+04:00,noon,http_get,https://www.noon.com/uae-en/,,0,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeout=30)""))"
+2026-12-11T11:31:19+04:00,noon,http_get,https://www.noon.com/uae-en/electronics-and-mobiles/,,0,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeout=30)""))"
+2026-12-11T11:31:53+04:00,virgin,http_get,https://www.virginmegastore.ae/robots.txt,200,834,
+2026-12-11T11:31:57+04:00,virgin,http_get,https://www.virginmegastore.ae/en,403,378,
+2026-12-11T11:32:01+04:00,virgin,http_get,https://www.virginmegastore.ae/en/electronics-accessories/c/n01,403,422,
+2026-12-11T11:32:05+04:00,centrepoint,http_get,https://www.centrepointstores.com/robots.txt,200,1508,
+2026-12-11T11:32:10+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/,200,1172839,
+2026-12-11T11:32:14+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beauty,200,4101886,
+2026-12-11T11:32:19+04:00,noon,http_get,https://www.noon.com/uae-en/top-deals-of-the-week-ae/,,0,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeout=45)""))"
+2026-12-11T11:33:09+04:00,noon,http_get,https://www.noon.com/uae-en/electronics-and-mobiles/,,0,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeout=45)""))"
+2026-12-11T11:33:58+04:00,noon,http_get,https://www.noon.com/uae-en/sitemap.xml,,0,"ReadTimeout(ReadTimeoutError(""HTTPSConnectionPool(host='www.noon.com', port=443): Read timed out. (read timeout=45)""))"
+2026-12-11T11:34:47+04:00,virgin,http_get,https://www.virginmegastore.ae/sitemap.xml,403,389,
+2026-12-11T11:34:51+04:00,virgin,http_get,https://www.virginmegastore.ae/en/electronics-accessories/smart-watches-health-fitness/activity-trackers/whoop-5-0-peak-with-12-month-membership---24-7-activity-tracker---obsidian/p/1035459,403,640,
+2026-12-11T11:34:56+04:00,noon,playwright_load,https://www.noon.com/uae-en/,,39,"Error('Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.noon.com/uae-en/\nCall log:\n  - navigating to ""https://www.noon.com/uae-en/"", waiting until ""dom"
+2026-12-11T11:34:56+04:00,virgin,playwright_load,https://www.virginmegastore.ae/en,403,302,Access Denied
+2026-12-11T11:35:11+04:00,centrepoint,playwright_load,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare,403,45068,Just a moment...
+2026-12-11T11:35:26+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1,200,4101464,
+2026-12-11T11:35:31+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2,200,4537509,
+2026-12-11T11:35:37+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/men-shoes?p=1,200,3683340,
+2026-12-11T11:35:42+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-sheglam-buttery-bliss-blush-stick-/p/168868465,200,1246082,
+2026-12-11T11:35:48+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-beautysta-inspired-by-cherry-blossom-body-mist-250-ml/p/167241826,200,1241432,
+2026-12-11T11:35:53+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-sheglam-matte-allure-mini-liquid-lipstick-set-of-3/p/166296032,200,1198793,
+2026-12-11T11:35:57+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-rimmel-london-professional-eyebrow-pencil-dark-brown/p/153141608,200,1240503,
+2026-12-11T11:36:02+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-sheglam-liquid-eyeliner-pen/p/169342667,200,1227687,
+2026-12-11T11:36:07+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-burberry-london-for-women-edp-100-ml/p/162539355,200,1228005,
+2026-12-11T11:36:12+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-elie-saab-le-parfum-edp-vaporisateur-for-women-90-ml/p/162549225,200,1228627,
+2026-12-11T11:36:17+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-bourjois-healthy-mix-bb-cream-30-ml/p/167798571,200,1243905,
+2026-12-11T11:36:22+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-lifter-liner/p/167249877,200,1221057,
+2026-12-11T11:36:27+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-superstay-matte-ink-liquid-lipstick-5-ml/p/161274336,200,1310355,
+2026-12-11T11:36:32+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-sheglam-15pan-eyeshadow-palette/p/169342685,200,1226313,
+2026-12-11T11:36:37+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-beautysta-inspired-by-rose-body-mist-250-ml/p/167241827,200,1241853,
+2026-12-11T11:36:42+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-essence-lash-princess-curl-volume-mascara-12-ml/p/164152535,200,1201875,
+2026-12-11T11:36:48+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-makeup-revolution-pout-lip-gloss-stick/p/168462653,200,1248681,
+2026-12-11T11:36:52+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-lee-cooper-men-panelled-laceup-ankle-sneakers/p/ONEX-LM409-26026WHITE,200,1291755,
+2026-12-11T11:36:58+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-lbl-by-shoexpress-men-leather-laceup-derby-shoes/p/DLBL-30-BROWN,200,1265648,
+2026-12-11T11:37:03+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-duchini-men-leather-laceup-brogue-shoes/p/DLDC-30BLACK,200,1281150,
+2026-12-11T11:37:08+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-duchini-men-metallic-accent-leather-loafers/p/DLDC-29BLACK,200,1275211,
+2026-12-11T11:37:13+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-le-confort-men-slipon-loafers/p/6618-DGREY,200,1304714,
+2026-12-11T11:37:18+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/buy-lee-cooper-men-laceup-ankle-sneakers/p/ONEX-XY2243BLACK,200,1280707,
+2026-12-11T11:37:23+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare,200,4101390,
+2026-12-11T11:37:29+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=78,200,5396780,
+2026-12-11T11:37:35+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=79,200,5163239,
+2026-12-11T11:37:42+04:00,centrepoint,http_get,https://www.centrepointstores.com/ae/en/static/termsandconditions,200,1128978,

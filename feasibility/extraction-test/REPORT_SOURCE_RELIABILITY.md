@@ -42,3 +42,44 @@ Full request log: `runs/2026-12-10/access_summary.csv` (63 requests).
 
 ## What day 2 (11 Dec) needs
 Run `scripts/run_day.sh 2026-12-11` on this computer (venv at `.venv`), then commit `runs/2026-12-11/`. It repeats the same requests, re-verifies 20 product pages and writes `runs/2026-12-11/centrepoint_compare_2026-12-10.csv` (price and field changes per product). Noon and Virgin are rechecked for access only; if either returns product pages, a collector still has to be written for it. Nobody has scheduled day 2 yet.
+
+
+---
+
+# Day 2 — 11 Dec 2026 (Dubai time)
+
+Rerun of the same collection with `scripts/run_day.sh 2026-12-11`, 11:30–11:38 AM. Day-1 files were not changed (checked by checksum before and after).
+
+**Script problem:** `run_day.sh` stopped at its line 14 with `scripts/run_day.sh: line 14: s_products: unbound variable`. The line uses `$DAY/$s_products.csv`, and with `set -u` bash reads `$s_products` as one variable name. All collection, access checks and verification had already finished. The three remaining steps were then run by hand with the same commands the script intended: write header-only `noon_products.csv` and `virgin_products.csv`, `compare_days.py 2026-12-10 2026-12-11 centrepoint`, `access_summary.py 2026-12-11`. The script file itself was not edited.
+
+## Day-2 decision (after two days)
+
+| Source | Day-2 decision | Day-2 access | Products extracted | Independently checked |
+|---|---|---|---|---|
+| Centrepoint UAE | **PASS** — plain page requests worked on both days; the Playwright browser was blocked by Cloudflare on both days | 30 plain HTTP requests, all 200; Playwright 403 "Just a moment..." | 252 (same 3 listing pages) | 20 product pages: current price 20/20, previous price 20/20, title 19/20 (1 differs only by a trailing space) |
+| Noon UAE | **FAIL** | robots.txt 200; home, category, deals and sitemap timed out; Playwright `ERR_HTTP2_PROTOCOL_ERROR` | 0 | none |
+| Virgin Megastore UAE | **FAIL** | robots.txt 200; home, category, sitemap, product page and Playwright all 403 "Access Denied" | 0 | none |
+
+## Centrepoint UAE — day 2
+
+**Access (11:32–11:37 AM):** 30 plain HTTP GET requests, all HTTP 200 (robots.txt, home, beauty category, 3 collection pages, 20 product pages, 3 pagination pages, terms). Playwright at 11:35 AM: HTTP 403 Cloudflare "Just a moment..." on the beauty category, same as day 1.
+**Collection:** beauty pages 1–2 and men's shoes page 1, 84 products each = **252 rows, 252 unique IDs and URLs**, collected 11:35:31–11:35:42 AM. Re-reading the saved listing pages gives the same 252 IDs with the same titles, current prices and previous prices as the CSV.
+**Category size changed:** beauty and personal care shows 7,640 products on 91 pages (day 1: 6,544 on 78). Men's shoes shows 4,396 products on 53 pages (day 1: 4,210 on 51).
+**Pagination test:** the script checks fixed page numbers taken from day 1. No-parameter URL = `?p=1` (same order), as on day 1. `?p=78` now returns 84 products and is no longer the last page; `?p=79` returns 84 products and is no longer past the end. The past-the-end behaviour was therefore **not retested** on day 2.
+**Terms:** the terms page returns 200, but its text is still not in the server HTML (88 characters of page state, no keyword hits). **Terms still not read.**
+
+**Repeatability against day 1** (`runs/2026-12-11/centrepoint_compare_2026-12-10.csv`, 352 IDs):
+- 152 products are in both days; 100 are only on day 1 and 100 only on day 2. Of the 152, 126 are unchanged in every compared field and 26 changed.
+- Same category overlap: beauty 142 of 168 on each day; men's shoes only 10 of 84 on each day (the men's shoes page 1 listing turned over almost completely).
+- 25 products moved between beauty page 1 and page 2 (14 from p1 to p2, 11 from p2 to p1).
+- **Current price changed for 2 of the 152:**
+  - Flormar Style Matic Lipliner (164735903): 42 → 45 AED. This is the product whose day-1 listing price (42) disagreed with its day-1 product page (45). The day-2 listing shows 45. Its day-2 product page was not opened, so 45 is not re-confirmed on day 2.
+  - Burberry My Burberry Black Eau de Parfum for Women 90 ml (168444949): 332 → 400 AED; previous price 626 on both days.
+- Previous price, title, brand, variant, availability, image URL and product URL: no changes among the 152.
+- The listed shoe sizes changed for 5 common shoe rows: 3 list a different set of sizes, 2 only list the same sizes in a different order. Size lists were not checked against product pages.
+
+## Noon UAE — day 2: FAIL
+robots.txt 200 (11:30 AM). Home (11:30), electronics category (11:31 and 11:33), weekly deals (11:32) and sitemap (11:33) all timed out with no response. Playwright at 11:34 AM: `net::ERR_HTTP2_PROTOCOL_ERROR`. No product page was returned. 0 products. Same pattern as day 1.
+
+## Virgin Megastore UAE — day 2: FAIL
+robots.txt 200 (11:31 AM). Home (11:31), category (11:32), sitemap (11:34), product page 1035459 (11:34) and Playwright (11:34) all returned **HTTP 403 "Access Denied"**. 0 products. Same as day 1. Its terms (personal use only) still rule it out for business use without permission.

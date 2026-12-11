@@ -9,7 +9,7 @@ Updated Dec 10, 2026, 6:30 PM Dubai time. **All results reported today, with the
 - Before that: category-priority refinement of the shortlist (ranking only; scoring unchanged). See [deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md](deal-optimization/category-priority/CATEGORY_PRIORITY_TEST.md), [deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv](deal-optimization/category-priority/REVISED_DAILY_SHORTLIST.csv) and [deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv](deal-optimization/category-priority/CATEGORY_PRIORITY_COMPARISON.csv).
 - Before that: deal intelligence optimization, with 32 verified good deals. See [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](reports/CHAT_REPORT_2026-12-10_deal-optimization.md) and [deal-optimization/](deal-optimization/).
 - Aggregator-first research: see [aggregator-research/](aggregator-research/).
-- Day-1 retailer extraction feasibility test: see [feasibility/extraction-test/](feasibility/extraction-test/). The day-2 rerun is on Dec 11 at 11:30 AM Dubai time.
+- **Newest result (Dec 11, about 11:40 AM Dubai time): day-2 rerun of the retailer extraction feasibility test.** Centrepoint PASS (252 products again; price 20/20 and previous price 20/20 on 20 checked product pages; title 19/20, one trailing-space difference; 2 price changes among the 152 products seen on both days). Noon FAIL (timeouts again) and Virgin FAIL (403 again). See [feasibility/extraction-test/README.md](feasibility/extraction-test/README.md).
 - Phase 2 engine: built, but stored 0 real prices. See [PHASE2_REVIEW.md](PHASE2_REVIEW.md). Main application work is stopped.
 - Phase 0 and Phase 1: done.
 
@@ -51,7 +51,7 @@ Ahmad's other agents can read everything here without signing in. Start at [feas
 - Centrepoint UAE: provisional PASS for day 1. 252 real products. 20 checked against their product pages, with 1 current-price mismatch.
 - Noon UAE: FAIL for day 1. No product pages were returned.
 - Virgin Megastore UAE: FAIL for day 1. Pages returned 403, and its terms prohibit commercial use.
-- Repeatability is unproven until the day-2 rerun on Dec 11, 2026.
+- Repeatability was unproven until the day-2 rerun. Day 2 ran on Dec 11, 2026; see the day-2 section above and in [feasibility/extraction-test/README.md](feasibility/extraction-test/README.md).
 
 Files:
 - [Centrepoint CSV](feasibility/extraction-test/runs/2026-12-10/centrepoint_products.csv)

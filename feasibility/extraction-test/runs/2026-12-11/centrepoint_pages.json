@@ -1,0 +1,35 @@
+[
+ {
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "status": 200,
+  "error": "",
+  "bytes": 4101464,
+  "hits": 84,
+  "jsonld_items": 84,
+  "nbHits": 7640,
+  "nbPages": 91,
+  "page": 1
+ },
+ {
+  "url": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "status": 200,
+  "error": "",
+  "bytes": 4537509,
+  "hits": 84,
+  "jsonld_items": 84,
+  "nbHits": 7640,
+  "nbPages": 91,
+  "page": 2
+ },
+ {
+  "url": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "status": 200,
+  "error": "",
+  "bytes": 3683340,
+  "hits": 84,
+  "jsonld_items": 84,
+  "nbHits": 4396,
+  "nbPages": 53,
+  "page": 1
+ }
+]

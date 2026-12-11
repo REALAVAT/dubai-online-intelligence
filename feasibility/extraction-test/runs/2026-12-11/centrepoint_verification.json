@@ -1,0 +1,1428 @@
+[
+ {
+  "listing_sku": "168868465",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-sheglam-buttery-bliss-blush-stick-/p/168868465",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:35:42+04:00",
+  "compared_at": "2026-12-11T11:35:48+04:00",
+  "checks": {
+   "title": {
+    "listing": "Sheglam Buttery Bliss Blush Stick ",
+    "pdp_displayed": "Sheglam Buttery Bliss Blush Stick",
+    "match": false
+   },
+   "brand": {
+    "listing": "SHEGLAM",
+    "pdp_state": "SHEGLAM",
+    "pdp_jsonld": "SHEGLAM",
+    "match": true
+   },
+   "sku": {
+    "listing": "168868465",
+    "pdp_url_id": "168868465",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Pink",
+    "pdp_color_option": "Pink",
+    "pdp_shade": "Painted Peony",
+    "pdp_displayed_color": "Painted Peony",
+    "match": true
+   },
+   "current_price": {
+    "listing": 27.0,
+    "pdp_displayed": 27.0,
+    "pdp_state_variant_prices": [
+     27
+    ],
+    "pdp_jsonld": 27,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "168868465-6957317604817-LS18211025_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 36,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "167241826",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-beautysta-inspired-by-cherry-blossom-body-mist-250-ml/p/167241826",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:35:48+04:00",
+  "compared_at": "2026-12-11T11:35:53+04:00",
+  "checks": {
+   "title": {
+    "listing": "Beautysta Inspired by Cherry Blossom Body Mist - 250 ml",
+    "pdp_displayed": "Beautysta Inspired by Cherry Blossom Body Mist - 250 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Beautysta",
+    "pdp_state": "Beautysta",
+    "pdp_jsonld": "Beautysta",
+    "match": true
+   },
+   "sku": {
+    "listing": "167241826",
+    "pdp_url_id": "167241826",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 19.0,
+    "pdp_displayed": 19.0,
+    "pdp_state_variant_prices": [
+     19
+    ],
+    "pdp_jsonld": 19,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "167241826_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 6,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "166296032",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-sheglam-matte-allure-mini-liquid-lipstick-set-of-3/p/166296032",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:35:53+04:00",
+  "compared_at": "2026-12-11T11:35:57+04:00",
+  "checks": {
+   "title": {
+    "listing": "SHEGLAM Matte Allure Mini Liquid Lipstick - Set of 3",
+    "pdp_displayed": "SHEGLAM Matte Allure Mini Liquid Lipstick - Set of 3",
+    "match": true
+   },
+   "brand": {
+    "listing": "SHEGLAM",
+    "pdp_state": "SHEGLAM",
+    "pdp_jsonld": "SHEGLAM",
+    "match": true
+   },
+   "sku": {
+    "listing": "166296032",
+    "pdp_url_id": "166296032",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Nude",
+    "pdp_color_option": "Nude",
+    "pdp_shade": "Private Tou",
+    "pdp_displayed_color": "Private Tou",
+    "match": true
+   },
+   "current_price": {
+    "listing": 35.0,
+    "pdp_displayed": 35.0,
+    "pdp_state_variant_prices": [
+     35
+    ],
+    "pdp_jsonld": 35,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "166296032-6971053493337-LS18311023_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 3,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "153141608",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-rimmel-london-professional-eyebrow-pencil-dark-brown/p/153141608",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:35:57+04:00",
+  "compared_at": "2026-12-11T11:36:02+04:00",
+  "checks": {
+   "title": {
+    "listing": "Rimmel London Professional Eyebrow Pencil Dark Brown",
+    "pdp_displayed": "Rimmel London Professional Eyebrow Pencil Dark Brown",
+    "match": true
+   },
+   "brand": {
+    "listing": "Rimmel",
+    "pdp_state": "Rimmel",
+    "pdp_jsonld": "Rimmel",
+    "match": true
+   },
+   "sku": {
+    "listing": "153141608",
+    "pdp_url_id": "153141608",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Brown",
+    "pdp_color_option": "Brown",
+    "pdp_shade": "001 Dark Brown",
+    "pdp_displayed_color": "001 Dark Brown",
+    "match": true
+   },
+   "current_price": {
+    "listing": 32.0,
+    "pdp_displayed": 32.0,
+    "pdp_state_variant_prices": [
+     32
+    ],
+    "pdp_jsonld": 32,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "153141608-RML-34007209001-153141608-JAN16_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 22,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "169342667",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-sheglam-liquid-eyeliner-pen/p/169342667",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:02+04:00",
+  "compared_at": "2026-12-11T11:36:07+04:00",
+  "checks": {
+   "title": {
+    "listing": "Sheglam Liquid Eyeliner Pen",
+    "pdp_displayed": "Sheglam Liquid Eyeliner Pen",
+    "match": true
+   },
+   "brand": {
+    "listing": "SHEGLAM",
+    "pdp_state": "SHEGLAM",
+    "pdp_jsonld": "SHEGLAM",
+    "match": true
+   },
+   "sku": {
+    "listing": "169342667",
+    "pdp_url_id": "169342667",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 17.0,
+    "pdp_displayed": 17.0,
+    "pdp_state_variant_prices": [
+     17
+    ],
+    "pdp_jsonld": 16,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "169342667-6958697903422-LS18220426_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 16,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "162539355",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-burberry-london-for-women-edp-100-ml/p/162539355",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:07+04:00",
+  "compared_at": "2026-12-11T11:36:12+04:00",
+  "checks": {
+   "title": {
+    "listing": "Burberry London for Women EDP - 100 ml",
+    "pdp_displayed": "Burberry London for Women EDP - 100 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Burberry",
+    "pdp_state": "Burberry",
+    "pdp_jsonld": "Burberry",
+    "match": true
+   },
+   "sku": {
+    "listing": "162539355",
+    "pdp_url_id": "162539355",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 149.0,
+    "pdp_displayed": 149.0,
+    "pdp_state_variant_prices": [
+     149
+    ],
+    "pdp_jsonld": 149,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 380.0,
+    "pdp_displayed": 380.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "162539355_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 5,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "162549225",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-elie-saab-le-parfum-edp-vaporisateur-for-women-90-ml/p/162549225",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:12+04:00",
+  "compared_at": "2026-12-11T11:36:17+04:00",
+  "checks": {
+   "title": {
+    "listing": "Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml",
+    "pdp_displayed": "Elie Saab Le Parfum EDP Vaporisateur for Women - 90 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Elie Saab",
+    "pdp_state": "Elie Saab",
+    "pdp_jsonld": "Elie Saab",
+    "match": true
+   },
+   "sku": {
+    "listing": "162549225",
+    "pdp_url_id": "162549225",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 239.0,
+    "pdp_displayed": 239.0,
+    "pdp_state_variant_prices": [
+     239
+    ],
+    "pdp_jsonld": 239,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 566.0,
+    "pdp_displayed": 566.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "162549225_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 5,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "167798571",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-bourjois-healthy-mix-bb-cream-30-ml/p/167798571",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:17+04:00",
+  "compared_at": "2026-12-11T11:36:22+04:00",
+  "checks": {
+   "title": {
+    "listing": "Bourjois Healthy Mix BB Cream - 30 ml",
+    "pdp_displayed": "Bourjois Healthy Mix BB Cream - 30 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Bourjois",
+    "pdp_state": "Bourjois",
+    "pdp_jsonld": "Bourjois",
+    "match": true
+   },
+   "sku": {
+    "listing": "167798571",
+    "pdp_url_id": "167798571",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Yellow",
+    "pdp_color_option": "Yellow",
+    "pdp_shade": "02 - Vanilla",
+    "pdp_displayed_color": "02 - Vanilla",
+    "match": true
+   },
+   "current_price": {
+    "listing": 83.0,
+    "pdp_displayed": 83.0,
+    "pdp_state_variant_prices": [
+     83
+    ],
+    "pdp_jsonld": 83,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "167798571-3616305703231-LS18090125_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 30,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "167249877",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-lifter-liner/p/167249877",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:22+04:00",
+  "compared_at": "2026-12-11T11:36:27+04:00",
+  "checks": {
+   "title": {
+    "listing": "Maybelline New York Lifter Liner",
+    "pdp_displayed": "Maybelline New York Lifter Liner",
+    "match": true
+   },
+   "brand": {
+    "listing": "Maybelline New York",
+    "pdp_state": "Maybelline New York",
+    "pdp_jsonld": "Maybelline New York",
+    "match": true
+   },
+   "sku": {
+    "listing": "167249877",
+    "pdp_url_id": "167249877",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Nude",
+    "pdp_color_option": "Nude",
+    "pdp_shade": "7 BIG LIFT",
+    "pdp_displayed_color": "7 BIG LIFT",
+    "match": true
+   },
+   "current_price": {
+    "listing": 35.0,
+    "pdp_displayed": 35.0,
+    "pdp_state_variant_prices": [
+     35
+    ],
+    "pdp_jsonld": 35,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "167249877-3600531692063-LS18171024_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 9,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "161274336",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-maybelline-new-york-superstay-matte-ink-liquid-lipstick-5-ml/p/161274336",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:27+04:00",
+  "compared_at": "2026-12-11T11:36:32+04:00",
+  "checks": {
+   "title": {
+    "listing": "Maybelline New York Superstay Matte Ink Liquid Lipstick- 5 ml",
+    "pdp_displayed": "Maybelline New York Superstay Matte Ink Liquid Lipstick- 5 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Maybelline New York",
+    "pdp_state": "Maybelline New York",
+    "pdp_jsonld": "Maybelline New York",
+    "match": true
+   },
+   "sku": {
+    "listing": "161274336",
+    "pdp_url_id": "161274336",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Pink",
+    "pdp_color_option": "Pink",
+    "pdp_shade": "Ruler",
+    "pdp_displayed_color": "Ruler",
+    "match": true
+   },
+   "current_price": {
+    "listing": 66.0,
+    "pdp_displayed": 66.0,
+    "pdp_state_variant_prices": [
+     66
+    ],
+    "pdp_jsonld": 66,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "161274336-161274333-LS18020519_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 106,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "169342685",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-sheglam-15pan-eyeshadow-palette/p/169342685",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:32+04:00",
+  "compared_at": "2026-12-11T11:36:37+04:00",
+  "checks": {
+   "title": {
+    "listing": "Sheglam 15-Pan Eyeshadow Palette",
+    "pdp_displayed": "Sheglam 15-Pan Eyeshadow Palette",
+    "match": true
+   },
+   "brand": {
+    "listing": "SHEGLAM",
+    "pdp_state": "SHEGLAM",
+    "pdp_jsonld": "SHEGLAM",
+    "match": true
+   },
+   "sku": {
+    "listing": "169342685",
+    "pdp_url_id": "169342685",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Multicolour",
+    "pdp_color_option": "Multicolour",
+    "pdp_shade": "Matinee in L.A",
+    "pdp_displayed_color": "Matinee in L.A",
+    "match": true
+   },
+   "current_price": {
+    "listing": 37.0,
+    "pdp_displayed": 37.0,
+    "pdp_state_variant_prices": [
+     37
+    ],
+    "pdp_jsonld": 37,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "169342685-6976272420652-LS18220426_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 16,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "167241827",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-beautysta-inspired-by-rose-body-mist-250-ml/p/167241827",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:37+04:00",
+  "compared_at": "2026-12-11T11:36:42+04:00",
+  "checks": {
+   "title": {
+    "listing": "Beautysta Inspired by Rose Body Mist - 250 ml",
+    "pdp_displayed": "Beautysta Inspired by Rose Body Mist - 250 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Beautysta",
+    "pdp_state": "Beautysta",
+    "pdp_jsonld": "Beautysta",
+    "match": true
+   },
+   "sku": {
+    "listing": "167241827",
+    "pdp_url_id": "167241827",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "",
+    "pdp_color_option": "",
+    "pdp_shade": "",
+    "pdp_displayed_color": "",
+    "match": null
+   },
+   "current_price": {
+    "listing": 19.0,
+    "pdp_displayed": 19.0,
+    "pdp_state_variant_prices": [
+     19
+    ],
+    "pdp_jsonld": 19,
+    "match": true
+   },
+   "previous_price": {
+    "listing": null,
+    "pdp_displayed": null,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "167241827_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 6,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": true,
+   "_sale_end": null
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "164152535",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-essence-lash-princess-curl-volume-mascara-12-ml/p/164152535",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:42+04:00",
+  "compared_at": "2026-12-11T11:36:48+04:00",
+  "checks": {
+   "title": {
+    "listing": "Essence Lash Princess Curl & Volume Mascara - 12 ml",
+    "pdp_displayed": "Essence Lash Princess Curl & Volume Mascara - 12 ml",
+    "match": true
+   },
+   "brand": {
+    "listing": "Essence",
+    "pdp_state": "Essence",
+    "pdp_jsonld": "Essence",
+    "match": true
+   },
+   "sku": {
+    "listing": "164152535",
+    "pdp_url_id": "164152535",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 16.0,
+    "pdp_displayed": 16.0,
+    "pdp_state_variant_prices": [
+     16
+    ],
+    "pdp_jsonld": 18,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 18.0,
+    "pdp_displayed": 18.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "164152535-4059729327024-LS18230322_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 2,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2027-01-01T06:00:00Z"
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "168462653",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-makeup-revolution-pout-lip-gloss-stick/p/168462653",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/beautyandpersonalcare?p=2",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:48+04:00",
+  "compared_at": "2026-12-11T11:36:52+04:00",
+  "checks": {
+   "title": {
+    "listing": "Makeup Revolution Pout Lip Gloss Stick",
+    "pdp_displayed": "Makeup Revolution Pout Lip Gloss Stick",
+    "match": true
+   },
+   "brand": {
+    "listing": "Makeup revolution",
+    "pdp_state": "Makeup revolution",
+    "pdp_jsonld": "Makeup revolution",
+    "match": true
+   },
+   "sku": {
+    "listing": "168462653",
+    "pdp_url_id": "168462653",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Purple",
+    "pdp_color_option": "Purple",
+    "pdp_shade": "Sugar Plum Mauve",
+    "pdp_displayed_color": "Sugar Plum Mauve",
+    "match": true
+   },
+   "current_price": {
+    "listing": 39.0,
+    "pdp_displayed": 39.0,
+    "pdp_state_variant_prices": [
+     39
+    ],
+    "pdp_jsonld": 55,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 55.0,
+    "pdp_displayed": 55.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "168462653-5057566840606-LS18070725_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 40,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-18T05:00:00Z"
+  },
+  "pdp_sizes": []
+ },
+ {
+  "listing_sku": "ONEX-LM409-26026WHITE",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-lee-cooper-men-panelled-laceup-ankle-sneakers/p/ONEX-LM409-26026WHITE",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:52+04:00",
+  "compared_at": "2026-12-11T11:36:58+04:00",
+  "checks": {
+   "title": {
+    "listing": "Lee Cooper Men Panelled Lace-Up Ankle Sneakers",
+    "pdp_displayed": "Lee Cooper Men Panelled Lace-Up Ankle Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Lee Cooper",
+    "pdp_state": "Lee Cooper",
+    "pdp_jsonld": "Lee Cooper",
+    "match": true
+   },
+   "sku": {
+    "listing": "ONEX-LM409-26026WHITE",
+    "pdp_url_id": "ONEX-LM409-26026WHITE",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: White",
+    "pdp_color_option": "White",
+    "pdp_shade": "",
+    "pdp_displayed_color": "White",
+    "match": true
+   },
+   "current_price": {
+    "listing": 89.0,
+    "pdp_displayed": 89.0,
+    "pdp_state_variant_prices": [
+     89
+    ],
+    "pdp_jsonld": 179,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 179.0,
+    "pdp_displayed": 179.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "ONEX-LM409-26026WHITE-ONEX-LM409-26026-SMMSM26120726_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 20,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "40",
+   "45",
+   "40",
+   "41",
+   "42",
+   "43",
+   "42",
+   "43",
+   "44",
+   "42",
+   "43",
+   "44",
+   "40",
+   "45",
+   "41",
+   "44",
+   "45",
+   "40",
+   "41"
+  ]
+ },
+ {
+  "listing_sku": "DLBL-30-BROWN",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-lbl-by-shoexpress-men-leather-laceup-derby-shoes/p/DLBL-30-BROWN",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:36:58+04:00",
+  "compared_at": "2026-12-11T11:37:03+04:00",
+  "checks": {
+   "title": {
+    "listing": "LBL by Shoexpress Men Leather Lace-Up Derby Shoes",
+    "pdp_displayed": "LBL by Shoexpress Men Leather Lace-Up Derby Shoes",
+    "match": true
+   },
+   "brand": {
+    "listing": "LBL by Shoexpress",
+    "pdp_state": "LBL by Shoexpress",
+    "pdp_jsonld": "LBL by Shoexpress",
+    "match": true
+   },
+   "sku": {
+    "listing": "DLBL-30-BROWN",
+    "pdp_url_id": "DLBL-30-BROWN",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Brown",
+    "pdp_color_option": "Brown",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Brown",
+    "match": true
+   },
+   "current_price": {
+    "listing": 95.0,
+    "pdp_displayed": 95.0,
+    "pdp_state_variant_prices": [
+     95
+    ],
+    "pdp_jsonld": 159,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 159.0,
+    "pdp_displayed": 159.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "DLBL-30-BROWN-DLBL-30-SX140526_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 10,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "43",
+   "42",
+   "45",
+   "44",
+   "41",
+   "40",
+   "41",
+   "40",
+   "45",
+   "43",
+   "42",
+   "44"
+  ]
+ },
+ {
+  "listing_sku": "DLDC-30BLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-duchini-men-leather-laceup-brogue-shoes/p/DLDC-30BLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:37:03+04:00",
+  "compared_at": "2026-12-11T11:37:08+04:00",
+  "checks": {
+   "title": {
+    "listing": "Duchini Men Leather Lace-Up Brogue Shoes",
+    "pdp_displayed": "Duchini Men Leather Lace-Up Brogue Shoes",
+    "match": true
+   },
+   "brand": {
+    "listing": "Duchini",
+    "pdp_state": "Duchini",
+    "pdp_jsonld": "Duchini",
+    "match": true
+   },
+   "sku": {
+    "listing": "DLDC-30BLACK",
+    "pdp_url_id": "DLDC-30BLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 139.0,
+    "pdp_displayed": 139.0,
+    "pdp_state_variant_prices": [
+     139
+    ],
+    "pdp_jsonld": 279,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 279.0,
+    "pdp_displayed": 279.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "DLDC-30BLACK-DLDC-30-SMMSM26140626_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 10,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "40",
+   "46",
+   "42",
+   "41",
+   "43",
+   "42",
+   "46",
+   "45",
+   "44",
+   "43",
+   "41",
+   "45",
+   "40",
+   "44"
+  ]
+ },
+ {
+  "listing_sku": "DLDC-29BLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-duchini-men-metallic-accent-leather-loafers/p/DLDC-29BLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:37:08+04:00",
+  "compared_at": "2026-12-11T11:37:13+04:00",
+  "checks": {
+   "title": {
+    "listing": "Duchini Men Metallic Accent Leather Loafers",
+    "pdp_displayed": "Duchini Men Metallic Accent Leather Loafers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Duchini",
+    "pdp_state": "Duchini",
+    "pdp_jsonld": "Duchini",
+    "match": true
+   },
+   "sku": {
+    "listing": "DLDC-29BLACK",
+    "pdp_url_id": "DLDC-29BLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 153.0,
+    "pdp_displayed": 153.0,
+    "pdp_state_variant_prices": [
+     153
+    ],
+    "pdp_jsonld": 279,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 279.0,
+    "pdp_displayed": 279.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "DLDC-29BLACK-DLDC-29-SMMSM26140626_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 10,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "40",
+   "46",
+   "42",
+   "41",
+   "43",
+   "42",
+   "46",
+   "45",
+   "44",
+   "43",
+   "41",
+   "45",
+   "40",
+   "44"
+  ]
+ },
+ {
+  "listing_sku": "6618-DGREY",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-le-confort-men-slipon-loafers/p/6618-DGREY",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:37:13+04:00",
+  "compared_at": "2026-12-11T11:37:18+04:00",
+  "checks": {
+   "title": {
+    "listing": "Le Confort Men Slip-On Loafers",
+    "pdp_displayed": "Le Confort Men Slip-On Loafers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Le Confort",
+    "pdp_state": "Le Confort",
+    "pdp_jsonld": "Le Confort",
+    "match": true
+   },
+   "sku": {
+    "listing": "6618-DGREY",
+    "pdp_url_id": "6618-DGREY",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Grey",
+    "pdp_color_option": "Grey",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Grey",
+    "match": true
+   },
+   "current_price": {
+    "listing": 84.0,
+    "pdp_displayed": 84.0,
+    "pdp_state_variant_prices": [
+     84
+    ],
+    "pdp_jsonld": 169,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 169.0,
+    "pdp_displayed": 169.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "6618-DGREY-6618-DSMSS26270426_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 18,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "40",
+   "42",
+   "41",
+   "43",
+   "42",
+   "44",
+   "43",
+   "45",
+   "44",
+   "40",
+   "45",
+   "41",
+   "42",
+   "43",
+   "44",
+   "40",
+   "45",
+   "41"
+  ]
+ },
+ {
+  "listing_sku": "ONEX-XY2243BLACK",
+  "listing_url": "https://www.centrepointstores.com/ae/en/buy-lee-cooper-men-laceup-ankle-sneakers/p/ONEX-XY2243BLACK",
+  "listing_page": "https://www.centrepointstores.com/ae/en/c/men-shoes?p=1",
+  "pdp_status": 200,
+  "pdp_fetched_at": "2026-12-11T11:37:18+04:00",
+  "compared_at": "2026-12-11T11:37:23+04:00",
+  "checks": {
+   "title": {
+    "listing": "Lee Cooper Men Lace-Up Ankle Sneakers",
+    "pdp_displayed": "Lee Cooper Men Lace-Up Ankle Sneakers",
+    "match": true
+   },
+   "brand": {
+    "listing": "Lee Cooper",
+    "pdp_state": "Lee Cooper",
+    "pdp_jsonld": "Lee Cooper",
+    "match": true
+   },
+   "sku": {
+    "listing": "ONEX-XY2243BLACK",
+    "pdp_url_id": "ONEX-XY2243BLACK",
+    "pdp_variant_found": true,
+    "match": true
+   },
+   "variant": {
+    "listing": "Color: Black",
+    "pdp_color_option": "Black",
+    "pdp_shade": "",
+    "pdp_displayed_color": "Black",
+    "match": true
+   },
+   "current_price": {
+    "listing": 132.0,
+    "pdp_displayed": 132.0,
+    "pdp_state_variant_prices": [
+     132
+    ],
+    "pdp_jsonld": 189,
+    "match": true
+   },
+   "previous_price": {
+    "listing": 189.0,
+    "pdp_displayed": 189.0,
+    "match": true
+   },
+   "availability": {
+    "listing": "InStock",
+    "pdp_jsonld": "InStock",
+    "match": true
+   },
+   "image_url": {
+    "listing_file": "ONEX-XY2243BLACK-ONEX-XY2243-SMMSM26100326_01-2100.jpg",
+    "in_pdp_assets": true,
+    "n_assets": 15,
+    "match": true
+   },
+   "product_url": {
+    "pdp_status": 200,
+    "match": true
+   },
+   "_jsonld_price_equals_displayed": false,
+   "_sale_end": "2026-12-31T02:00:00Z"
+  },
+  "pdp_sizes": [
+   "40",
+   "44",
+   "43",
+   "45",
+   "44",
+   "42",
+   "41",
+   "43",
+   "42",
+   "40",
+   "45",
+   "41",
+   "40",
+   "43",
+   "44",
+   "41",
+   "42",
+   "45"
+  ]
+ }
+]
