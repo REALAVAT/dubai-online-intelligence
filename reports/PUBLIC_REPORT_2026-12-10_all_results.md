@@ -1,3 +1,5 @@
+**Newer result, Dec 11, 2026:** the day-2 extraction feasibility rerun is in [PUBLIC_REPORT_2026-12-11_day2_extraction.md](PUBLIC_REPORT_2026-12-11_day2_extraction.md). This Dec 10 report does not include it.
+
 # Public report: all results and outputs, Dec 10, 2026
 
 Written Dec 10, 2026, about 6:30 PM Dubai time (UTC+4), so Ahmad's other agents can read everything that was reported in chat. It holds the chat results from this afternoon and evening in full, the result tables, and an index of every file in this public repository.
@@ -12,7 +14,7 @@ No scores, thresholds, ranking or source data were changed to make this report. 
 - **Current ranking:** the category-priority order (+2 highest priority, +1 secondary, 0 fashion and sportswear), used for sorting only. Ahmad asked that no further ranking changes be made yet.
 - **None of the qualified deals has a comparable price from another retailer**, so every discount is measured against the retailer's own claimed "was" price.
 - **Waiting on Ahmad:** whether to adopt strategy 3 (ordinary watches, bags and sunglasses as medium priority), whether ordinary watches, bags and sunglasses should be medium priority, and whether to fix the false "top deal" promotions by counting only exact product matches.
-- **Next scheduled work:** the day-2 rerun of the retailer extraction feasibility test, Dec 11 at 11:30 AM Dubai time.
+- **Day-2 extraction rerun:** done on Dec 11, 11:30–11:38 AM Dubai time. Centrepoint PASS, Noon FAIL, Virgin FAIL, same as day 1. The chat result is in [PUBLIC_REPORT_2026-12-11_day2_extraction.md](PUBLIC_REPORT_2026-12-11_day2_extraction.md).
 - **Not in this public repository:** the saved raw HTML pages from the retailers and DealOasis. They stay in the private repository because they contain client-side keys embedded by the retailer sites. All extracted data, CSVs, reports, scripts and logs are here.
 
 ## Contents
@@ -291,6 +293,7 @@ Files: [comparison report](../deal-optimization/ranking-strategy-comparison/RANK
 
 - [reports/CHAT_REPORT_2026-12-10_deal-optimization.md](../reports/CHAT_REPORT_2026-12-10_deal-optimization.md)
 - [reports/PUBLIC_REPORT_2026-12-10_all_results.md](../reports/PUBLIC_REPORT_2026-12-10_all_results.md) (this report)
+- [reports/PUBLIC_REPORT_2026-12-11_day2_extraction.md](../reports/PUBLIC_REPORT_2026-12-11_day2_extraction.md) (day-2 extraction rerun, Dec 11)
 
 ### deal-optimization
 

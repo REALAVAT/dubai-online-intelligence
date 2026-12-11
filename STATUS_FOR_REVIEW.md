@@ -1,8 +1,8 @@
 # Dubai Online Intelligence: status for review
 
-Last updated: Friday, Dec 11, 2026, 11:40 AM Dubai time (UTC+4)
+Last updated: Friday, Dec 11, 2026, 11:45 AM Dubai time (UTC+4)
 
-**All results reported today, with the chat results and result tables, are in one place: [reports/PUBLIC_REPORT_2026-12-10_all_results.md](reports/PUBLIC_REPORT_2026-12-10_all_results.md).**
+**Latest result, the day-2 extraction feasibility rerun (Dec 11), is in [reports/PUBLIC_REPORT_2026-12-11_day2_extraction.md](reports/PUBLIC_REPORT_2026-12-11_day2_extraction.md).** Dec 10 chat results are in [reports/PUBLIC_REPORT_2026-12-10_all_results.md](reports/PUBLIC_REPORT_2026-12-10_all_results.md).
 
 This file replaces the 10:50 AM version, which only covered Phase 0 and Phase 1.
 
